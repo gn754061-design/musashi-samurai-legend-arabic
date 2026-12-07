@@ -1,0 +1,93 @@
+{
+  "archive_id": "G000_SY1010_CTD_935133c3",
+  "primary_name": "SY1010.CTD",
+  "raw_sha1": "935133c3f2b94d4aa3bfe70ee25fdd032aab8077",
+  "logical_size": 608,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1010,
+      "member_lba": 173689,
+      "record_index": 1,
+      "name": "SY1010.CTD",
+      "abs_lba": 173691,
+      "iso_offset": 355719168,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 608
+    },
+    {
+      "group": "G100",
+      "member_id": 109,
+      "member_lba": 575954,
+      "record_index": 13,
+      "name": "SY1010.CTD",
+      "abs_lba": 576149,
+      "iso_offset": 1179953152,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 608
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001090.ctd",
+      "string_count": 5,
+      "entries": [
+        {
+          "id": "SY1010.CTD:ct001090.ctd:0000",
+          "index": 0,
+          "original": "Leyden:\nHello, handsome!",
+          "arabic": "ليدن:\nأهلاً بالوسيم!",
+          "control_codes": [],
+          "speaker": "Leyden",
+          "context": "G000/m1010/SY1010.CTD/ct001090.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1010.CTD:ct001090.ctd:0001",
+          "index": 1,
+          "original": "Leyden:\nWhat's your pleasure?",
+          "arabic": "ليدن:\nما الذي تشتهيه؟",
+          "control_codes": [],
+          "speaker": "Leyden",
+          "context": "G000/m1010/SY1010.CTD/ct001090.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1010.CTD:ct001090.ctd:0002",
+          "index": 2,
+          "original": "I'm here for drinks.\nI'm here for advice.\nI'm outta here.\n",
+          "arabic": "جئت للمشروبات.\nجئت للنصيحة.\nسأغادر الآن.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1010/SY1010.CTD/ct001090.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1010.CTD:ct001090.ctd:0003",
+          "index": 3,
+          "original": "Leyden:\nSee you soon, sugar!",
+          "arabic": "ليدن:\nأراك قريباً يا عزيزي!",
+          "control_codes": [],
+          "speaker": "Leyden",
+          "context": "G000/m1010/SY1010.CTD/ct001090.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1010.CTD:ct001090.ctd:0004",
+          "index": 4,
+          "original": "Leyden:\nMy special concoctions\nwill put a lilt in your kilt!\n\n",
+          "arabic": "ليدن:\nخلطاتي الخاصة ستمنحك\nنشاطاً لا يُقاوم!",
+          "control_codes": [],
+          "speaker": "Leyden",
+          "context": "G000/m1010/SY1010.CTD/ct001090.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

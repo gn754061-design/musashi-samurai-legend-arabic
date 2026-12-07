@@ -1,0 +1,273 @@
+{
+  "archive_id": "G000_SY1006_CTD_2b6e8f41",
+  "primary_name": "SY1006.CTD",
+  "raw_sha1": "2b6e8f41db20f6827bd705b49a26f67d928d2d3b",
+  "logical_size": 2752,
+  "is_compressed": 0,
+  "sector_count": 2,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1006,
+      "member_lba": 173671,
+      "record_index": 1,
+      "name": "SY1006.CTD",
+      "abs_lba": 173674,
+      "iso_offset": 355684352,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2752
+    },
+    {
+      "group": "G100",
+      "member_id": 105,
+      "member_lba": 574823,
+      "record_index": 11,
+      "name": "SY1006.CTD",
+      "abs_lba": 575061,
+      "iso_offset": 1177724928,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2752
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001050.ctd",
+      "string_count": 23,
+      "entries": [
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0000",
+          "index": 0,
+          "original": "Tunnbrod:\nWelcome!",
+          "arabic": "تونبرود:\nأهلاً وسهلاً!",
+          "control_codes": [],
+          "speaker": "Tunnbrod",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0001",
+          "index": 1,
+          "original": "Tunnbrod:\nWhat can I do for you?",
+          "arabic": "تونبرود:\nكيف أخدمك اليوم؟",
+          "control_codes": [],
+          "speaker": "Tunnbrod",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0002",
+          "index": 2,
+          "original": "I want to shop.\nSo, what's going on?\nGotta go!",
+          "arabic": "أريد التسوق.\nما الأخبار؟\nعليّ المغادرة!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0003",
+          "index": 3,
+          "original": "Tunnbrod:\nI bake fresh batches daily, so you\ncan rest easy knowing they'll last!",
+          "arabic": "تونبرود:\nأخبز دفعات طازجة يومياً،\nلذا اطمئن، ستدوم طويلاً!",
+          "control_codes": [],
+          "speaker": "Tunnbrod",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0004",
+          "index": 4,
+          "original": "Tunnbrod:\nThank you very much!",
+          "arabic": "تونبرود:\nشكراً جزيلاً لك!",
+          "control_codes": [],
+          "speaker": "Tunnbrod",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0005",
+          "index": 5,
+          "original": "Burrini:\nI'm sure Banon would love to hear the\nnews. Tell him when you get a chance.",
+          "arabic": "بوريني:\nسيسعد بانون بسماع الخبر.\nأخبره متى ما سنحت لك الفرصة.",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0006",
+          "index": 6,
+          "original": "Burrini:\nHello there!",
+          "arabic": "بوريني:\nمرحباً!",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0007",
+          "index": 7,
+          "original": "Burrini:\nThank you so much for\nsaving me, Musashi.",
+          "arabic": "بوريني:\nشكراً جزيلاً لك على\nإنقاذي يا موساشي.",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0008",
+          "index": 8,
+          "original": "Burrini:\nI've learned my lesson. No more\nbraving danger on my own!",
+          "arabic": "بوريني:\nتعلّمت درسي! لن أخاطر\nبنفسي وحدي بعد الآن!",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0009",
+          "index": 9,
+          "original": "Burrini:\nI'm staying right here and\nhelping Tunnbrod out.",
+          "arabic": "بوريني:\nسأبقى هنا وأساعد\nتونبرود في المخبز.",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0010",
+          "index": 10,
+          "original": "Burrini:\nI'm still getting the hang\nof things, but I hope to\nopen my own shop one day.",
+          "arabic": "بوريني:\nما زلت أتعلم الحرفة، لكني\nآمل أن أفتتح متجري يوماً ما.",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0011",
+          "index": 11,
+          "original": "Burrini:\nTunnbrod makes the \ntastiest bread anywhere.\nI'm learning from the best!",
+          "arabic": "بوريني:\nتونبرود يصنع أشهى خبز في\nالعالم. أتعلم على يد الأفضل!",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0012",
+          "index": 12,
+          "original": "Burrini:\nImagine me a master baker like\nTunnbrod! I'll have to bake lots of\nloaves before I get that good!",
+          "arabic": "بوريني:\nتخيلني خبازة ماهرة مثل تونبرود!\nسأحتاج لخبز الكثير من الأرغفة\nلأصل إلى مستواه!",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0013",
+          "index": 13,
+          "original": "Burrini:\nDo you like bread\nor rice balls better?",
+          "arabic": "بوريني:\nأيهما تفضل أكثر:\nالخبز أم كرات الأرز؟",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0014",
+          "index": 14,
+          "original": "Burrini:\nDon't tell Tunnbrod,\nbut I love them both!",
+          "arabic": "بوريني:\nلا تخبر تونبرود،\nلكني أحبهما كليهما!",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0015",
+          "index": 15,
+          "original": "Burrini:\nDo you like going on\npicnics, Musashi?",
+          "arabic": "بوريني:\nهل تحب النزهات\nيا موساشي؟",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0016",
+          "index": 16,
+          "original": "Burrini:\nThere's nothing like a good meal out\nin the fresh air! Don't you agree?",
+          "arabic": "بوريني:\nلا شيء يضاهي وجبة شهية\nفي الهواء الطلق! ألا توافقني؟",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0017",
+          "index": 17,
+          "original": "Burrini:\nYou're almost there, Musashi!",
+          "arabic": "بوريني:\nأوشكت على الوصول يا موساشي!",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0018",
+          "index": 18,
+          "original": "Burrini:\nI'm behind you all the way. I know\nyou'll get Mycella back for us.",
+          "arabic": "بوريني:\nأنا أدعمك بكل قلبي. أعلم\nأنك ستعيد لنا ميسيلا.",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0019",
+          "index": 19,
+          "original": "Burrini:\nHave a good day!",
+          "arabic": "بوريني:\nأتمنى لك يوماً سعيداً!",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0020",
+          "index": 20,
+          "original": "Burrini:\nThanks for helping me get the\nthrushrooms. I had so much fun!\nLet's go for a picnic sometime.",
+          "arabic": "بوريني:\nشكراً لمساعدتي في جمع الفطر!\nاستمتعت كثيراً، لنخرج في\nنزهة معاً قريباً.",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0021",
+          "index": 21,
+          "original": "Burrini:\nTo show my appreciation,\nI want you to have this.",
+          "arabic": "بوريني:\nتقديراً لك، أريدك أن\nتقبل هذه الهدية.",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1006.CTD:ct001050.ctd:0022",
+          "index": 22,
+          "original": "Burrini:\nAw, you're carrying so much that\nthere's no room for my gift...",
+          "arabic": "بوريني:\nأوه، حقيبتك ممتلئة جداً\nولا مكان لهديتي...",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1006/SY1006.CTD/ct001050.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

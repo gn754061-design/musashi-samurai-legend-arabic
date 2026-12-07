@@ -1,0 +1,2231 @@
+{
+  "archive_id": "G000_SY2100_CTD_40b9b213",
+  "primary_name": "SY2100.CTD",
+  "raw_sha1": "40b9b21342d7d30eba06336750ff334107f39efa",
+  "logical_size": 17536,
+  "is_compressed": 0,
+  "sector_count": 9,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 2100,
+      "member_lba": 173923,
+      "record_index": 1,
+      "name": "SY2100.CTD",
+      "abs_lba": 173934,
+      "iso_offset": 356216832,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G100",
+      "member_id": 3,
+      "member_lba": 572580,
+      "record_index": 13,
+      "name": "SY2100.CTD",
+      "abs_lba": 573627,
+      "iso_offset": 1174788096,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 1,
+      "member_lba": 589250,
+      "record_index": 49,
+      "name": "SY2100.CTD",
+      "abs_lba": 590290,
+      "iso_offset": 1208913920,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 2,
+      "member_lba": 590733,
+      "record_index": 60,
+      "name": "SY2100.CTD",
+      "abs_lba": 592461,
+      "iso_offset": 1213360128,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 3,
+      "member_lba": 592734,
+      "record_index": 37,
+      "name": "SY2100.CTD",
+      "abs_lba": 593231,
+      "iso_offset": 1214937088,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 4,
+      "member_lba": 595329,
+      "record_index": 42,
+      "name": "SY2100.CTD",
+      "abs_lba": 596705,
+      "iso_offset": 1222051840,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 5,
+      "member_lba": 596999,
+      "record_index": 74,
+      "name": "SY2100.CTD",
+      "abs_lba": 598574,
+      "iso_offset": 1225879552,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 9,
+      "member_lba": 603263,
+      "record_index": 38,
+      "name": "SY2100.CTD",
+      "abs_lba": 604185,
+      "iso_offset": 1237370880,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 10,
+      "member_lba": 604428,
+      "record_index": 12,
+      "name": "SY2100.CTD",
+      "abs_lba": 604859,
+      "iso_offset": 1238751232,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 11,
+      "member_lba": 604966,
+      "record_index": 48,
+      "name": "SY2100.CTD",
+      "abs_lba": 605992,
+      "iso_offset": 1241071616,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 12,
+      "member_lba": 606413,
+      "record_index": 39,
+      "name": "SY2100.CTD",
+      "abs_lba": 607962,
+      "iso_offset": 1245106176,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 13,
+      "member_lba": 608313,
+      "record_index": 77,
+      "name": "SY2100.CTD",
+      "abs_lba": 609898,
+      "iso_offset": 1249071104,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 14,
+      "member_lba": 610297,
+      "record_index": 55,
+      "name": "SY2100.CTD",
+      "abs_lba": 611932,
+      "iso_offset": 1253236736,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 15,
+      "member_lba": 612225,
+      "record_index": 47,
+      "name": "SY2100.CTD",
+      "abs_lba": 613153,
+      "iso_offset": 1255737344,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 16,
+      "member_lba": 613560,
+      "record_index": 31,
+      "name": "SY2100.CTD",
+      "abs_lba": 614192,
+      "iso_offset": 1257865216,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 17,
+      "member_lba": 614498,
+      "record_index": 47,
+      "name": "SY2100.CTD",
+      "abs_lba": 615140,
+      "iso_offset": 1259806720,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 18,
+      "member_lba": 617093,
+      "record_index": 57,
+      "name": "SY2100.CTD",
+      "abs_lba": 618811,
+      "iso_offset": 1267324928,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 19,
+      "member_lba": 619085,
+      "record_index": 43,
+      "name": "SY2100.CTD",
+      "abs_lba": 620093,
+      "iso_offset": 1269950464,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    },
+    {
+      "group": "G101",
+      "member_id": 20,
+      "member_lba": 620474,
+      "record_index": 72,
+      "name": "SY2100.CTD",
+      "abs_lba": 622397,
+      "iso_offset": 1274669056,
+      "sector_count": 9,
+      "is_compressed": 0,
+      "logical_size": 17536
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct210000.ctd",
+      "string_count": 142,
+      "entries": [
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0000",
+          "index": 0,
+          "original": "Guard:\nHurry, Your Highness!\nThey're here!\n",
+          "arabic": "الحارس:\nأسرعي يا سموك!\nلقد وصلوا!",
+          "control_codes": [],
+          "speaker": "Guard",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0001",
+          "index": 1,
+          "original": "Princess:\nYes, I know! I must\ncomplete the summoning!",
+          "arabic": "الأميرة:\nنعم، أعلم ذلك!\nسأتمم الاستدعاء!",
+          "control_codes": [],
+          "speaker": "Princess",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0002",
+          "index": 2,
+          "original": "Guard:\nYour Highness!",
+          "arabic": "الحارس:\nيا سموك!",
+          "control_codes": [],
+          "speaker": "Guard",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0003",
+          "index": 3,
+          "original": "Guard:\nYou monsters!",
+          "arabic": "الحارس:\nأيها الوحوش!",
+          "control_codes": [],
+          "speaker": "Guard",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0004",
+          "index": 4,
+          "original": "Guard:\nNo!",
+          "arabic": "الحارس:\nلا!",
+          "control_codes": [],
+          "speaker": "Guard",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0005",
+          "index": 5,
+          "original": "Man:\nAh, there you are. We could have\nworked this out amicably, you know.",
+          "arabic": "الرجل:\nآه، ها أنتِ هنا. كان يمكن حل هذا بشكل\nودي.",
+          "control_codes": [],
+          "speaker": "Man",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0006",
+          "index": 6,
+          "original": "Princess:\nWe are the proud people of the\nAnthedon. If you think we will bow\nto you, you are sorely mistaken.",
+          "arabic": "الأميرة:\nنحن شعب أنثيدون.\nلن نركع لكم\nمهما حدث!",
+          "control_codes": [],
+          "speaker": "Princess",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0007",
+          "index": 7,
+          "original": "Man:\nPrincess Mycella of the Mystics,\nyou clearly misunderstand us.",
+          "arabic": "الرجل:\nالأميرة ميسيلا، أنتِ تسيئين فهمنا\nتماماً.",
+          "control_codes": [],
+          "speaker": "Man",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0008",
+          "index": 8,
+          "original": "Man:\nPresident Gandrake is a fine\nman. Indeed, modern civilization\nowes him a debt of gratitude.\n",
+          "arabic": "الرجل:\nالرئيس غاندريك رجل\nعظيم، والحضارة\nتدين له بالكثير.",
+          "control_codes": [],
+          "speaker": "Man",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0009",
+          "index": 9,
+          "original": "Mycella:\nYour civilization stands\non a foundation of blood!",
+          "arabic": "ميسيلا:\nحضارتكم مبنية\nعلى الدماء!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0010",
+          "index": 10,
+          "original": "Man:\nHow disappointing. I had thought you\nmore reasonable. Take her away!",
+          "arabic": "الرجل:\nيا للخيبة! ظننتكِ أكثر\nعقلانية. خذوها بعيداً!",
+          "control_codes": [],
+          "speaker": "Man",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0011",
+          "index": 11,
+          "original": "Cat:\nAiya! What have we here?",
+          "arabic": "القط:\nآيا! ما الذي لدينا هنا؟",
+          "control_codes": [],
+          "speaker": "Cat",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0012",
+          "index": 12,
+          "original": "One week later...",
+          "arabic": "بعد أسبوع واحد...",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0013",
+          "index": 13,
+          "original": "Musashi:\nI'm all set, whisker dude!",
+          "arabic": "موساشي:\nأنا مستعد يا ذا الشوارب!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0014",
+          "index": 14,
+          "original": "Mew:\nVery good, Musashi.",
+          "arabic": "ميو:\nأحسنت يا موساشي.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0015",
+          "index": 15,
+          "original": "Mew:\nFor one week you survive\ntraining in ways of stray cat.",
+          "arabic": "ميو:\nلقد صمدت أسبوعاً كاملاً\nفي تدريب القط الضال.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0016",
+          "index": 16,
+          "original": "Mew:\nNeeow for final lesson!",
+          "arabic": "ميو:\nالآن حان الدرس الأخير!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0017",
+          "index": 17,
+          "original": "Mew:\nUse left analog stick to\n[0xF950]move[0xF941]. Tilt it hard to run.",
+          "arabic": "ميو:\nحرّك العصا اليسرى [0xF950]للمشي[0xF941].\nأمِلها بقوة كي تركض.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0018",
+          "index": 18,
+          "original": "Mew:\nRight analog stick [0xF950]move\ncamera[0xF941]. Press it in to\nreturn to default angle.",
+          "arabic": "ميو:\nالعصا اليمنى [0xF950]تحرّك الكاميرا[0xF941].\nاضغطها للعودة للزاوية\nالأصلية.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0019",
+          "index": 19,
+          "original": "Mew:\nPress [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941] to [0xF950]jump[0xF941].",
+          "arabic": "ميو:\nاضغط [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941] [0xF950]للقفز[0xF941].",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF955]",
+            "[0xF1B1]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0020",
+          "index": 20,
+          "original": " Left analog stick: [0xF959]Move[0xF941]\nRight analog stick: [0xF959]Rotate camera[0xF941]\n            [0x8140]     [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941]: [0xF959]Jump[0xF941]",
+          "arabic": "العصا اليسرى: [0xF959]الحركة[0xF941]\nالعصا اليمنى: [0xF959]تدوير الكاميرا[0xF941]\n[0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941]: [0xF959]القفز[0xF941]",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF955]",
+            "[0xF1B1]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0021",
+          "index": 21,
+          "original": "Mew:\nPress [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] to [0xF950]strike[0xF941] with katana.\nIt cut light but quick!",
+          "arabic": "ميو:\nاضغط [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] [0xF950]للضرب[0xF941] بالكاتانا.\nضرباتها خفيفة لكنها سريعة!",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0022",
+          "index": 22,
+          "original": "Mew:\nYou use [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941] to [0xF950]talk[0xF941] to people.",
+          "arabic": "ميو:\nاستخدم [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941] [0xF950]للتحدث[0xF941] مع الناس.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF955]",
+            "[0xF1B1]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0023",
+          "index": 23,
+          "original": "Mew:\nPress [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941] to [0xF950]lock onto[0xF941] enemies,\nso you focus attacks on target.",
+          "arabic": "ميو:\nاضغط [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941] [0xF950]لتحديد[0xF941] الأعداء،\nلتركز هجماتك على الهدف.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B3]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0024",
+          "index": 24,
+          "original": "Mew:\nPress [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941] to [0xF950]lock onto[0xF941] enemies,\nso you focus attacks on target.",
+          "arabic": "ميو:\nاضغط [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941] [0xF950]لتحديد[0xF941] الأعداء،\nلتركز هجماتك على الهدف.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0025",
+          "index": 25,
+          "original": "Mew:\nWhile you hold [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941], your [0xF950]focus\ngauge[0xF941] fills in upper left corner\nof screen. I teach you why later.",
+          "arabic": "ميو:\nعند الضغط على [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]، يمتلئ\n[0xF950]عداد التركيز[0xF941] أعلى يسار الشاشة.\nسأعلمك فائدته لاحقاً.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B3]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0026",
+          "index": 26,
+          "original": "Mew:\nWhile you hold [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941], your [0xF950]focus\ngauge[0xF941] fills in upper left corner\nof screen. I teach you why later.",
+          "arabic": "ميو:\nعند الضغط على [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]، يمتلئ\n[0xF950]عداد التركيز[0xF941] أعلى يسار الشاشة.\nسأعلمك فائدته لاحقاً.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0027",
+          "index": 27,
+          "original": "[0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]Lock on[0xF941]\n   [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]Strike[0xF941]",
+          "arabic": "[0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]تحديد الهدف[0xF941]\n[0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]ضرب[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B3]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0028",
+          "index": 28,
+          "original": "[0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]Lock on[0xF941][0xF948]\n   [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]Strike[0xF941][0xF948]",
+          "arabic": "[0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]تحديد الهدف[0xF941][0xF948]\n[0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]ضرب[0xF941][0xF948]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF948]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF948]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0029",
+          "index": 29,
+          "original": "Mew:\nWhen facing many enemies,\nyou strike at closest one.",
+          "arabic": "ميو:\nعندما يحيط بك عدة أعداء،\nفستضرب الأقرب إليك.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0030",
+          "index": 30,
+          "original": "Mew:\nHold down [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941] to\n[0xF950]deflect[0xF941] their attacks.",
+          "arabic": "ميو:\nاضغط مطولاً على [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]\n[0xF950]لصد[0xF941] هجماتهم.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0031",
+          "index": 31,
+          "original": "Mew:\nHold down [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941] to\n[0xF950]deflect[0xF941] their attacks.",
+          "arabic": "ميو:\nاضغط مطولاً على [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]\n[0xF950]لصد[0xF941] هجماتهم.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B3]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0032",
+          "index": 32,
+          "original": "[0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]Defend[0xF941]\n",
+          "arabic": "[0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]الدفاع[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0033",
+          "index": 33,
+          "original": "[0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]Defend[0xF941]",
+          "arabic": "[0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]الدفاع[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B3]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0034",
+          "index": 34,
+          "original": "Mew:\nOnly magic sword\ncan cut these open.",
+          "arabic": "ميو:\nلا يقطع هذه إلا السيف\nالسحري.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0035",
+          "index": 35,
+          "original": "Mew:\nYou can hang from ledges, ah?\nTilt left analog stick up to pull\nyourself up. Tilt down to let go.",
+          "arabic": "ميو:\nيمكنك التعلق بالحواف أيضاً!\nأمِل العصا اليسرى للأعلى للصعود،\nوللأسفل للإفلات.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0036",
+          "index": 36,
+          "original": "Mew:\nNext you learn\nabout [0xF950]carrying[0xF941]!",
+          "arabic": "ميو:\nالآن ستتعلم\nمهارة [0xF950]الحمل[0xF941]!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0037",
+          "index": 37,
+          "original": "Mew:\nI foresee you someday\nsave innocent people.\n",
+          "arabic": "ميو:\nأرى أنك ستنقذ يوماً\nأناساً أبرياء.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0038",
+          "index": 38,
+          "original": "Mew:\nSome maybe cannot\nescape on their own.",
+          "arabic": "ميو:\nبعضهم قد لا يستطيع\nالهرب بمفرده.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0039",
+          "index": 39,
+          "original": "Mew:\nAt such times, you\nmust [0xF950]carry[0xF941] them!",
+          "arabic": "ميو:\nعندها يجب أن\n[0xF950]تحملهم[0xF941] بنفسك!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0040",
+          "index": 40,
+          "original": "Mew:\nStand before people or\nobjects and press [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941].",
+          "arabic": "ميو:\nقف أمام الأشخاص أو الأشياء\nواضغط [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941].",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF955]",
+            "[0xF1B1]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0041",
+          "index": 41,
+          "original": "Mew:\nStand before people or\nobjects and press [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941].",
+          "arabic": "ميو:\nقف أمام الأشخاص أو الأشياء\nواضغط [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941].",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0042",
+          "index": 42,
+          "original": "Mew:\nWith discipline, you may\nlearn to [0xF950]carry[0xF941] enemies also.",
+          "arabic": "ميو:\nبالتدريب يمكنك تعلم\n[0xF950]حمل[0xF941] الأعداء أيضاً.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0043",
+          "index": 43,
+          "original": "Mew:\nWhat wrong? Cat\ngot your tongue?",
+          "arabic": "ميو:\nما الأمر؟ أبلع\nالقط لسانك؟",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0044",
+          "index": 44,
+          "original": "I'm cool.\nUh, run that by me again.",
+          "arabic": "أنا بخير.\nممم، أعد الشرح من فضلك.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0045",
+          "index": 45,
+          "original": "Mew:\nGood! Neeow\npractice!",
+          "arabic": "ميو:\nممتاز! هيا\nتدرّب الآن!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0046",
+          "index": 46,
+          "original": "[0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941]: [0xF959]Carry[0xF941]",
+          "arabic": "[0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941]: [0xF959]حمل[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF955]",
+            "[0xF1B1]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0047",
+          "index": 47,
+          "original": "[0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]Carry[0xF941]",
+          "arabic": "[0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]حمل[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0048",
+          "index": 48,
+          "original": "Mew:\nYou learn quick for wild colt!",
+          "arabic": "ميو:\nتتعلم بسرعة أيها الجامح!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0049",
+          "index": 49,
+          "original": "Mew:\nPress [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] to attack.",
+          "arabic": "ميو:\nاضغط [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] للهجوم.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0050",
+          "index": 50,
+          "original": "[0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] while carrying: [0xF959]Attack[0xF941]",
+          "arabic": "[0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] أثناء الحمل: [0xF959]هجوم[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0051",
+          "index": 51,
+          "original": "Mew:\nPress [0xF953][0xF1AD][0xF940][0xF954][0xF1AF][0xF941] to toss me up into air.",
+          "arabic": "ميو:\nاضغط [0xF953][0xF1AD][0xF940][0xF954][0xF1AF][0xF941] لتقذفني في الهواء.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF954]",
+            "[0xF1AF]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0052",
+          "index": 52,
+          "original": "Mew:\nIf you then press [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] at right\ntime, you can perform [0xF950]spinning\nslash[0xF941] on enemies all around!",
+          "arabic": "ميو:\nثم اضغط [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] في الوقت المناسب\nلتنفّذ [0xF950]الضربة الدوارة[0xF941]\nضد الأعداء حولك!",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0053",
+          "index": 53,
+          "original": "[0xF953][0xF1AD][0xF940][0xF954][0xF1AF][0xF941], then [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]Toss and slash[0xF941]",
+          "arabic": "[0xF953][0xF1AD][0xF940][0xF954][0xF1AF][0xF941] ثم [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]قذف وضربة[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF954]",
+            "[0xF1AF]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0054",
+          "index": 54,
+          "original": "Mew:\nTo put down, press [0xF953][0xF1AD][0xF940][0xF956][0x81A2][0xF941].",
+          "arabic": "ميو:\nللإنزال، اضغط [0xF953][0xF1AD][0xF940][0xF956][0x81A2][0xF941].",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF956]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0055",
+          "index": 55,
+          "original": "Mew:\nTo put down, press [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941] twice.",
+          "arabic": "ميو:\nللإنزال، اضغط [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941] مرتين.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF955]",
+            "[0xF1B1]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0056",
+          "index": 56,
+          "original": "[0xF953][0xF1AD][0xF940][0xF956][0x81A2][0xF941]: [0xF959]Put down[0xF941]\n",
+          "arabic": "[0xF953][0xF1AD][0xF940][0xF956][0x81A2][0xF941]: [0xF959]إنزال[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF956]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0057",
+          "index": 57,
+          "original": "[0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941] twice: [0xF959]Put down[0xF941]",
+          "arabic": "[0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941] مرتين: [0xF959]إنزال[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF955]",
+            "[0xF1B1]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0058",
+          "index": 58,
+          "original": "Mew:\nGood job!",
+          "arabic": "ميو:\nأحسنت صنعاً!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0059",
+          "index": 59,
+          "original": "Mew:\nI set up little challenge deep inside \nforest. Is Musashi ready, I wonder?",
+          "arabic": "ميو:\nأعددتُ تحدياً صغيراً في عمق\nالغابة. هل موساشي مستعد يا ترى؟",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0060",
+          "index": 60,
+          "original": "Solve Mew's puzzle.",
+          "arabic": "حل لغز ميو.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0061",
+          "index": 61,
+          "original": "Mew:\nWhen I found you in forest,\nyou had great oar beside you.\nSo I improve it for you. How you\nlike? It's gift from me to you.",
+          "arabic": "ميو:\nعندما وجدتك في الغابة، كان\nالمجداف العظيم بجانبك فحسّنته\nلك. ما رأيك؟ إنه هديتي لك.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0062",
+          "index": 62,
+          "original": "Mew:\nPress [0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941] to do big damage! But\nit heavy and slow. Be sure you\nuse katana sometimes also.",
+          "arabic": "ميو:\nاضغط [0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941] لإحداث ضرر كبير!\nلكنه ثقيل وبطيء، فاحرص على\nاستخدام الكاتانا أيضاً.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF956]",
+            "[0xF1AE]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0063",
+          "index": 63,
+          "original": "Mew:\nNeow, great oar is very powerful.\nSee red gauge in top left corner?\nThat's your [0xF950]mystical power (MP)[0xF941].",
+          "arabic": "ميو:\nالمجداف العظيم قوي جداً.\nأترى العداد الأحمر أعلى اليسار؟\nتلك هي [0xF950]الطاقة السحرية (MP)[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0064",
+          "index": 64,
+          "original": "Mew:\nUnleashing oar's [0xF950]latent power[0xF941]\nuses some MP. Press [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B6][0xF941] and\n[0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941] at same time to perform.",
+          "arabic": "ميو:\nإطلاق [0xF950]القوة الكامنة[0xF941] يستهلك\nبعض الطاقة. اضغط [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B6][0xF941]\nو [0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941] معاً لتنفيذها.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B6]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF956]",
+            "[0xF1AE]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0065",
+          "index": 65,
+          "original": "Mew:\nReady, young pup?\nDo your trick!",
+          "arabic": "ميو:\nمستعد يا شبل؟\nأرني مهارتك!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0066",
+          "index": 66,
+          "original": "Mew:\nNot bad. That was [0xF950]Maelstrom[0xF941].\nA real eye-opener, ah?",
+          "arabic": "ميو:\nلا بأس! ذلك هو [0xF950]الإعصار الدوامي[0xF941].\nمذهل، أليس كذلك؟",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0067",
+          "index": 67,
+          "original": "Mew:\nBut best save latent power\nfor pinch. Use too much\nand your MP all gone.",
+          "arabic": "ميو:\nلكن ادّخر القوة الكامنة\nللشدائد، وإلا نفدت\nطاقتك بسرعة.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0068",
+          "index": 68,
+          "original": "Mew:\nNeow, at long last, I teach you\ngreatest trick: [0xF950]Duplication[0xF941].",
+          "arabic": "ميو:\nوالآن أخيراً سأعلمك أعظم\nمهارة: [0xF950]النسخ[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0069",
+          "index": 69,
+          "original": "Mew:\nYou can dupe enemy into\nshowing his secrets.",
+          "arabic": "ميو:\nيمكنك خداع العدو\nليكشف لك أسراره.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0070",
+          "index": 70,
+          "original": "Mew:\nFirst, [0xF950]lock onto[0xF941] opponent with [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941].\nThen watch your [0xF950]focus gauge[0xF941] rise.",
+          "arabic": "ميو:\nأولاً [0xF950]حدد[0xF941] الخصم بزر [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941].\nثم راقب امتلاء [0xF950]عداد التركيز[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B3]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0071",
+          "index": 71,
+          "original": "Mew:\nFirst, [0xF950]lock onto[0xF941] opponent with [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941].\nThen watch your [0xF950]focus gauge[0xF941] rise.",
+          "arabic": "ميو:\nأولاً [0xF950]حدد[0xF941] الخصم بزر [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941].\nثم راقب امتلاء [0xF950]عداد التركيز[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0072",
+          "index": 72,
+          "original": "Mew:\nOnce it full, you ready to dupe.",
+          "arabic": "ميو:\nعندما يمتلئ، تصبح جاهزاً للنسخ.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0073",
+          "index": 73,
+          "original": "Mew:\nWhen enemy attack, look for\n[0xF950]sign[0xF941]. Then you press [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] quick!",
+          "arabic": "ميو:\nعندما يهاجم العدو، راقب\n[0xF950]الإشارة[0xF941] ثم اضغط [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] بسرعة!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0074",
+          "index": 74,
+          "original": "Mew:\nDo right and you see how to perform\nthat ability. Time stop while you try.",
+          "arabic": "ميو:\nإن نجحت فسترى طريقة تنفيذ\nالمهارة. سيتوقف الزمن مؤقتاً.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0075",
+          "index": 75,
+          "original": "Mew:\nIf you duplicate command\nsequence, then ability is yours!\n",
+          "arabic": "ميو:\nإن نسخت تسلسل الأزرار،\nتصبح المهارة ملكك!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0076",
+          "index": 76,
+          "original": "Mew:\nThere are different kinds\nof abilities to learn. Some\nuse up MP, others don't.\n",
+          "arabic": "ميو:\nهناك أنواع مختلفة من\nالمهارات، بعضها يستهلك MP\nوبعضها لا.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0077",
+          "index": 77,
+          "original": "Mew:\nHave no fear, Musashi.\nDon't think, feel!\n",
+          "arabic": "ميو:\nلا تخف يا موساشي.\nلا تفكر... بل اشعر!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0078",
+          "index": 78,
+          "original": "Let's do this!\nUh... Huh?\n",
+          "arabic": "هيا بنا!\nممم... ماذا؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0079",
+          "index": 79,
+          "original": "Mew:\nPurrfect! I teach you nothing\nmore today. Neow, listen. ",
+          "arabic": "ميو:\nممتاز! هذا كل ما لدي\nاليوم. والآن استمع جيداً.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0080",
+          "index": 80,
+          "original": "Mew:\nYou must rescue her if you wish to\ngo home. Neow go! You hold much\npromise. Do not disappoint me!",
+          "arabic": "ميو:\nعليك إنقاذها إن أردت العودة\nلموطنك. انطلق الآن! فيك\nأمل كبير، فلا تخيب ظني!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0081",
+          "index": 81,
+          "original": "Mew:\nIf enemy has ability you can duplicate,\ntarget circle is blue when you lock on.",
+          "arabic": "ميو:\nإن كان لدى العدو مهارة قابلة للنسخ،\nتصبح دائرة الاستهداف زرقاء عند تحديده.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0082",
+          "index": 82,
+          "original": "Mew:\nBut if your focus isn't sharp enough,\nyou cannot duplicate. At such times,\nyou must raise focus and try again! ",
+          "arabic": "ميو:\nإن لم يكن تركيزك كافياً، فلن\nتستطيع النسخ. ارفع تركيزك\nوحاول مجدداً!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0083",
+          "index": 83,
+          "original": "[0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941]: [0xF959]Break capsule[0xF941]",
+          "arabic": "[0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941]: [0xF959]تحطيم الكبسولة[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF956]",
+            "[0xF1AE]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0084",
+          "index": 84,
+          "original": "Musashi:\nNot good.",
+          "arabic": "موساشي:\nهذا ليس جيداً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0085",
+          "index": 85,
+          "original": "Musashi:\nYou all right? You're safe now.",
+          "arabic": "موساشي:\nهل أنتِ بخير؟ أنتِ بأمان الآن.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0086",
+          "index": 86,
+          "original": "Mycella:\nYes, thank you.\nWho are you?",
+          "arabic": "ميسيلا:\nنعم، شكراً لك.\nمن أنت؟",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0087",
+          "index": 87,
+          "original": "Musashi:\nMy name's Musashi. I'm gonna\nbe a famous samurai someday!",
+          "arabic": "موساشي:\nاسمي موساشي. سأصبح\nساموراي شهيراً يوماً ما!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0088",
+          "index": 88,
+          "original": "Mycella:\nWait. You must be\nthe hero of legend!",
+          "arabic": "ميسيلا:\nانتظر... لا بد أنك\nالبطل الأسطوري!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0089",
+          "index": 89,
+          "original": "Musashi:\nUh, I don't know about that...\nBut I've crossed space and\ntime to save you!",
+          "arabic": "موساشي:\nممم، لا أعرف عن ذلك...\nلكني عبرت الزمان والمكان\nلإنقاذكِ!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0090",
+          "index": 90,
+          "original": "Mycella:\nWell, it looks like the\nsummoning worked after all.",
+          "arabic": "ميسيلا:\nيبدو أن الاستدعاء\nقد نجح في النهاية.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0091",
+          "index": 91,
+          "original": "Musashi:\nOh, no! She's out cold. I'd\nbetter get her out of here.",
+          "arabic": "موساشي:\nيا إلهي! أُغمي عليها.\nعليّ إخراجها من هنا.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0092",
+          "index": 92,
+          "original": "Gotta save the princess!",
+          "arabic": "يجب أن أنقذ الأميرة!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0093",
+          "index": 93,
+          "original": "Mycella:\nMusashi?",
+          "arabic": "ميسيلا:\nموساشي؟",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0094",
+          "index": 94,
+          "original": "Musashi:\nHey, you awake?\nHold on a sec.",
+          "arabic": "موساشي:\nهل استيقظتِ؟\nانتظري لحظة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0095",
+          "index": 95,
+          "original": "Mycella:\nUm, all right.",
+          "arabic": "ميسيلا:\nحسناً.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0096",
+          "index": 96,
+          "original": "",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0097",
+          "index": 97,
+          "original": "Musashi:\nLooks like we have to jump down.",
+          "arabic": "موساشي:\nيبدو أنه علينا القفز للأسفل.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0098",
+          "index": 98,
+          "original": "Mycella:\nAaah!",
+          "arabic": "ميسيلا:\nآآآه!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0099",
+          "index": 99,
+          "original": "Musashi:\nWhat the--",
+          "arabic": "موساشي:\nما الذي-",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0100",
+          "index": 100,
+          "original": "Musashi:\nWho are you!? Let her go!",
+          "arabic": "موساشي:\nمن أنت؟! اتركها فوراً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0101",
+          "index": 101,
+          "original": "Gandrake:\nOh, you do not fear me,\nboy? What's your name?",
+          "arabic": "غاندريك:\nأوه، ألا تخشاني يا فتى؟\nما اسمك؟",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0102",
+          "index": 102,
+          "original": "Musashi:\nMy name is Musashi! Let\nher go, or you'll regret it!",
+          "arabic": "موساشي:\nاسمي موساشي! اتركها\nوإلا ستندم!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0103",
+          "index": 103,
+          "original": "Gandrake:\nRather impressive.\nMy name is Gandrake.",
+          "arabic": "غاندريك:\nمثير للإعجاب حقاً.\nاسمي غاندريك.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0104",
+          "index": 104,
+          "original": "Gandrake:\nUnfortunately I have other\nbusiness to attend to, so I'm\nafraid you'll have to excuse me.",
+          "arabic": "غاندريك:\nللأسف لدي أعمال أخرى\nأنجزها، لذا أرجو أن\nتعذرني الآن.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0105",
+          "index": 105,
+          "original": "Gandrake:\nFor now, you must content\nyourself with my latest acquisition.",
+          "arabic": "غاندريك:\nأما الآن، فاكتفِ بالتسلية\nمع أحدث ابتكاراتي.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0106",
+          "index": 106,
+          "original": "Gandrake:\nFarewell, Musashi.\nMay we meet again.",
+          "arabic": "غاندريك:\nوداعاً يا موساشي.\nإلى لقاء قريب.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0107",
+          "index": 107,
+          "original": "Musashi:\nCome back, you--!\n",
+          "arabic": "موساشي:\nعُد إلى هنا يا-!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0108",
+          "index": 108,
+          "original": "Mew:\nGandrake here, in person? What could\nthis mean? Well, no time for that.\nFirst we go [0xF950]Antheum[0xF941] to tell chief.",
+          "arabic": "ميو:\nغاندريك بنفسه هنا؟ ما معنى\nهذا؟ لا وقت الآن.\nلنذهب إلى [0xF950]أنثيوم[0xF941] لنخبر الزعيم.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0109",
+          "index": 109,
+          "original": "Musashi:\nAntheum?",
+          "arabic": "موساشي:\nأنثيوم؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0110",
+          "index": 110,
+          "original": "Mew:\nYes, Antheum--home of the [0xF950]Mystics[0xF941],\npeople skilled in arts of magic.",
+          "arabic": "ميو:\nنعم، أنثيوم... موطن [0xF950]الميستيك[0xF941]،\nشعب بارع في فنون السحر.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0111",
+          "index": 111,
+          "original": "Mew:\nThat lady is their princess. She\nthe one who summon you here.",
+          "arabic": "ميو:\nتلك الفتاة هي أميرتهم،\nوهي من استدعتك إلى هنا.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0112",
+          "index": 112,
+          "original": "Mew:\nThey and I go back long way, and\nI want to help them somehow.",
+          "arabic": "ميو:\nتربطني بهم صداقة قديمة،\nوأريد مساعدتهم بأي طريقة.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0113",
+          "index": 113,
+          "original": "Mew:\nWell, off to village neow.\nMuch to learn there!\n",
+          "arabic": "ميو:\nهيا إلى القرية الآن.\nهناك الكثير لتتعلمه!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0114",
+          "index": 114,
+          "original": "You see a motorcycle.\n  [0x8140]Let's take it for a ride!\n  [0x8140]I'll pass.",
+          "arabic": "توجد دراجة نارية هنا.\nهيا نركبها!\nلا، شكراً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0115",
+          "index": 115,
+          "original": "Press the elevator button?\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]Cancel\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]2F\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]1F\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]B1F\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140][0xF959]B2F[0xF941]",
+          "arabic": "هل تضغط زر المصعد؟\nإلغاء\n2F\n1F\nB1F\n[0xF959]B2F[0xF941]",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0116",
+          "index": 116,
+          "original": "Press the elevator button?\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]Cancel\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]2F\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]1F\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140][0xF959]B1F[0xF941]\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]B2F",
+          "arabic": "هل تضغط زر المصعد؟\nإلغاء\n2F\n1F\n[0xF959]B1F[0xF941]\nB2F",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0117",
+          "index": 117,
+          "original": "Press the elevator button?\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]Cancel\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]2F\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140][0xF959]1F[0xF941]\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]B1F\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]B2F",
+          "arabic": "هل تضغط زر المصعد؟\nإلغاء\n2F\n[0xF959]1F[0xF941]\nB1F\nB2F",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0118",
+          "index": 118,
+          "original": "Press the elevator button?\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]Cancel\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140][0xF959]2F[0xF941]\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]1F\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]B1F\n[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]B2F",
+          "arabic": "هل تضغط زر المصعد؟\nإلغاء\n[0xF959]2F[0xF941]\n1F\nB1F\nB2F",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0119",
+          "index": 119,
+          "original": "[0x8140][0x8140]  BIKE SLASHER MUSASHI\n\n[0x8145]Time your strikes to cut through\n[0x8140]galvabots and ninja riders.\n\n[0x8145]Crash through as many barricades\n  as you can!\n\n     [0x8140][0x8140][0x8140][0x8140] [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]Strike[0xF941]\n         Hold [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]Heavy Slash[0xF941]\n             [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]Defend[0xF941]\n",
+          "arabic": "دراجة موساشي القاطعة\n\n[0x8145]اضرب بالتوقيت المناسب لقطع\nالآليين وفرسان النينجا.\n\n[0x8145]حطّم أكبر عدد ممكن\nمن الحواجز!\n\n[0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]ضربة[0xF941]\nاستمر على [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]ضربة قوية[0xF941]\n[0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]الدفاع[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0120",
+          "index": 120,
+          "original": "Mew:\nOh! You gain level, Musashi!\n",
+          "arabic": "ميو:\nأوه! زاد مستواك يا موساشي!\n",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0121",
+          "index": 121,
+          "original": "Mew:\nYou earn experience points with every foe\nyou defeat. Get enough and you gain level!\n\n",
+          "arabic": "ميو:\nتكسب نقاط خبرة مع كل عدو\nتهزمه، ومع جمعها يرتفع مستواك!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0122",
+          "index": 122,
+          "original": "Mew:\nWhen that happen, press [0xF950]START[0xF941] button\nto open menu, then go to \"Status.\"\n",
+          "arabic": "ميو:\nعندها اضغط زر [0xF950]START[0xF941] لفتح\nالقائمة، ثم اختر \"الحالة\".",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0123",
+          "index": 123,
+          "original": "Mew:\nThere you can decide how you\nwant to raise your attributes!",
+          "arabic": "ميو:\nهناك تقرر بنفسك كيف\nتطوّر قدراتك!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0124",
+          "index": 124,
+          "original": "Mew:\nBut remember! You must go to\nmenu in order to get stronger.",
+          "arabic": "ميو:\nلكن تذكر! عليك فتح\nالقائمة لتصبح أقوى.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0125",
+          "index": 125,
+          "original": "Mew:\nSo when you see \"Level Up!!\" do not\nhesitate. Open menu right away and\nblaze your own path to mastery!\n",
+          "arabic": "ميو:\nفإذا رأيت \"مستوى جديد!\"\nلا تتردد، افتح القائمة وارسم\nطريقك نحو الإتقان!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0126",
+          "index": 126,
+          "original": "Mew:\nWhat wrong? Cat got your tongue?",
+          "arabic": "ميو:\nما الأمر؟ هل ابتلع القط لسانك؟",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0127",
+          "index": 127,
+          "original": "Got it, whisker dude!\nActually, let's hear that again.\n",
+          "arabic": "فهمت يا ذا الشوارب!\nفي الواقع، أعد الشرح مجدداً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0128",
+          "index": 128,
+          "original": "Press the START button\nand select [0xF959]Status[0xF941].",
+          "arabic": "اضغط زر START\nواختر [0xF959]الحالة[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0129",
+          "index": 129,
+          "original": "Mew:\nHP stand for health points, and MP\nstand for mystical power. Strength\nand defense are simple enough. Luck\nmakes things go your way more often.",
+          "arabic": "ميو:\nHP هي الصحة وMP الطاقة السحرية.\nالقوة والدفاع واضحان، والحظ\nيجعل الأمور تسير لصالحك أكثر.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0130",
+          "index": 130,
+          "original": "Mew:\nAnd focus help you lock onto\nenemies faster, so it get easier\nto duplicate their techniques!",
+          "arabic": "ميو:\nوالتركيز يسرّع تحديد الأعداء،\nفيسهل عليك نسخ تقنياتهم!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0131",
+          "index": 131,
+          "original": "[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]RESULTS\n\n[0x8140][0x8140]Barricades\n[0x8140][0x8140]Ninja Riders\n[0x8140][0x8140]Galvabots\n[0x8140][0x8140]Blasterbots\n[0x8140][0x8140]Red Ninja Rider\n\n[0x8140][0x8140][0x8140][0x8140][0x8140]                  Prize:",
+          "arabic": "النتائج\n\nالحواجز\nفرسان النينجا\nالآليون\nالآليون المتفجرون\nفارس النينجا الأحمر\n\nالجائزة:",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0132",
+          "index": 132,
+          "original": "1",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0133",
+          "index": 133,
+          "original": "Mew:\nYou use [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] to [0xF950]talk[0xF941] to people.",
+          "arabic": "ميو:\nاستخدم [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] [0xF950]للتحدث[0xF941] مع الناس.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0134",
+          "index": 134,
+          "original": "[0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B6][0xF941]+[0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941]: Unleash [0xF959]latent power[0xF941]",
+          "arabic": "[0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B6][0xF941]+[0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941]: إطلاق [0xF959]القوة الكامنة[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B6]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF956]",
+            "[0xF1AE]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0135",
+          "index": 135,
+          "original": "Press [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941] to charge your focus\ngauge. When hit, press [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] to\n[0xF959]duplicate[0xF941] the enemy's move.",
+          "arabic": "اضغط [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941] لشحن عداد التركيز.\nوعند إصابتك اضغط [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]\n[0xF959]لنسخ[0xF941] حركة العدو.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B3]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0136",
+          "index": 136,
+          "original": "Press [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941] to charge your focus\ngauge. When hit, press [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] to\n[0xF959]duplicate[0xF941] the enemy's move.",
+          "arabic": "اضغط [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941] لشحن عداد التركيز.\nوعند إصابتك اضغط [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]\n[0xF959]لنسخ[0xF941] حركة العدو.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0137",
+          "index": 137,
+          "original": "The elevator moves on its own.",
+          "arabic": "المصعد يتحرك تلقائياً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0138",
+          "index": 138,
+          "original": "Mew:\n[0xF950]Princess of Mystics[0xF941] summon\nyou here but was captured.",
+          "arabic": "ميو:\n[0xF950]أميرة الميستيك[0xF941] استدعتك\nإلى هنا لكنها أُسرت.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0139",
+          "index": 139,
+          "original": "Mew:\nWhat now? Don't you think you\ncarry enough people already?",
+          "arabic": "ميو:\nماذا أيضاً؟ ألا تظن أنك\nتحمل ما يكفي من الناس بالفعل؟",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0140",
+          "index": 140,
+          "original": "Mew:\nBut this time will not be so easy.\nPrepare yourself, young tiger!",
+          "arabic": "ميو:\nلكن هذه المرة لن تكون سهلة.\nاستعد أيها النمر الشاب!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2100.CTD:ct210000.ctd:0141",
+          "index": 141,
+          "original": "[0x8140][0x8140]  BIKE SLASHER MUSASHI\n\n[0x8145]Time your strikes to cut through\n[0x8140]galvabots and ninja riders.\n\n[0x8145]Crash through as many barricades\n  as you can!\n\n     [0x8140][0x8140][0x8140][0x8140] [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]Strike[0xF941]\n         Hold [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]Heavy Slash[0xF941]\n             [0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]Defend[0xF941]\n",
+          "arabic": "دراجة موساشي القاطعة\n\n[0x8145]اضرب بالتوقيت المناسب لقطع\nالآليين وفرسان النينجا.\n\n[0x8145]حطّم أكبر عدد ممكن\nمن الحواجز!\n\n[0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]ضربة[0xF941]\nاستمر على [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF959]ضربة قوية[0xF941]\n[0xF953][0xF1D3][0xF940][0xF958][0xF1B3][0xF953][0xF1D4][0xF940][0xF958][0xF1B5][0xF941]: [0xF959]الدفاع[0xF941]",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B3]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B5]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m2100/SY2100.CTD/ct210000.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "tutorials"
+    }
+  ]
+}

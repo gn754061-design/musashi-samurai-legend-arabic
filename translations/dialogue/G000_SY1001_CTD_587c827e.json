@@ -1,0 +1,1198 @@
+{
+  "archive_id": "G000_SY1001_CTD_587c827e",
+  "primary_name": "SY1001.CTD",
+  "raw_sha1": "587c827e56ca967919ff628da7435beee1823281",
+  "logical_size": 12896,
+  "is_compressed": 0,
+  "sector_count": 7,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1001,
+      "member_lba": 173640,
+      "record_index": 1,
+      "name": "SY1001.CTD",
+      "abs_lba": 173648,
+      "iso_offset": 355631104,
+      "sector_count": 7,
+      "is_compressed": 0,
+      "logical_size": 12896
+    },
+    {
+      "group": "G100",
+      "member_id": 1,
+      "member_lba": 569906,
+      "record_index": 60,
+      "name": "SY1001.CTD",
+      "abs_lba": 571082,
+      "iso_offset": 1169575936,
+      "sector_count": 7,
+      "is_compressed": 0,
+      "logical_size": 12896
+    },
+    {
+      "group": "G100",
+      "member_id": 2,
+      "member_lba": 571260,
+      "record_index": 14,
+      "name": "SY1001.CTD",
+      "abs_lba": 572404,
+      "iso_offset": 1172283392,
+      "sector_count": 7,
+      "is_compressed": 0,
+      "logical_size": 12896
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct00001.ctd",
+      "string_count": 111,
+      "entries": [
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0000",
+          "index": 0,
+          "original": "Transporter (%sF)\n[0x8140][0x8140][0x8140]Cancel",
+          "arabic": "الناقل (%sF)\nإلغاء",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0001",
+          "index": 1,
+          "original": "[0x8140][0x8140][0x8140]%s[0x8265]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0002",
+          "index": 2,
+          "original": "1",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0003",
+          "index": 3,
+          "original": "2",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0004",
+          "index": 4,
+          "original": "3",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0005",
+          "index": 5,
+          "original": "Kiri:\nHi there!",
+          "arabic": "كيري:\nأهلاً بك!",
+          "control_codes": [],
+          "speaker": "Kiri",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0006",
+          "index": 6,
+          "original": "Kiri:\nWhat would you like?",
+          "arabic": "كيري:\nماذا تود أن تطلب؟",
+          "control_codes": [],
+          "speaker": "Kiri",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0007",
+          "index": 7,
+          "original": "I'm here to shop.\nI came to chat.\nI'll see you later.",
+          "arabic": "جئت للتسوق.\nجئت للدردشة.\nأراك لاحقاً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0008",
+          "index": 8,
+          "original": "Kiri:\nRemember to finish your\nice cream before it melts!",
+          "arabic": "كيري:\nتذكر أن تنهي مثلجاتك\nقبل أن تذوب!",
+          "control_codes": [],
+          "speaker": "Kiri",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0009",
+          "index": 9,
+          "original": "Kiri:\nStay cool!",
+          "arabic": "كيري:\nابقَ منتعشاً!",
+          "control_codes": [],
+          "speaker": "Kiri",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0010",
+          "index": 10,
+          "original": "Broccio:\nGreetings!",
+          "arabic": "بروتشيو:\nتحياتي!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0011",
+          "index": 11,
+          "original": "Selfie:\nPeace!",
+          "arabic": "سيلفي:\nسلام!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0012",
+          "index": 12,
+          "original": "Pecorino:\nHowdy do!",
+          "arabic": "بيكورينو:\nأهلاً وسهلاً!",
+          "control_codes": [],
+          "speaker": "Pecorino",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0013",
+          "index": 13,
+          "original": "Taleggio:\nWhat's the story?",
+          "arabic": "تاليجيو:\nما الأخبار؟",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0014",
+          "index": 14,
+          "original": "Molbo:\nHow's it goin'?",
+          "arabic": "مولبو:\nكيف الأحوال؟",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0015",
+          "index": 15,
+          "original": "Bel:\nOh, hi!",
+          "arabic": "بيل:\nآه، مرحباً!",
+          "control_codes": [],
+          "speaker": "Bel",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0016",
+          "index": 16,
+          "original": "Asiago:\nArf!",
+          "arabic": "أسياغو:\nهاو!",
+          "control_codes": [],
+          "speaker": "Asiago",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0017",
+          "index": 17,
+          "original": "Nox:\nYo!",
+          "arabic": "نوكس:\nأهلاً!",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0018",
+          "index": 18,
+          "original": "Chimay:\nHello, young man.",
+          "arabic": "شيماي:\nمرحباً يا بني.",
+          "control_codes": [],
+          "speaker": "Chimay",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0019",
+          "index": 19,
+          "original": "Raclette:\nFine day, isn't it?",
+          "arabic": "راكليت:\nيوم جميل، صحيح؟",
+          "control_codes": [],
+          "speaker": "Raclette",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0020",
+          "index": 20,
+          "original": "Fiore:\nUm...hi.",
+          "arabic": "فيوري:\nممم... مرحباً.",
+          "control_codes": [],
+          "speaker": "Fiore",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0021",
+          "index": 21,
+          "original": "Tomme:\nMeow.",
+          "arabic": "توم:\nمياو.",
+          "control_codes": [],
+          "speaker": "Tomme",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0022",
+          "index": 22,
+          "original": "Colby:\nHey.",
+          "arabic": "كولبي:\nأهلاً.",
+          "control_codes": [],
+          "speaker": "Colby",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0023",
+          "index": 23,
+          "original": "Mimolette:\n[0x8140][0x8140]Hi!",
+          "arabic": "ميموليت:\nمرحباً!",
+          "control_codes": [],
+          "speaker": "Mimolette",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0024",
+          "index": 24,
+          "original": "Hosomaki:\nAlways a pleasure!",
+          "arabic": "هوسوماكي:\nدائماً يسعدني لقاؤك!",
+          "control_codes": [],
+          "speaker": "Hosomaki",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0025",
+          "index": 25,
+          "original": "Hosomaki:\nWhat'll it be today?",
+          "arabic": "هوسوماكي:\nماذا ستطلب اليوم؟",
+          "control_codes": [],
+          "speaker": "Hosomaki",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0026",
+          "index": 26,
+          "original": "I'm here to shop.\nI came to chat.\nI'll see you later.",
+          "arabic": "جئت للتسوق.\nجئت للدردشة.\nأراك لاحقاً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0027",
+          "index": 27,
+          "original": "Hosomaki:\nRolled fresh every morning!",
+          "arabic": "هوسوماكي:\nملفوف طازجاً كل صباح!",
+          "control_codes": [],
+          "speaker": "Hosomaki",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0028",
+          "index": 28,
+          "original": "Hosomaki:\nSee ya next time!",
+          "arabic": "هوسوماكي:\nأراك لاحقاً!",
+          "control_codes": [],
+          "speaker": "Hosomaki",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0029",
+          "index": 29,
+          "original": "Burrini:\nThrushrooms are a special kind of\nmushroom that grows in Manglewood.\nThey're used to make bird medicines.\n",
+          "arabic": "بوريني:\nفطر ثراشروم نوع خاص ينمو\nفي غابة مانغلوود، ويُستخدم\nفي صنع أدوية الطيور.",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0030",
+          "index": 30,
+          "original": "Burrini:\nI'd need about three thrushrooms. Would\nyou go get them for me, Musashi?",
+          "arabic": "بوريني:\nأحتاج ثلاث حبات من فطر ثراشروم. هل\nتحضرها لي يا موساشي؟",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0031",
+          "index": 31,
+          "original": "If you want to get back home in\none piece, don't open that door! ",
+          "arabic": "إن أردت العودة إلى ديارك\nسالماً، فلا تفتح ذلك الباب!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0032",
+          "index": 32,
+          "original": "Mystic:\nHello there.",
+          "arabic": "ميستيك:\nمرحباً بك.",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0033",
+          "index": 33,
+          "original": "Mystic:\nHi!",
+          "arabic": "ميستيك:\nأهلاً!",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0034",
+          "index": 34,
+          "original": "Mystic:\nGood day.",
+          "arabic": "ميستيك:\nطاب يومك.",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0035",
+          "index": 35,
+          "original": "Mystic:\nOh, hello.",
+          "arabic": "ميستيك:\nآه، مرحباً.",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0036",
+          "index": 36,
+          "original": "Bel:\nThe air in that musty old temple was so\nbad for my hair! Does it look all right?",
+          "arabic": "بيل:\nالهواء في ذلك المعبد القديم\nأفسد شعري! هل يبدو بخير؟",
+          "control_codes": [],
+          "speaker": "Bel",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0037",
+          "index": 37,
+          "original": "Bel:\nI hope Mycella's all right...\nOh, what am I worried about?\nShe always manages just fine!",
+          "arabic": "بيل:\nأتمنى أن تكون ميسيلا بخير...\nولكن، ممّ أقلق؟\nإنها تدبّر أمرها دائماً!",
+          "control_codes": [],
+          "speaker": "Bel",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0038",
+          "index": 38,
+          "original": "Molbo:\nMusashi, have you learned Paralyzing\nPalm? Use it to stun enemies. Then\nyou can carry them by pressing [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941]!",
+          "arabic": "مولبو:\nموساشي، هل تعلمت راحة الشلل؟\nاستخدمها لصعق الأعداء، ثم\nاحملهم بالضغط على [0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941]!",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF955]",
+            "[0xF1B1]",
+            "[0xF941]"
+          ],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0039",
+          "index": 39,
+          "original": "Molbo:\nMusashi, have you learned Paralyzing\nPalm? Use it to stun enemies. Then\nyou can carry them by pressing [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]!",
+          "arabic": "مولبو:\nموساشي، هل تعلمت راحة الشلل؟\nاستخدمها لصعق الأعداء ثم\nاحملهم بزر [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]!",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]"
+          ],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0040",
+          "index": 40,
+          "original": "Molbo:\nOnce you pick them up, press [0xF953][0xF1AD][0xF940][0xF954][0xF1AF][0xF941] to toss them\ninto the air. Then you can press [0xF953][0xF1AD][0xF940][0xF954][0xF1AF][0xF941] again to\nkick them or press [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] to slash them.",
+          "arabic": "مولبو:\nبعد حملهم، اضغط [0xF953][0xF1AD][0xF940][0xF954][0xF1AF][0xF941] لقذفهم\nفي الهواء، ثم اضغط [0xF953][0xF1AD][0xF940][0xF954][0xF1AF][0xF941] لركلهم\nأو [0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941] لضربهم بالسيف.",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF954]",
+            "[0xF1AF]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF954]",
+            "[0xF1AF]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]"
+          ],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0041",
+          "index": 41,
+          "original": "Molbo:\nI'd like to pick up a few maidens\nmyself--er, I mean toss a few\nninjaroids around!",
+          "arabic": "مولبو:\nأود أن أحمل بعض حارسات السيوف\nبنفسي... أعني أن أقذف بعض\nالنينجارويد في الهواء!",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0042",
+          "index": 42,
+          "original": "Molbo:\nCan you believe Master Mew knows\nso many incredible techniques?",
+          "arabic": "مولبو:\nأتصدق أن المعلم ميو يتقن\nكل هذه التقنيات المذهلة؟",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0043",
+          "index": 43,
+          "original": "Molbo:\nEspecially that one where he\nwhips out a weapon in each hand!\nI think that's called the, ah...",
+          "arabic": "مولبو:\nخصوصاً تلك التي يشهر فيها\nسلاحاً بكل يد! أظن أنها\nتُدعى... آه...",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0044",
+          "index": 44,
+          "original": "Molbo:\nAt any rate, he may not look like\nmuch, but he's an amazing master!\nI wish I could study under him!",
+          "arabic": "مولبو:\nعلى أي حال، قد لا يبدو مهيباً،\nلكنه معلم رائع حقاً!\nأتمنى لو أتدرب على يديه!",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0045",
+          "index": 45,
+          "original": "Molbo:\nHey, Musashi! How's your training\ncoming along? Learned any new \ntechniques lately?",
+          "arabic": "مولبو:\nأهلاً موساشي! كيف يسير\nتدريبك؟ هل تعلمت تقنيات\nجديدة مؤخراً؟",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0046",
+          "index": 46,
+          "original": "Molbo:\nI've heard there are moves that\nare so tricky, you can't tell\nwhat they're supposed to do.",
+          "arabic": "مولبو:\nسمعت أن هناك حركات خادعة\nجداً لا يمكنك تخمين ما\nتفعله أصلاً.",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0047",
+          "index": 47,
+          "original": "Molbo:\nI wonder if those tricks are of any use\non the battlefield, though. After all,\nwe're warriors, not street performers.",
+          "arabic": "مولبو:\nأتساءل إن كانت تلك الحيل\nتنفع في المعركة، فنحن\nمحاربون لا بهلوانيون.",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0048",
+          "index": 48,
+          "original": "Molbo:\nHey, Musashi... I heard about a\nreally mysterious technique!",
+          "arabic": "مولبو:\nمهلاً موساشي... سمعت عن\nتقنية غامضة للغاية!",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0049",
+          "index": 49,
+          "original": "Molbo:\nBy clearing your mind and\nsteeling your will, you become\ninvulnerable to any attack!",
+          "arabic": "مولبو:\nبتصفية ذهنك وتقوية إرادتك،\nتصبح منيعاً ضد أي هجوم!",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0050",
+          "index": 50,
+          "original": "Molbo:\nOnly thing is, you can't move while\ndoing it. Hmm, I'm not sure how\nuseful that'd be...but who knows?",
+          "arabic": "مولبو:\nالمشكلة فقط أنك لا تستطيع\nالحركة أثناءها. لست متأكداً\nمن جدواها... ولكن من يدري؟",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0051",
+          "index": 51,
+          "original": "Molbo:\nWell, you've really come a long\nway with your training, Musashi.\nMaster Mew must be very proud!",
+          "arabic": "مولبو:\nلقد قطعت شوطاً طويلاً في\nتدريبك يا موساشي. لا بد أن\nالمعلم ميو فخور جداً بك!",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0052",
+          "index": 52,
+          "original": "Molbo:\nI've heard that Master Mew knows a technique\nso secret, nobody has ever managed to\nduplicate it. But I'll bet you could!",
+          "arabic": "مولبو:\nسمعت أن المعلم ميو يعرف تقنية\nسرية لم ينجح أحد في نسخها.\nلكنني أراهن أنك تستطيع!",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0053",
+          "index": 53,
+          "original": "Molbo:\nI can't imagine what it could be,\nbut I'm sure I've got a lot of training\nahead before I can even try it!",
+          "arabic": "مولبو:\nلا أستطيع تخيل ماهيتها،\nلكن أمامي الكثير من التدريب\nقبل أن أجرؤ على تجربتها!",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0054",
+          "index": 54,
+          "original": "Mystic:\nSomebody stop that racket\nbefore I burst an eardrum!",
+          "arabic": "ميستيك:\nفليوقف أحد هذه الضوضاء\nقبل أن تنفجر طبلة أذني!",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0055",
+          "index": 55,
+          "original": "Mystic:\nThank the Anthedon! I thought\nI was going to lose my mind...",
+          "arabic": "ميستيك:\nالحمد لأنثيدون! ظننت\nأنني سأفقد عقلي...",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0056",
+          "index": 56,
+          "original": "Mystic:\nAaah!! Do something before he wakes\nthe dead! Or I make sure he joins 'em!",
+          "arabic": "ميستيك:\nآآه!! افعل شيئاً قبل أن يوقظ\nالموتى، وإلا ألحقته بهم!",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0057",
+          "index": 57,
+          "original": "Mystic:\nAh, sweet silence. That racket\nhad me tearing my hair out!",
+          "arabic": "ميستيك:\nآه، يا للهدوء الجميل. كادت\nتلك الضوضاء تصيبني بالجنون!",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0058",
+          "index": 58,
+          "original": "Broccio:\nI can't take it anymore!\nMake it stop! Make it stop!",
+          "arabic": "بروتشيو:\nلم أعد أحتمل أكثر!\nأوقفوه! أوقفوه!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0059",
+          "index": 59,
+          "original": "Broccio:\nWe're saved! Thank goodness there\nwere no casualties...except Nox.",
+          "arabic": "بروتشيو:\nلقد نجونا! لحسن الحظ لم تقع\nأي إصابات... باستثناء نوكس.",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0060",
+          "index": 60,
+          "original": "Selfie seems enraptured by his own\nperformance, oblivious to all around him.",
+          "arabic": "يبدو سيلفي منتشياً بعزفه،\nغافلاً تماماً عمن حوله.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0061",
+          "index": 61,
+          "original": "Pecorino:\nHow can I concentrate\nwith this cacophony!?",
+          "arabic": "بيكورينو:\nكيف لي أن أركز وسط\nهذا النشاز الفظيع!؟",
+          "control_codes": [],
+          "speaker": "Pecorino",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0062",
+          "index": 62,
+          "original": "Bel:\nYou know, I kind of like\nthis sound. It's so...edgy!",
+          "arabic": "بيل:\nبصراحة، يعجبني هذا الصوت\nنوعاً ما. إنه... جريء!",
+          "control_codes": [],
+          "speaker": "Bel",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0063",
+          "index": 63,
+          "original": "Kiri:\nWhat!? Sorry, I can't hear\na word you're saying!",
+          "arabic": "كيري:\nماذا!؟ عذراً، لا أسمع\nكلمة مما تقول!",
+          "control_codes": [],
+          "speaker": "Kiri",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0064",
+          "index": 64,
+          "original": "Hosomaki:\nDo that kid a favor and quiet him\ndown before I knock him senseless!",
+          "arabic": "هوسوماكي:\nأَسدِ للفتى معروفاً وأسكته\nقبل أن أفقده وعيه بنفسي!",
+          "control_codes": [],
+          "speaker": "Hosomaki",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0065",
+          "index": 65,
+          "original": "Molbo:\nWe must evacuate!\nThat noise will kill us all!",
+          "arabic": "مولبو:\nعلينا إخلاء المكان! هذا\nالضجيج سيقتلنا جميعاً!",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0066",
+          "index": 66,
+          "original": "Chimay:\nCome again? You'll have\nto speak up, young man!",
+          "arabic": "شيماي:\nعفواً؟ عليك أن ترفع\nصوتك قليلاً يا بني!",
+          "control_codes": [],
+          "speaker": "Chimay",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0067",
+          "index": 67,
+          "original": "Pretty day, isn't it?\nHow do you stay so young and pretty?",
+          "arabic": "يوم جميل، أليس كذلك؟\nكيف تحافظين على شبابك وجمالك؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0068",
+          "index": 68,
+          "original": "Chimay:\nWhat? You say I'm pretty?",
+          "arabic": "شيماي:\nماذا؟ تقول إنني جميلة؟",
+          "control_codes": [],
+          "speaker": "Chimay",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0069",
+          "index": 69,
+          "original": "Musashi:\nHuh!?",
+          "arabic": "موساشي:\nهاه!؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0070",
+          "index": 70,
+          "original": "Chimay:\nDon't try to bamboozle me,\nboy! Hmph, youngsters these\ndays are so shameless!",
+          "arabic": "شيماي:\nلا تحاول خداعي يا فتى!\nهمف، شباب هذه الأيام\nلا يستحون!",
+          "control_codes": [],
+          "speaker": "Chimay",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0071",
+          "index": 71,
+          "original": "Chimay:\nWell, bless my buttons!",
+          "arabic": "شيماي:\nيا للطفك يا بني!",
+          "control_codes": [],
+          "speaker": "Chimay",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0072",
+          "index": 72,
+          "original": "Chimay:\nWith honest youngsters like you,\nour people's future is bright!",
+          "arabic": "شيماي:\nبوجود شباب صادقين مثلك،\nفمستقبل شعبنا مشرق!",
+          "control_codes": [],
+          "speaker": "Chimay",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0073",
+          "index": 73,
+          "original": "Chimay:\nHere, have a sip of this. It'll help\nyou onward toward your goal.",
+          "arabic": "شيماي:\nتفضل، ارتشف من هذا.\nسيساعدك في طريقك نحو هدفك.",
+          "control_codes": [],
+          "speaker": "Chimay",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0074",
+          "index": 74,
+          "original": "Raclette:\nChimay's been losing her hearing\nrecently. There must be something\nwe can do to help her...",
+          "arabic": "راكليت:\nبدأت شيماي تفقد سمعها\nمؤخراً. لا بد من وجود\nطريقة لمساعدتها...",
+          "control_codes": [],
+          "speaker": "Raclette",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0075",
+          "index": 75,
+          "original": "Raclette:\nThanks, Musashi! Chimay's so happy!",
+          "arabic": "راكليت:\nشكراً يا موساشي! شيماي سعيدة جداً!",
+          "control_codes": [],
+          "speaker": "Raclette",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0076",
+          "index": 76,
+          "original": "Raclette:\nYou're such a sweet young man.\nWhere were boys like you when\nI was twenty years younger?",
+          "arabic": "راكليت:\nأنت شاب لطيف للغاية.\nأين كان شباب مثلك عندما\nكنت أصغر بعشرين عاماً؟",
+          "control_codes": [],
+          "speaker": "Raclette",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0077",
+          "index": 77,
+          "original": "Taleggio:\nSay, you've got a zoom lens! Tell you\nwhat: let me have it, and I'll make\nsome cards of the great big flyers!",
+          "arabic": "تاليجيو:\nمهلاً، لديك عدسة تقريب!\nأعطني إياها، وسأصنع بطاقات\nللمحلقين الكبار!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0078",
+          "index": 78,
+          "original": "Taleggio:\nAll right! Time to get cracking on some\ncards that are out of this world!",
+          "arabic": "تاليجيو:\nرائع! حان الوقت لصنع بطاقات\nتفوق الخيال!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0079",
+          "index": 79,
+          "original": "Selfie:\nHey, guess what? I heard there's a\ntechnique so awesome, it makes girls'\nhearts flutter and the old young again!",
+          "arabic": "سيلفي:\nاسمع! سمعت عن تقنية مذهلة\nتأسر القلوب وتعيد للشيوخ\nشبابهم!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0080",
+          "index": 80,
+          "original": "Selfie:\nIf you want to be as seriously cool as me,\nyou'll go duplicate that sucker, pronto!",
+          "arabic": "سيلفي:\nإن أردت أن تكون رائعاً مثلي،\nفاذهب وانسخها فوراً!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0081",
+          "index": 81,
+          "original": "Selfie:\nI heard it through the grapevine that\nonly a jungle creature knows the trick.",
+          "arabic": "سيلفي:\nسمعت أن مخلوقاً في الأدغال\nوحده يتقن هذه الخدعة.",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0082",
+          "index": 82,
+          "original": "Selfie:\nWhoa! Your name, like, belongs in\nthe entertainer's hall of fame!",
+          "arabic": "سيلفي:\nواو! اسمك يستحق أن يُخلّد\nفي قاعة مشاهير الفنانين!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0083",
+          "index": 83,
+          "original": "Selfie:\nI just gotta ask you this: Do you think\nyou're Mycella's knight in shining armor?",
+          "arabic": "سيلفي:\nلا بد أن أسألك: هل ترى نفسك\nفارس ميسيلا المغوار؟",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0084",
+          "index": 84,
+          "original": "Selfie:\n'Cause, you know, every knight's\ngotta charge sooner or later.",
+          "arabic": "سيلفي:\nلأن كل فارس، كما تعلم،\nعليه أن يندفع عاجلاً أم آجلاً.",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0085",
+          "index": 85,
+          "original": "Pecorino:\nI get the feeling that this\ntroupe is missing something.",
+          "arabic": "بيكورينو:\nلدي شعور بأن هذه الفرقة\nينقصها شيء ما.",
+          "control_codes": [],
+          "speaker": "Pecorino",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0086",
+          "index": 86,
+          "original": "Pecorino:\nYes, we could use someone with delicate,\nbeautiful, yet dynamic technique!",
+          "arabic": "بيكورينو:\nنعم، نحتاج شخصاً يملك أسلوباً\nرقيقاً وجميلاً وقوياً في آن واحد!",
+          "control_codes": [],
+          "speaker": "Pecorino",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0087",
+          "index": 87,
+          "original": "Pecorino:\nWho would've thought you were the\nentertainer we've been waiting for!",
+          "arabic": "بيكورينو:\nمن كان يظن أنك الفنان\nالذي طالما انتظرناه!",
+          "control_codes": [],
+          "speaker": "Pecorino",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0088",
+          "index": 88,
+          "original": "Pecorino:\nI'll bet everyone would come to\nsee you show off all five swords.",
+          "arabic": "بيكورينو:\nأراهن أن الجميع سيأتون\nليروا استعراضك للسيوف الخمسة.",
+          "control_codes": [],
+          "speaker": "Pecorino",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0089",
+          "index": 89,
+          "original": "Pecorino:\nOnce all this Gandrake business is over,\nwhy don't we put on an act together?",
+          "arabic": "بيكورينو:\nبعد أن تنتهي قصة غاندريك،\nما رأيك أن نقدم عرضاً معاً؟",
+          "control_codes": [],
+          "speaker": "Pecorino",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0090",
+          "index": 90,
+          "original": "Nox:\nHey, you know Fontina, that lady\nat the archives? I think she's hot!",
+          "arabic": "نوكس:\nمهلاً، أتعرف فونتينا في الأرشيف؟\nأراها جذابة للغاية!",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0091",
+          "index": 91,
+          "original": "Nox:\nI get so excited whenever\nthose big glasses look my way!",
+          "arabic": "نوكس:\nأشعر بالحماس كلما نظرت إليّ\nمن خلف نظارتيها الكبيرتين!",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0092",
+          "index": 92,
+          "original": "Nox:\nI've got my eye on Burrini,\nthat lady in the bakery.",
+          "arabic": "نوكس:\nعيني على بوريني، تلك\nالسيدة في المخبز.",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0093",
+          "index": 93,
+          "original": "Nox:\nShe's so sweet and thoughtful,\nit makes me feel all warm inside.",
+          "arabic": "نوكس:\nإنها لطيفة وحنونة جداً،\nتشعرني بالدفء في داخلي.",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0094",
+          "index": 94,
+          "original": "Nox:\nHey, I hear Clochette's\nback in town!",
+          "arabic": "نوكس:\nسمعت أن كلوشيت\nعادت إلى البلدة!",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0095",
+          "index": 95,
+          "original": "Nox:\nShe's no Miss Mannerly, but\nher figure's off the scale!",
+          "arabic": "نوكس:\nليست الأكثر لباقة، لكن\nجاذبيتها تفوق الوصف!",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0096",
+          "index": 96,
+          "original": "Fiore:\nThank you for saving\nme. I was so scared!",
+          "arabic": "فيوري:\nشكراً لإنقاذي.\nلقد كنت خائفة جداً!",
+          "control_codes": [],
+          "speaker": "Fiore",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0097",
+          "index": 97,
+          "original": "Fiore:\nI've got a strange feeling that\nGeldbrenner the inventor is stuck\nsomewhere deep inside the woods.",
+          "arabic": "فيوري:\nلدي شعور غريب بأن المخترع\nغيلدبرينر عالق في أعماق الغابة.",
+          "control_codes": [],
+          "speaker": "Fiore",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0098",
+          "index": 98,
+          "original": "Fiore:\nI've got a funny feeling that\nthe mixologist Leyden is\nsomewhere in Picodon Jungle.",
+          "arabic": "فيوري:\nلدي إحساس بأن ليدن صانع\nالمشروبات موجود في أدغال\nبيكودون.",
+          "control_codes": [],
+          "speaker": "Fiore",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0099",
+          "index": 99,
+          "original": "Fiore:\nI keep having dreams of Mimolette\nstuck somewhere in Mouna Temple.",
+          "arabic": "فيوري:\nتراودني أحلام مستمرة بأن\nميموليت عالقة في معبد مونا.",
+          "control_codes": [],
+          "speaker": "Fiore",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0100",
+          "index": 100,
+          "original": "Fiore:\nHi, Musashi! You'll go\nsave Mycella, won't you?",
+          "arabic": "فيوري:\nأهلاً موساشي! ستذهب\nلإنقاذ ميسيلا، أليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Fiore",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0101",
+          "index": 101,
+          "original": "Colby:\nI'm going to the academy next year!",
+          "arabic": "كولبي:\nسأدخل الأكاديمية العام القادم!",
+          "control_codes": [],
+          "speaker": "Colby",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0102",
+          "index": 102,
+          "original": "Colby:\nAnd I can't wait!",
+          "arabic": "كولبي:\nولا أطيق الانتظار!",
+          "control_codes": [],
+          "speaker": "Colby",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0103",
+          "index": 103,
+          "original": "Colby:\nI wish Mycella were here.",
+          "arabic": "كولبي:\nأتمنى لو كانت ميسيلا هنا.",
+          "control_codes": [],
+          "speaker": "Colby",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0104",
+          "index": 104,
+          "original": "Colby:\nHey, Musashi. Go smack\nthose goons for me!",
+          "arabic": "كولبي:\nأهلاً موساشي. لقّن أولئك\nالأوغاد درساً من أجلي!",
+          "control_codes": [],
+          "speaker": "Colby",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0105",
+          "index": 105,
+          "original": "Mimolette:\nMy boyfriend Colby can't wait to\ngo to the academy next year.",
+          "arabic": "ميموليت:\nصديقي كولبي لا يطيق الانتظار\nلدخول الأكاديمية العام القادم.",
+          "control_codes": [],
+          "speaker": "Mimolette",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0106",
+          "index": 106,
+          "original": "Mimolette:\nAnd neither can I!",
+          "arabic": "ميموليت:\nوأنا مثله تماماً!",
+          "control_codes": [],
+          "speaker": "Mimolette",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0107",
+          "index": 107,
+          "original": "Mimolette:\nI want to play with Mycella again...",
+          "arabic": "ميموليت:\nأريد أن ألعب مع ميسيلا مجدداً...",
+          "control_codes": [],
+          "speaker": "Mimolette",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0108",
+          "index": 108,
+          "original": "Mimolette:\nYou know, I bet Mycella\ncan't wait to see you again!",
+          "arabic": "ميموليت:\nأراهن أن ميسيلا متشوقة\nلرؤيتك مجدداً أيضاً!",
+          "control_codes": [],
+          "speaker": "Mimolette",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0109",
+          "index": 109,
+          "original": "Selfie:\nI've cried too many tears. No,\nthese wounds won't heal till the\nlegendary lute is in my arms!",
+          "arabic": "سيلفي:\nذرفت دموعاً كثيرة. لا،\nلن تندمل جراحي حتى أحتضن\nالعود الأسطوري بين ذراعيّ!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1001.CTD:ct00001.ctd:0110",
+          "index": 110,
+          "original": "Broccio:\nNow that you're a famous\nentertainer, you've got to strive\nto impress your fans even more!",
+          "arabic": "بروتشيو:\nالآن وقد أصبحت فناناً مشهوراً،\nعليك أن تبهر معجبيك أكثر\nفأكثر!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1001/SY1001.CTD/ct00001.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

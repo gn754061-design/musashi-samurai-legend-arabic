@@ -1,0 +1,332 @@
+{
+  "archive_id": "G000_SY1009_CTD_cfb49842",
+  "primary_name": "SY1009.CTD",
+  "raw_sha1": "cfb49842161c12ee1b8234fbca4f3a84b96d90f0",
+  "logical_size": 2912,
+  "is_compressed": 0,
+  "sector_count": 2,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1009,
+      "member_lba": 173684,
+      "record_index": 1,
+      "name": "SY1009.CTD",
+      "abs_lba": 173687,
+      "iso_offset": 355710976,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2912
+    },
+    {
+      "group": "G100",
+      "member_id": 108,
+      "member_lba": 575623,
+      "record_index": 14,
+      "name": "SY1009.CTD",
+      "abs_lba": 575926,
+      "iso_offset": 1179496448,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2912
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001080.ctd",
+      "string_count": 28,
+      "entries": [
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0000",
+          "index": 0,
+          "original": "Mugwort:\nRrgh?",
+          "arabic": "موغورت:\nهمم؟",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0001",
+          "index": 1,
+          "original": "[0x8140]Temper my katana.\n[0x8140]Just say something.\n[0x8140]Sorry to bother you.",
+          "arabic": "اصقل سيف الكاتانا.\nقل لي شيئاً.\nعذراً على الإزعاج.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0002",
+          "index": 2,
+          "original": "Mugwort:\nMug can temper katana. But Mug\nneed two chunks of magic alloy.",
+          "arabic": "موغورت:\nموغ يصقل الكاتانا، لكن موغ يحتاج\nقطعتين من السبيكة السحرية.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0003",
+          "index": 3,
+          "original": "Mugwort:\nMug can temper katana. But Mug\nneed four chunks of magic alloy.",
+          "arabic": "موغورت:\nموغ يصقل الكاتانا، لكن موغ يحتاج\nأربع قطع من السبيكة السحرية.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0004",
+          "index": 4,
+          "original": "Mugwort:\nMug can temper katana. But Mug\nneed six chunks of magic alloy.",
+          "arabic": "موغورت:\nموغ يصقل الكاتانا، لكن موغ يحتاج\nست قطع من السبيكة السحرية.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0005",
+          "index": 5,
+          "original": "Mugwort:\nMug can temper katana. But Mug\nneed eight chunks of magic alloy.",
+          "arabic": "موغورت:\nموغ يصقل الكاتانا، لكن موغ يحتاج\nثماني قطع من السبيكة السحرية.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0006",
+          "index": 6,
+          "original": "Mugwort:\nMusashi's katana perfect.\nMug cannot temper more.",
+          "arabic": "موغورت:\nكاتانا موساشي مثالي.\nموغ لا يستطيع صقله أكثر.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0007",
+          "index": 7,
+          "original": "Mugwort:\nOkay?",
+          "arabic": "موغورت:\nموافق؟",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0008",
+          "index": 8,
+          "original": "Sure, hammer away.\nLet me think about it.",
+          "arabic": "بالتأكيد، ابدأ الطرق.\nدعني أفكر أولاً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0009",
+          "index": 9,
+          "original": "Mugwort:\nOkay.",
+          "arabic": "موغورت:\nحسناً.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0010",
+          "index": 10,
+          "original": "Mugwort:\nBring more magic alloy. Then\nMug make katana stronger.",
+          "arabic": "موغورت:\nأحضر مزيداً من السبيكة،\nوموغ يقوّي الكاتانا.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0011",
+          "index": 11,
+          "original": "Mugwort:\nMug can make Musashi's\nkatana stronger. Only Mug.",
+          "arabic": "موغورت:\nموغ وحده يستطيع جعل\nكاتانا موساشي أقوى.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0012",
+          "index": 12,
+          "original": "Mugwort:\nGood luck.",
+          "arabic": "موغورت:\nحظاً موفقاً.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0013",
+          "index": 13,
+          "original": "Mugwort:\nBye-bye.",
+          "arabic": "موغورت:\nوداعاً.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0014",
+          "index": 14,
+          "original": "Mugwort:\nMug done.",
+          "arabic": "موغورت:\nموغ انتهى.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0015",
+          "index": 15,
+          "original": "Musashi's katana is tempered.\n\nKatana Strength\n+0 [0x81A8] +5",
+          "arabic": "تم صقل كاتانا موساشي.\n\nقوة الكاتانا\n+0 [0x81A8] +5",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0016",
+          "index": 16,
+          "original": "Musashi's katana is tempered.\n\nKatana Strength\n+5 [0x81A8] +10",
+          "arabic": "تم صقل كاتانا موساشي.\n\nقوة الكاتانا\n+5 [0x81A8] +10",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0017",
+          "index": 17,
+          "original": "Musashi's katana is tempered.\n\nKatana Strength\n+10 [0x81A8] +15",
+          "arabic": "تم صقل كاتانا موساشي.\n\nقوة الكاتانا\n+10 [0x81A8] +15",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0018",
+          "index": 18,
+          "original": "Musashi's katana is tempered.\n\nKatana Strength\n+15 [0x81A8] +20",
+          "arabic": "تم صقل كاتانا موساشي.\n\nقوة الكاتانا\n+15 [0x81A8] +20",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0019",
+          "index": 19,
+          "original": "Musashi's katana is tempered.\n\nKatana Strength\n+20 [0x81A8] +25",
+          "arabic": "تم صقل كاتانا موساشي.\n\nقوة الكاتانا\n+20 [0x81A8] +25",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0020",
+          "index": 20,
+          "original": "Mugwort:\nGood. Mug fix Fontina's\nglasses. Give Mug lazulnut.",
+          "arabic": "موغورت:\nجيد. موغ يصلح نظارة\nفونتينا. هات جوزة لازول.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0021",
+          "index": 21,
+          "original": "Mugwort:\nNow, Mug fix.",
+          "arabic": "موغورت:\nالآن موغ يصلحها.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0022",
+          "index": 22,
+          "original": "Musashi hands over the [0xF959]lazulnut[0xF941].",
+          "arabic": "سلّم موساشي [0xF959]جوزة اللازول[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0023",
+          "index": 23,
+          "original": "Musashi hands over the [0xF959]broken glasses[0xF941].",
+          "arabic": "سلّم موساشي [0xF959]النظارات المكسورة[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0024",
+          "index": 24,
+          "original": "Mugwort:\nMug done.",
+          "arabic": "موغورت:\nموغ انتهى.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0025",
+          "index": 25,
+          "original": "Musashi obtains the [0xF959]maiden's glasses[0xF941].",
+          "arabic": "حصل موساشي على [0xF959]نظارات الحارسة[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0026",
+          "index": 26,
+          "original": "Mugwort:\nMug can fix Fontina's glasses.\nBut Mug need lazulnut.",
+          "arabic": "موغورت:\nموغ يصلح نظارات فونتينا،\nلكن موغ يحتاج جوزة لازول.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1009.CTD:ct001080.ctd:0027",
+          "index": 27,
+          "original": "Mugwort:\nGo Roquefort Mine.\nFind nebulite there.",
+          "arabic": "موغورت:\nاذهب لمنجم روكفور.\nستجد النيبولايت هناك.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1009/SY1009.CTD/ct001080.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

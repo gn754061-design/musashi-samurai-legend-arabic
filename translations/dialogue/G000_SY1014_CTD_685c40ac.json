@@ -1,0 +1,153 @@
+{
+  "archive_id": "G000_SY1014_CTD_685c40ac",
+  "primary_name": "SY1014.CTD",
+  "raw_sha1": "685c40acc57bb3988bd32d2109b0e2a245633b2d",
+  "logical_size": 1344,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1014,
+      "member_lba": 173704,
+      "record_index": 1,
+      "name": "SY1014.CTD",
+      "abs_lba": 173706,
+      "iso_offset": 355749888,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 1344
+    },
+    {
+      "group": "G100",
+      "member_id": 113,
+      "member_lba": 576872,
+      "record_index": 9,
+      "name": "SY1014.CTD",
+      "abs_lba": 576972,
+      "iso_offset": 1181638656,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 1344
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001130.ctd",
+      "string_count": 11,
+      "entries": [
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0000",
+          "index": 0,
+          "original": "Shiranzo:\nOh, what do we have here?",
+          "arabic": "شيرانزو:\nأوه، ما الذي لدينا هنا؟",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0001",
+          "index": 1,
+          "original": "Shiranzo:\nMay I help you?",
+          "arabic": "شيرانزو:\nكيف أساعدك؟",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0002",
+          "index": 2,
+          "original": "I need an appraisal.\nGot any words of wisdom?\nSee you later.",
+          "arabic": "أحتاج إلى تقييم.\nهل لديك حكمة تشاركها؟\nأراك لاحقاً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0003",
+          "index": 3,
+          "original": "Shiranzo:\nRemember, all that\nglitters is not gold.",
+          "arabic": "شيرانزو:\nتذكر: ليس كل ما\nيلمع ذهباً.",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0004",
+          "index": 4,
+          "original": "Shiranzo:\nRemember, I'm always on the\nlookout for rare collectibles!",
+          "arabic": "شيرانزو:\nتذكر، أنا أبحث دائماً\nعن التحف النادرة!",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0005",
+          "index": 5,
+          "original": "Shiranzo:\nWhy, this is one of the\nfive legendary artifacts!",
+          "arabic": "شيرانزو:\nيا إلهي! هذه إحدى\nالتحف الأسطورية الخمس!",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0006",
+          "index": 6,
+          "original": "Shiranzo:\nThe eagle goggles let you see the\nHP of any enemy you lock onto.",
+          "arabic": "شيرانزو:\nنظارات النسر تريك صحة\nأي عدو تحدده.",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0007",
+          "index": 7,
+          "original": "Shiranzo:\nThe dragonfly belt lets you perform\na second jump while in the air.",
+          "arabic": "شيرانزو:\nحزام اليعسوب يتيح لك\nقفزة ثانية في الهواء.",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0008",
+          "index": 8,
+          "original": "Shiranzo:\nThe gecko gloves let you scale\ncertain types of surfaces.",
+          "arabic": "شيرانزو:\nقفازات الوزغ تتيح لك\nتسلق بعض الأسطح.",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0009",
+          "index": 9,
+          "original": "Shiranzo:\nThe hare ring fills your\nfocus gauge instantly.",
+          "arabic": "شيرانزو:\nخاتم الأرنب يملأ عداد\nتركيزك فوراً.",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1014.CTD:ct001130.ctd:0010",
+          "index": 10,
+          "original": "Shiranzo:\nThis is a rare and precious object.\nUse it with the utmost care!",
+          "arabic": "شيرانزو:\nهذه قطعة نادرة وثمينة.\nاستخدمها بأقصى عناية!",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1014/SY1014.CTD/ct001130.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

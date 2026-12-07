@@ -1,0 +1,2658 @@
+{
+  "archive_id": "G000_SY1300_CTD_c5ee0176",
+  "primary_name": "SY1300.CTD",
+  "raw_sha1": "c5ee01761d6dd6da7a93ee20b0d30a18ca2e62ba",
+  "logical_size": 29472,
+  "is_compressed": 0,
+  "sector_count": 15,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1300,
+      "member_lba": 173796,
+      "record_index": 1,
+      "name": "SY1300.CTD",
+      "abs_lba": 173812,
+      "iso_offset": 355966976,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 29472
+    },
+    {
+      "group": "G100",
+      "member_id": 2,
+      "member_lba": 571260,
+      "record_index": 20,
+      "name": "SY1300.CTD",
+      "abs_lba": 572474,
+      "iso_offset": 1172426752,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 29472
+    },
+    {
+      "group": "G100",
+      "member_id": 101,
+      "member_lba": 573656,
+      "record_index": 24,
+      "name": "SY1300.CTD",
+      "abs_lba": 574006,
+      "iso_offset": 1175564288,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 29472
+    },
+    {
+      "group": "G100",
+      "member_id": 102,
+      "member_lba": 574120,
+      "record_index": 15,
+      "name": "SY1300.CTD",
+      "abs_lba": 574300,
+      "iso_offset": 1176166400,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 29472
+    },
+    {
+      "group": "G100",
+      "member_id": 114,
+      "member_lba": 576973,
+      "record_index": 12,
+      "name": "SY1300.CTD",
+      "abs_lba": 577163,
+      "iso_offset": 1182029824,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 29472
+    },
+    {
+      "group": "G100",
+      "member_id": 118,
+      "member_lba": 577721,
+      "record_index": 56,
+      "name": "SY1300.CTD",
+      "abs_lba": 578862,
+      "iso_offset": 1185509376,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 29472
+    },
+    {
+      "group": "G101",
+      "member_id": 13,
+      "member_lba": 608313,
+      "record_index": 75,
+      "name": "SY1300.CTD",
+      "abs_lba": 609873,
+      "iso_offset": 1249019904,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 29472
+    },
+    {
+      "group": "G103",
+      "member_id": 9,
+      "member_lba": 675910,
+      "record_index": 75,
+      "name": "SY1300.CTD",
+      "abs_lba": 677692,
+      "iso_offset": 1387913216,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 29472
+    },
+    {
+      "group": "G103",
+      "member_id": 10,
+      "member_lba": 678087,
+      "record_index": 32,
+      "name": "SY1300.CTD",
+      "abs_lba": 679457,
+      "iso_offset": 1391527936,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 29472
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct030000.ctd",
+      "string_count": 251,
+      "entries": [
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0000",
+          "index": 0,
+          "original": "Mrs. Tilsit:\nHi, Musashi!\n",
+          "arabic": "السيدة تيلسيت:\nأهلاً يا موساشي!\n",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0001",
+          "index": 1,
+          "original": "Mrs. Tilsit:\nSchool is back in session, but I'm\nstill missing two of my star pupils.",
+          "arabic": "السيدة تيلسيت:\nعادت الدراسة من جديد، لكن اثنتين\nمن أفضل طالباتي ما زالتا غائبتين.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0002",
+          "index": 2,
+          "original": "Mrs. Tilsit:\nI have a feeling you'd like\nto meet them. They're the\ntwin Maidens of Fire.",
+          "arabic": "السيدة تيلسيت:\nلديّ شعور أنك سترغب في\nلقائهما. إنهما التوأم عذراوا\nالنار.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0003",
+          "index": 3,
+          "original": "Musashi:\nYou serious?",
+          "arabic": "موساشي:\nأتتكلمين بجد؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0004",
+          "index": 4,
+          "original": "Mrs. Tilsit:\nBut of course! Mirabo and Maribo\nare their names, and they've been\nabsent for some time now.",
+          "arabic": "السيدة تيلسيت:\nبكل تأكيد! اسمهما ميرابو\nوماريبو، وقد تغيّبتا عن\nالدراسة منذ مدة.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0005",
+          "index": 5,
+          "original": "Mrs. Tilsit:\nWould you please try\nto find them for me?",
+          "arabic": "السيدة تيلسيت:\nهل يمكنك البحث عنهما\nمن أجلي لو سمحت؟",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0006",
+          "index": 6,
+          "original": "I'll try to hand them in on time.\nI'm sick of homework.",
+          "arabic": "سأحاول تسليمهما في الموعد.\nسئمت من الواجبات المنزلية.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0007",
+          "index": 7,
+          "original": "Mrs. Tilsit:\nGood answer!",
+          "arabic": "السيدة تيلسيت:\nإجابة رائعة!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0008",
+          "index": 8,
+          "original": "Mrs. Tilsit:\nI heard they went in the direction\nof Mt. Terroir, a volcano that's\nshown signs of activity recently.",
+          "arabic": "السيدة تيلسيت:\nسمعت أنهما توجهتا نحو جبل\nتيروار، وهو بركان ظهرت عليه\nعلامات نشاط مؤخراً.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0009",
+          "index": 9,
+          "original": "Mrs. Tilsit:\nThe locals claim that something has\nangered the volcano's spirit. The twins\napparently set out to appease it.",
+          "arabic": "السيدة تيلسيت:\nيزعم السكان أن شيئاً ما أغضب\nروح البركان، ويبدو أن التوأم\nانطلقتا لتهدئتها.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0010",
+          "index": 10,
+          "original": "Mrs. Tilsit:\nThough young, they are devoted\nto their duty and to each other.",
+          "arabic": "السيدة تيلسيت:\nرغم صغر سنهما، فهما مخلصتان\nلواجبهما ولبعضهما البعض.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0011",
+          "index": 11,
+          "original": "Mrs. Tilsit:\nAs you may have heard,\ntheir powers only manifest\nwhen they are together.",
+          "arabic": "السيدة تيلسيت:\nوكما قد تكون سمعت، لا\nتظهر قوتهما إلا عندما\nتكونان معاً.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0012",
+          "index": 12,
+          "original": "Mrs. Tilsit:\nOh, I wish I could have\ntalked them out of going.\nI hope they're all right!",
+          "arabic": "السيدة تيلسيت:\nليتني منعتهما من الذهاب.\nأتمنى أن تكونا بخير!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0013",
+          "index": 13,
+          "original": "Mrs. Tilsit:\nI'm sure they don't\ncall it Mt. Terroir for\nnothing. Do take care!",
+          "arabic": "السيدة تيلسيت:\nأجزم أنهم لم يسمّوه\nجبل تيروار عبثاً. انتبه\nلنفسك جيداً!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0014",
+          "index": 14,
+          "original": "Mrs. Tilsit:\nThat'll be on your report\ncard, young man!",
+          "arabic": "السيدة تيلسيت:\nسأدوّن ذلك في بطاقة\nدرجاتك يا فتى!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0015",
+          "index": 15,
+          "original": "Musashi:\nHang in there!\nI'll get you out!",
+          "arabic": "موساشي:\nتماسكي!\nسأخرجك من هنا!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0016",
+          "index": 16,
+          "original": "Musashi:\nHrm, it won't open.",
+          "arabic": "موساشي:\nهمم، لا يُفتح.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0017",
+          "index": 17,
+          "original": "Riesling:\nHey, stop! What's the big idea?",
+          "arabic": "ريسلينغ:\nمهلاً، توقف! ما الذي تفعله؟",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0018",
+          "index": 18,
+          "original": "Riesling:\nDon't touch that!",
+          "arabic": "ريسلينغ:\nلا تلمس ذلك!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0019",
+          "index": 19,
+          "original": "Musashi:\nGuess I'll just have\nto cut it down.",
+          "arabic": "موساشي:\nأظن أنني سأضطر إلى\nقطعه وحسب.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0020",
+          "index": 20,
+          "original": "Riesling:\nI said, don't touch...",
+          "arabic": "ريسلينغ:\nقلت لك لا تلمس...",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0021",
+          "index": 21,
+          "original": "Riesling:\nWait a minute. You're that\nMoo Slashie guy, aren't you?",
+          "arabic": "ريسلينغ:\nانتظر لحظة. أنت ذلك المدعو\nمو سلاشي، أليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0022",
+          "index": 22,
+          "original": "Musashi:\nHey there. Tell me\nhow this works.",
+          "arabic": "موساشي:\nأهلاً بك. أخبرني كيف\nتعمل هذه الآلة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0023",
+          "index": 23,
+          "original": "Riesling:\nHaha! What a pinhead! Don't\nyou know we're enemies? No\nway am I gonna tell you that!",
+          "arabic": "ريسلينغ:\nهاها! يا لك من مغفل! ألا\nتعلم أننا أعداء؟ مستحيل\nأن أخبرك بذلك!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0024",
+          "index": 24,
+          "original": "Musashi:\nWhat's your--!\nOh, I get it. You\ndon't know, either.",
+          "arabic": "موساشي:\nما مشكلت--! آه،\nفهمت الأمر. أنت أيضاً\nلا تعرف كيف تعمل.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0025",
+          "index": 25,
+          "original": "Riesling:\nHa! I do too! I run this place!\nI'm Riesling, director of...um,\nuh, security for Gandrake.",
+          "arabic": "ريسلينغ:\nبلى أعرف! أنا أدير المكان!\nأنا ريسلينغ، مدير... همم،\nالأمن في شركة غاندريك.",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0026",
+          "index": 26,
+          "original": "Riesling:\nI'm wicked popular!",
+          "arabic": "ريسلينغ:\nولدي شعبية هائلة!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0027",
+          "index": 27,
+          "original": "Musashi:\nWow, so you're the\nman. Props to you,\ndude. That's so cool!",
+          "arabic": "موساشي:\nيا سلام، إذن أنت الرجل\nالمهم هنا. أحييك يا\nصاح، هذا رائع حقاً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0028",
+          "index": 28,
+          "original": "Riesling:\nHeh, yeah...\nI guess.",
+          "arabic": "ريسلينغ:\nهيه، أجل...\nأظن ذلك.",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0029",
+          "index": 29,
+          "original": "Musashi:\nSo you must know all\nabout this machine!",
+          "arabic": "موساشي:\nإذن لا بد أنك تعرف كل\nشيء عن هذه الآلة!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0030",
+          "index": 30,
+          "original": "Riesling:\nThis? It's a...\"pyroclastic, uh, modulator.\"",
+          "arabic": "ريسلينغ:\nهذه؟ إنها... \"معدّل بركاني، آه، للحمم.\"",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0031",
+          "index": 31,
+          "original": "Riesling:\nThe manual's...uh...missing, but the\nmachine is supposed to use the\nmaidens' powers to stop the volcano.",
+          "arabic": "ريسلينغ:\nالدليل... آه... مفقود، لكن الآلة\nمفترض أن تستخدم قوة حارسات السيوف\nلإيقاف البركان.",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0032",
+          "index": 32,
+          "original": "Musashi:\nReally? Naw, I'd forget about\nit if I were you. It won't work.",
+          "arabic": "موساشي:\nحقاً؟ لا، لو كنت مكانك لنسيت\nالأمر. لن تنجح أبداً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0033",
+          "index": 33,
+          "original": "Musashi:\nHaven't you heard? There are\ntwo Maidens of Fire, and you \nneed both of 'em to do anything!",
+          "arabic": "موساشي:\nألم تسمع؟ هناك عذراوان للنار،\nوتحتاج إليهما معاً لتفعل أي شيء!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0034",
+          "index": 34,
+          "original": "Riesling:\nYou can't fool me!",
+          "arabic": "ريسلينغ:\nلن تستطيع خداعي!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0035",
+          "index": 35,
+          "original": "Riesling:\nMaiden magic is plenty powerful.\nWhat do we need two of 'em for?",
+          "arabic": "ريسلينغ:\nسحر الحارسة الواحدة قوي بما\nيكفي. فيمَ نحتاج إلى اثنتين؟",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0036",
+          "index": 36,
+          "original": "ALL RIGHT, PEOPLE!\n     FIRE IT UP!",
+          "arabic": "حسناً يا شباب!\n     شغّلوها الآن!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0037",
+          "index": 37,
+          "original": "Musashi:\nUh-oh!",
+          "arabic": "موساشي:\nيا إلهي!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0038",
+          "index": 38,
+          "original": "Musashi:\nWhat was that?",
+          "arabic": "موساشي:\nما كان ذلك؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0039",
+          "index": 39,
+          "original": "Riesling:\nHey! What's going on?",
+          "arabic": "ريسلينغ:\nمهلاً! ما الذي يحدث؟",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0040",
+          "index": 40,
+          "original": "Ninja Lab Tech:\nI don't know! It's out of control!\nThe core power is going haywire!",
+          "arabic": "فني مختبر النينجا:\nلا أدري! لقد خرجت عن السيطرة!\nطاقة النواة تتضخم بجنون!",
+          "control_codes": [],
+          "speaker": "Ninja Lab Tech",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0041",
+          "index": 41,
+          "original": "Ninja Lab Tech:\nWe may have miscalculated...",
+          "arabic": "فني مختبر النينجا:\nربما أخطأنا في الحسابات...",
+          "control_codes": [],
+          "speaker": "Ninja Lab Tech",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0042",
+          "index": 42,
+          "original": "Musashi:\nWhat's that roar?",
+          "arabic": "موساشي:\nما هذا الزئير؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0043",
+          "index": 43,
+          "original": "Riesling:\nGuess we've woken up the\nbeast. We're outta here.",
+          "arabic": "ريسلينغ:\nيبدو أننا أيقظنا الوحش.\nلننسحب من هنا فوراً.",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0044",
+          "index": 44,
+          "original": "Riesling:\nI'm leaving cleanup\nduty to you!",
+          "arabic": "ريسلينغ:\nسأترك مهمة التنظيف\nلك!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0045",
+          "index": 45,
+          "original": "Musashi:\nSo you're a\nMaiden of Fire?",
+          "arabic": "موساشي:\nإذن أنتِ إحدى\nعذراوَي النار؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0046",
+          "index": 46,
+          "original": "Mirabo:\nThat's right. My name's\nMirabo. Who are you?",
+          "arabic": "ميرابو:\nصحيح. اسمي ميرابو.\nومن أنت؟",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0047",
+          "index": 47,
+          "original": "Musashi:\nI'm Musashi!",
+          "arabic": "موساشي:\nأنا موساشي!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0048",
+          "index": 48,
+          "original": "Mirabo:\nWhoa, you're Musashi? I\nwasn't expecting someone\nso young and handsome!",
+          "arabic": "ميرابو:\nيا للروعة، أنت موساشي؟ لم\nأتوقع أن تكون بهذا الشباب\nوالوسامة!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0049",
+          "index": 49,
+          "original": "Mirabo:\nHmm... Yes, you'll do nicely.",
+          "arabic": "ميرابو:\nهمم... أجل، أنت مناسب.",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0050",
+          "index": 50,
+          "original": "Musashi:\nWh-what?",
+          "arabic": "موساشي:\nم-ماذا؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0051",
+          "index": 51,
+          "original": "Musashi:\nAre you okay?",
+          "arabic": "موساشي:\nهل أنتِ بخير؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0052",
+          "index": 52,
+          "original": "Mirabo:\nYep, I'm fine!",
+          "arabic": "ميرابو:\nأجل، أنا بخير!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0053",
+          "index": 53,
+          "original": "Mirabo:\nSee, I can't use my maidenly powers\nunless Maribo is with me. I'll bet\nthat's why that machine didn't work!",
+          "arabic": "ميرابو:\nاسمع، لا أستطيع استخدام قواي\nإلا بوجود ماريبو معي. أراهن أن\nهذا سبب فشل تلك الآلة!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0054",
+          "index": 54,
+          "original": "Musashi:\nYeah, you may be right.\nSo where is she?",
+          "arabic": "موساشي:\nأجل، ربما معك حق.\nإذن أين هي الآن؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0055",
+          "index": 55,
+          "original": "Mirabo: \nWho knows? They carted her\noff somewhere without a word.",
+          "arabic": "ميرابو:\nمن يدري؟ لقد أخذوها إلى مكان\nما دون أن ينطقوا بكلمة.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0056",
+          "index": 56,
+          "original": "Musashi:\nHmm... I'll check up on\nher as soon as I can.\nFirst, let's get you home.",
+          "arabic": "موساشي:\nهمم... سأبحث عنها بأسرع\nما يمكن. أولاً، دعينا نعيدك\nإلى الوطن.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0057",
+          "index": 57,
+          "original": "Mirabo:\nOkay!",
+          "arabic": "ميرابو:\nحسناً!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0058",
+          "index": 58,
+          "original": "Mirabo:\nOh, no! I can't take\na single step!",
+          "arabic": "ميرابو:\nآه، لا! لا أستطيع\nالمشي خطوة واحدة!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0059",
+          "index": 59,
+          "original": "Musashi:\nAre you serious?",
+          "arabic": "موساشي:\nهل تمزحين؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0060",
+          "index": 60,
+          "original": "Mirabo:\nHonest! I feel so drained\nfrom that terrible machine\nthey stuck me in!",
+          "arabic": "ميرابو:\nصدقني! أشعر بإرهاق شديد\nبسبب تلك الآلة الفظيعة التي\nحبسوني فيها!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0061",
+          "index": 61,
+          "original": "Mirabo:\nHelp me out, would\nyou? Please?",
+          "arabic": "ميرابو:\nهل يمكنك مساعدتي؟\nأرجوك؟",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0062",
+          "index": 62,
+          "original": "Musashi:\nOh, all right. Buckle up and get\nready for the ride of your life!",
+          "arabic": "موساشي:\nحسناً، لا بأس. تمسّكي جيداً\nواستعدي لأروع رحلة في حياتك!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0063",
+          "index": 63,
+          "original": "Mirabo:\nYay!",
+          "arabic": "ميرابو:\nرائع!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0064",
+          "index": 64,
+          "original": "Musashi:\nWell, don't you have\nsomething to say?",
+          "arabic": "موساشي:\nألا يوجد شيء تريدين\nقوله الآن؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0065",
+          "index": 65,
+          "original": "Mirabo:\n(I'm sorry, Mrs. Tilsit.)",
+          "arabic": "ميرابو:\n(عذراً يا سيدة تيلسيت.)",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0066",
+          "index": 66,
+          "original": "Musashi:\nWe can't hear you.",
+          "arabic": "موساشي:\nلم نسمعك جيداً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0067",
+          "index": 67,
+          "original": "Mirabo:\nI'm sorry, Mrs. Tilsit!",
+          "arabic": "ميرابو:\nآسفة يا سيدة تيلسيت!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0068",
+          "index": 68,
+          "original": "Mrs. Tilsit:\nWe've been worried sick!\nWhere is your sister?",
+          "arabic": "السيدة تيلسيت:\nكنا قلقين عليكِ بشدة!\nأين أختكِ؟",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0069",
+          "index": 69,
+          "original": "Mirabo:\nThe men from Gandrake\ntook her away.",
+          "arabic": "ميرابو:\nلقد أخذها رجال غاندريك\nمعهم.",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0070",
+          "index": 70,
+          "original": "Mrs. Tilsit:\nOh, dear!",
+          "arabic": "السيدة تيلسيت:\nيا إلهي!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0071",
+          "index": 71,
+          "original": "Musashi:\nNo worries, teach.\nI'll save her!",
+          "arabic": "موساشي:\nلا تقلقي يا معلمة.\nسأنقذها بالتأكيد!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0072",
+          "index": 72,
+          "original": "Mrs. Tilsit:\nYes, please do!",
+          "arabic": "السيدة تيلسيت:\nنعم، أرجوك!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0073",
+          "index": 73,
+          "original": "Mrs. Tilsit:\nMirabo, you may be a Maiden of\nFire, but you're still just a child.",
+          "arabic": "السيدة تيلسيت:\nميرابو، قد تكونين حارسة النار،\nلكنكِ ما زلتِ مجرد طفلة.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0074",
+          "index": 74,
+          "original": "Mrs. Tilsit:\nPromise me you'll\nstay out of danger!",
+          "arabic": "السيدة تيلسيت:\nعديني أن تبتعدي عن\nالخطر!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0075",
+          "index": 75,
+          "original": "Mirabo:\nYes, Mrs. Tilsit. I'll\nsteer clear of danger.",
+          "arabic": "ميرابو:\nحاضر يا سيدة تيلسيت.\nسأبتعد عن الخطر.",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0076",
+          "index": 76,
+          "original": "Mrs. Tilsit:\nGood girl! Then this is all\njust water under the bridge.",
+          "arabic": "السيدة تيلسيت:\nفتاة مطيعة! إذن لننسَ\nما حدث ونطوِ الصفحة.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0077",
+          "index": 77,
+          "original": "Mrs. Tilsit:\nNow, I want you to write\na ten-page essay titled\n\"There's No Place Like Home.\"",
+          "arabic": "السيدة تيلسيت:\nوالآن، أريدكِ أن تكتبي مقالاً\nمن عشر صفحات بعنوان:\n\"لا مكان يضاهي الوطن.\"",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0078",
+          "index": 78,
+          "original": "Mirabo:\nHuh? Wait a sec! Didn't you just\nsay this is water under the bridge?",
+          "arabic": "ميرابو:\nهاه؟ لحظة! ألم تقولي للتو\nإننا سنطوي الصفحة؟",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0079",
+          "index": 79,
+          "original": "Mrs. Tilsit:\nThat was mercy.\nThis is discipline.",
+          "arabic": "السيدة تيلسيت:\nتلك كانت رحمة.\nأما هذا فتأديب.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0080",
+          "index": 80,
+          "original": "Mirabo:\nAw!",
+          "arabic": "ميرابو:\nآآه!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0081",
+          "index": 81,
+          "original": "Mrs. Tilsit:\nThank you so much, Musashi.\nThis incident has reminded me\nwhat it means to be a teacher.",
+          "arabic": "السيدة تيلسيت:\nشكراً جزيلاً لك يا موساشي.\nذكّرتني هذه الحادثة بمعنى\nأن أكون معلمة.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0082",
+          "index": 82,
+          "original": "Musashi:\nWell, they say that there's\nno better way to learn\nthan to be a teacher.",
+          "arabic": "موساشي:\nحسناً، يقولون إنه لا توجد\nطريقة أفضل للتعلم من أن\nتكون معلماً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0083",
+          "index": 83,
+          "original": "Mrs. Tilsit:\nExactly.",
+          "arabic": "السيدة تيلسيت:\nبالضبط.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0084",
+          "index": 84,
+          "original": "Mrs. Tilsit:\nOh, that reminds me.",
+          "arabic": "السيدة تيلسيت:\nآه، هذا يذكّرني.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0085",
+          "index": 85,
+          "original": "Mrs. Tilsit:\nWe've always been told\nthis should go to a hero\nin a time of crisis.",
+          "arabic": "السيدة تيلسيت:\nقيل لنا دائماً إن هذه يجب أن\nتُمنح لبطل في وقت الشدة.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0086",
+          "index": 86,
+          "original": "Mrs. Tilsit:\nI'd say you fit\nthat description.",
+          "arabic": "السيدة تيلسيت:\nهذا ينطبق عليك\nتماماً.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0087",
+          "index": 87,
+          "original": "Musashi obtains [0x819B][0x819B][0x819B].",
+          "arabic": "حصل موساشي على [0x819B][0x819B][0x819B].",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0088",
+          "index": 88,
+          "original": "Musashi:\nThanks!",
+          "arabic": "موساشي:\nشكراً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0089",
+          "index": 89,
+          "original": "Musashi:\nYou listen to your\nteacher, got it?",
+          "arabic": "موساشي:\nاستمعي لكلام معلمتك،\nمفهوم؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0090",
+          "index": 90,
+          "original": "Mirabo:\nI'll do my best!",
+          "arabic": "ميرابو:\nسأبذل جهدي!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0091",
+          "index": 91,
+          "original": "Mrs. Tilsit:\nYou'd better!",
+          "arabic": "السيدة تيلسيت:\nيفضل أن تفعلي!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0092",
+          "index": 92,
+          "original": "Mirabo:\nAhahaha!\n",
+          "arabic": "ميرابو:\nأهاهاها!\n",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0093",
+          "index": 93,
+          "original": "Your inventory is full.",
+          "arabic": "حقيبتك ممتلئة.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0094",
+          "index": 94,
+          "original": "Mrs. Tilsit:\nI'm not sure what this is for,\nbut I want you to have it. I'm\nsure it will come in handy.",
+          "arabic": "السيدة تيلسيت:\nلست متأكدة من فائدتها،\nلكنني أريدك أن تأخذها.\nأنا واثقة أنها ستفيدك.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0095",
+          "index": 95,
+          "original": "Mrs. Tilsit:\nCome back after you've\nlightened your load.",
+          "arabic": "السيدة تيلسيت:\nعُد بعد أن تخفف حمولتك.",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0096",
+          "index": 96,
+          "original": "Mirabo:\nHi, Musashi! Listen.\nI've decided to head\nto Nebulium Tower.",
+          "arabic": "ميرابو:\nمرحباً موساشي! اسمع.\nلقد قررت الذهاب إلى\nبرج نيبوليوم.",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0097",
+          "index": 97,
+          "original": "Musashi:\nWait a minute! You promised\nMrs. Tilsit you'd stay put. And\ndon't you have an essay to write?",
+          "arabic": "موساشي:\nانتظري لحظة! لقد وعدتِ السيدة\nتيلسيت بالبقاء هنا. أليس لديكِ\nمقال عليكِ كتابته أيضاً؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0098",
+          "index": 98,
+          "original": "Mirabo:\nYeah... But I think they're\nkeeping Maribo there!",
+          "arabic": "ميرابو:\nأجل... لكنني أعتقد أنهم\nيحتجزون ماريبو هناك!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0099",
+          "index": 99,
+          "original": "Musashi:\nReally?",
+          "arabic": "موساشي:\nحقاً؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0100",
+          "index": 100,
+          "original": "Then I'll go get her!\nEh, she'll find her way home.",
+          "arabic": "إذن سأذهب لإحضارها!\nدعيها، ستجد طريقها بنفسها.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0101",
+          "index": 101,
+          "original": "Mirabo:\nYou will!? Oh, Musashi,\nyou're the best!",
+          "arabic": "ميرابو:\nحقاً ستفعل؟! أوه موساشي،\nأنت الأروع على الإطلاق!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0102",
+          "index": 102,
+          "original": "Mirabo:\nYou're mean!",
+          "arabic": "ميرابو:\nأنت قاسٍ جداً!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0103",
+          "index": 103,
+          "original": "Musashi:\nWait. What makes you think\nshe's at Nebulium Tower?",
+          "arabic": "موساشي:\nمهلاً. ما الذي يجعلكِ تعتقدين\nأنها في برج نيبوليوم؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0104",
+          "index": 104,
+          "original": "Mirabo:\nI saw her in my mind.\nWe're twins, and we know\nwhen the other's in trouble.",
+          "arabic": "ميرابو:\nرأيتها في ذهني. نحن توأم،\nونشعر دائماً عندما تكون\nإحدانا في مأزق.",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0105",
+          "index": 105,
+          "original": "Mirabo:\nPlease go find Maribo! I'm sure\nshe's at Nebulium Tower!\n",
+          "arabic": "ميرابو:\nأرجوك ابحث عن ماريبو! أنا\nمتأكدة أنها في برج نيبوليوم!\n",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0106",
+          "index": 106,
+          "original": "Mirabo:\nI'm sure they're keeping\nMaribo at Nebulium Tower!",
+          "arabic": "ميرابو:\nأنا متأكدة أنهم يحتجزون\nماريبو في برج نيبوليوم!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0107",
+          "index": 107,
+          "original": "Musashi:\nMaribo, are you okay?",
+          "arabic": "موساشي:\nماريبو، هل أنتِ بخير؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0108",
+          "index": 108,
+          "original": "Maribo:\nWho are you? And how\ndo you know my name?",
+          "arabic": "ماريبو:\nمن أنت؟ وكيف تعرف اسمي؟",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0109",
+          "index": 109,
+          "original": "Musashi:\nI'm Musashi! Mirabo\ntold me about you.",
+          "arabic": "موساشي:\nأنا موساشي! أخبرتني\nميرابو عنكِ.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0110",
+          "index": 110,
+          "original": "Maribo:\nOh, so you're the one\nthe princess summoned.\nIs Mirabo all right?",
+          "arabic": "ماريبو:\nآه، إذن أنت من استدعته\nالأميرة. هل ميرابو بخير؟",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0111",
+          "index": 111,
+          "original": "Musashi:\nOh, yeah. She's safe\nand sound back home.",
+          "arabic": "موساشي:\nأجل. إنها بخير\nوسالمة في الوطن.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0112",
+          "index": 112,
+          "original": "Maribo:\nThank goodness!\n",
+          "arabic": "ماريبو:\nالحمد لله!\n",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0113",
+          "index": 113,
+          "original": "Musashi:\nLet's get you out of here!",
+          "arabic": "موساشي:\nهيا نخرجكِ من هنا!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0114",
+          "index": 114,
+          "original": "Maribo:\nNot so fast. We can't leave\nwithout the princess.",
+          "arabic": "ماريبو:\nليس بهذه السرعة. لا يمكننا\nالمغادرة دون الأميرة.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0115",
+          "index": 115,
+          "original": "Musashi:\nSay what? How do you\nknow she's here?",
+          "arabic": "موساشي:\nماذا قلتِ؟ كيف تعلمين\nأنها هنا؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0116",
+          "index": 116,
+          "original": "Maribo:\nBecause they brought\nus here together.",
+          "arabic": "ماريبو:\nلأنهم أحضرونا إلى هنا\nمعاً.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0117",
+          "index": 117,
+          "original": "Musashi:\nGreat. That saves me a trip.\nAll right, let's go rescue her.",
+          "arabic": "موساشي:\nممتاز، هذا يوفّر عليّ رحلة.\nحسناً، لنذهب لإنقاذها.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0118",
+          "index": 118,
+          "original": "Musashi:\nMaribo, can you walk?",
+          "arabic": "موساشي:\nماريبو، هل تمشين؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0119",
+          "index": 119,
+          "original": "Maribo:\nOf course.",
+          "arabic": "ماريبو:\nبالطبع.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0120",
+          "index": 120,
+          "original": "Maribo:\nUm, maybe not.",
+          "arabic": "ماريبو:\nهمم، ربما لا.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0121",
+          "index": 121,
+          "original": "Musashi:\nDon't hurt yourself.\nI'll carry you, all right?\nHold on tight!",
+          "arabic": "موساشي:\nلا تؤذي نفسكِ.\nسأحملكِ، اتفقنا؟\nتمسّكي جيداً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0122",
+          "index": 122,
+          "original": "Maribo:\nThanks!",
+          "arabic": "ماريبو:\nشكراً!",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0123",
+          "index": 123,
+          "original": "Maribo:\nAll right!\n",
+          "arabic": "ماريبو:\nحسناً!\n",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0124",
+          "index": 124,
+          "original": "You call yourself a hero?\n",
+          "arabic": "وتسمي نفسك بطلاً؟\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0125",
+          "index": 125,
+          "original": "Musashi finds\nPrincess Mycella.\n",
+          "arabic": "عثر موساشي على\nالأميرة ميسيلا.\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0126",
+          "index": 126,
+          "original": "Mycella:\nWho...",
+          "arabic": "ميسيلا:\nمن...",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0127",
+          "index": 127,
+          "original": "Musashi:\nNice to see you again!",
+          "arabic": "موساشي:\nيسعدني لقاؤكِ مجدداً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0128",
+          "index": 128,
+          "original": "Mycella:\nMusashi! You've\nsaved me twice now.",
+          "arabic": "ميسيلا:\nموساشي! لقد أنقذتني\nمرتين الآن.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0129",
+          "index": 129,
+          "original": "Maribo:\nYour Highness!",
+          "arabic": "ماريبو:\nسمو الأميرة!",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0130",
+          "index": 130,
+          "original": "Mycella:\nI'm fine, Maribo. It comes\nwith the territory.",
+          "arabic": "ميسيلا:\nأنا بخير يا ماريبو.\nهذا جزء من طبيعة مكانتي.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0131",
+          "index": 131,
+          "original": "Mycella:\nLooks like Musashi found you first.\nThey didn't hurt you, did they?",
+          "arabic": "ميسيلا:\nيبدو أن موساشي وجدكِ أولاً.\nلم يؤذوكِ، أليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0132",
+          "index": 132,
+          "original": "Maribo:\nNope.",
+          "arabic": "ماريبو:\nلا أبداً.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0133",
+          "index": 133,
+          "original": "Mycella:\nThank goodness! Musashi,\nI'm so glad you came!",
+          "arabic": "ميسيلا:\nالحمد لله! موساشي، أنا\nسعيدة جداً بقدومك!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0134",
+          "index": 134,
+          "original": "Musashi:\nMy pleasure, Princess! But let's\nhurry back to Antheum. They'll be\nstoked when they see who's comin'!",
+          "arabic": "موساشي:\nهذا من دواعي سروري يا أميرة!\nلكن لنعد سريعاً إلى أنثيوم،\nسيفرحون بجنون حين يرون من عاد!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0135",
+          "index": 135,
+          "original": "Mycella:\nAhaha! They'd\nbetter be. Let's go.",
+          "arabic": "ميسيلا:\nأهاها! يجدر بهم ذلك.\nهيا بنا.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0136",
+          "index": 136,
+          "original": "Banon:\nYoung Lord Musashi, how can\nwe ever repay you for delivering\nour daughter from such peril?",
+          "arabic": "بانون:\nيا سيدي موساشي، كيف نكافئك\nعلى إنقاذ ابنتنا من هذا\nالخطر المحدق؟",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0137",
+          "index": 137,
+          "original": "Banon:\nYour extraordinary\nvalor inspires us all.\n",
+          "arabic": "بانون:\nشجاعتك الاستثنائية\nتلهمنا جميعاً.\n",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0138",
+          "index": 138,
+          "original": "Fermi[0xF940][0xF943][0xF2F7][0xF940][0xF943][0xF945][0xF945][0xF945]re:\nBless you,\nbrave warrior!",
+          "arabic": "فيرميير:\nباركك الله أيها\nالمحارب الشجاع!",
+          "control_codes": [
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF2F7]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]"
+          ],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0139",
+          "index": 139,
+          "original": "Musashi:\nAw, now you're\nmaking me blush.",
+          "arabic": "موساشي:\nآه، هكذا\nتجعلونني أخجل.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0140",
+          "index": 140,
+          "original": "Mirabo:\nI knew I was right!\nYou saved Maribo and\nPrincess Mycella too!",
+          "arabic": "ميرابو:\nكنت أعلم أنني محقة!\nلقد أنقذت ماريبو\nوالأميرة ميسيلا أيضاً!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0141",
+          "index": 141,
+          "original": "Mrs. Tilsit:\nYou really amaze me, Musashi!\nNow that Maribo's back, we\ncan finally begin our semester!",
+          "arabic": "السيدة تيلسيت:\nأنت تدهشني حقاً يا موساشي!\nالآن وقد عادت ماريبو، يمكننا\nأخيراً بدء فصلنا الدراسي!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0142",
+          "index": 142,
+          "original": "Maribo:\nYep.",
+          "arabic": "ماريبو:\nأجل.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0143",
+          "index": 143,
+          "original": "Mew:\nRemember, good pupil always\ncome from good teacher!",
+          "arabic": "ميو:\nتذكر، التلميذ الجيد\nيأتي من معلم جيد!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0144",
+          "index": 144,
+          "original": "Mirabo:\nWhat? You never \nlifted a paw!",
+          "arabic": "ميرابو:\nماذا؟ لم تحرك\nمخلباً واحداً!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0145",
+          "index": 145,
+          "original": "Banon:\nHush, child!",
+          "arabic": "بانون:\nصه يا صغيرتي!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0146",
+          "index": 146,
+          "original": "Mew:\nHahaha!",
+          "arabic": "ميو:\nهاهاها!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0147",
+          "index": 147,
+          "original": "Mycella:\nThank you, Musashi,\nfor taking care of the\nvillage in my absence.",
+          "arabic": "ميسيلا:\nشكراً لك يا موساشي\nعلى اعتنائك بالقرية\nفي غيابي.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0148",
+          "index": 148,
+          "original": "Mycella:\nWe are so very proud of you!\n",
+          "arabic": "ميسيلا:\nنحن فخورون بك للغاية!\n",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0149",
+          "index": 149,
+          "original": "Musashi:\nUh, well... I was mostly\ndoing it for myself.",
+          "arabic": "موساشي:\nحسناً... فعلت ذلك\nلنفسي في الغالب.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0150",
+          "index": 150,
+          "original": "Mycella:\nPerhaps so. But we\nare still grateful for\nyour help. Thank you!",
+          "arabic": "ميسيلا:\nربما، لكننا ما زلنا\nممتنين لمساعدتك.\nشكراً لك!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0151",
+          "index": 151,
+          "original": "Musashi:\nNo prob.\nAnytime!",
+          "arabic": "موساشي:\nلا مشكلة.\nفي أي وقت!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0152",
+          "index": 152,
+          "original": "Mew:\nYou make good couple!",
+          "arabic": "ميو:\nتبدوان ثنائياً رائعاً!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0153",
+          "index": 153,
+          "original": "Musashi:\nHey, cut that out!",
+          "arabic": "موساشي:\nمهلاً، كف عن هذا!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0154",
+          "index": 154,
+          "original": "Mew:\nWhat matter? Your\nface go red, Musashi!",
+          "arabic": "ميو:\nما الأمر؟ لقد احمرّ\nوجهك يا موساشي!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0155",
+          "index": 155,
+          "original": "Mirabo:\nNo fair! He's mine!",
+          "arabic": "ميرابو:\nليس عدلاً! إنه لي!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0156",
+          "index": 156,
+          "original": "Hahahaha!\n",
+          "arabic": "هاهاهاها!\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0157",
+          "index": 157,
+          "original": "Mirabo:\nHi, Musashi! Can you\ndo us a favor?",
+          "arabic": "ميرابو:\nأهلاً موساشي! هل\nتساعدنا في أمر؟",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0158",
+          "index": 158,
+          "original": "Musashi:\nLike what?",
+          "arabic": "موساشي:\nمثل ماذا؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0159",
+          "index": 159,
+          "original": "Mirabo:\nYou remember Mt. Terroir, right?\nWe're worried that the monster\nthere hasn't calmed down yet...",
+          "arabic": "ميرابو:\nتتذكر جبل تيروار، صحيح؟\nنخشى أن الوحش هناك لم\nيهدأ بعد...",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0160",
+          "index": 160,
+          "original": "Mirabo:\nBut we're not allowed to leave. So\nwe thought maybe you'd help us out.\n",
+          "arabic": "ميرابو:\nلكن لا يُسمح لنا بالمغادرة.\nلذا فكرنا أنك قد تساعدنا.\n",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0161",
+          "index": 161,
+          "original": "Mirabo:\nIf you do, we'll give you the\nSword of Fire. Right, Maribo?",
+          "arabic": "ميرابو:\nإذا فعلت، سنعطيك سيف النار.\nأليس كذلك يا ماريبو؟",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0162",
+          "index": 162,
+          "original": "Maribo:\nThat's right. So, Musashi,\nwhat do you say?",
+          "arabic": "ماريبو:\nصحيح. إذن يا موساشي،\nما رأيك؟",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0163",
+          "index": 163,
+          "original": "Sure, I'm all fired up!\nNah, I'm all burned out.\n",
+          "arabic": "بالتأكيد، أنا متحمس ومشتعل!\nلا، طاقتي محترقة تماماً.\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0164",
+          "index": 164,
+          "original": "Mirabo:\nThat's the spirit!",
+          "arabic": "ميرابو:\nهذه هي الروح!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0165",
+          "index": 165,
+          "original": "Maribo:\nSome hero...",
+          "arabic": "ماريبو:\nيا له من بطل...",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0166",
+          "index": 166,
+          "original": "Musashi:\nSo how should I soothe\nthe savage beast?",
+          "arabic": "موساشي:\nإذن كيف أهدئ ذلك\nالوحش الهائج؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0167",
+          "index": 167,
+          "original": "Mirabo:\nHowever you want, Musashi!\nJust give him a good spanking\nand I'm sure he'll wise up.",
+          "arabic": "ميرابو:\nبأي طريقة تريدها يا موساشي!\nلقّنه درساً قاسياً وأنا واثقة\nأنه سيعود إلى رشده.",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0168",
+          "index": 168,
+          "original": "Musashi:\nThat's it?",
+          "arabic": "موساشي:\nهذا كل شيء؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0169",
+          "index": 169,
+          "original": "Maribo:\nFinding the best way is up to you. It's\nnot our place to say more. Warriors have\ntheir roles just as maidens have theirs. \nI had to write an essay about that.",
+          "arabic": "ماريبو:\nإيجاد أفضل طريقة متروك لك.\nليس من شأننا قول المزيد. للمحاربين\nدورهم كما للحارسات دورهن.\nاضطررت لكتابة مقال عن ذلك.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0170",
+          "index": 170,
+          "original": "Musashi:\nHeh, I'd love to read it sometime.\nAll right, time to hit the road! Just\nshine that sword up for me, okay?",
+          "arabic": "موساشي:\nهيه، يسعدني قراءته يوماً ما.\nحسناً، حان وقت الانطلاق! فقط\nلمّعا ذلك السيف لأجلي، حسناً؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0171",
+          "index": 171,
+          "original": "Mirabo:\nOkie dokie!",
+          "arabic": "ميرابو:\nحاضر بكل سرور!",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0172",
+          "index": 172,
+          "original": "Maribo:\nWill do.",
+          "arabic": "ماريبو:\nسنفعل.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0173",
+          "index": 173,
+          "original": "Musashi:\nWell, there's no\nfight in him now!",
+          "arabic": "موساشي:\nحسناً، لم يعد فيه أي\nقدرة على القتال الآن!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0174",
+          "index": 174,
+          "original": "Mirabo:\nWow, you did it! Way to go! You\nreally are a hero! That should\nmake the volcano settle down!\n",
+          "arabic": "ميرابو:\nرائع، لقد فعلتها! أحسنت!\nأنت بطل حقيقي! لا بد أن\nالبركان سيهدأ الآن!\n",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0175",
+          "index": 175,
+          "original": "Maribo:\nYes, and all Antheum\ncan sleep easier.",
+          "arabic": "ماريبو:\nأجل، وسينام سكان\nأنثيوم جميعاً بسلام.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0176",
+          "index": 176,
+          "original": "Mirabo:\nSo, about that\nSword of Fire...\n",
+          "arabic": "ميرابو:\nإذن، بخصوص\nسيف النار ذلك...\n",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0177",
+          "index": 177,
+          "original": "Mirabo:\nYou still want it?\n",
+          "arabic": "ميرابو:\nألا تزال تريده؟\n",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0178",
+          "index": 178,
+          "original": "Musashi:\nYep, you promised! So where\nis the sword? Oh, no...\nDon't tell me you've lost it.",
+          "arabic": "موساشي:\nأجل، لقد وعدتماني! أين\nالسيف إذن؟ آه، لا...\nلا تقولا إنكما أضعتماه.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0179",
+          "index": 179,
+          "original": "Maribo:\nNo, no. We still have it.\nWe'll be waiting in the\nChamber of Rites, okay?",
+          "arabic": "ماريبو:\nلا، لا، ما زال معنا.\nسننتظرك في قاعة الطقوس،\nاتفقنا؟",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0180",
+          "index": 180,
+          "original": "Maribo:\nWe will begin the rite of transfer.\nOnce we complete the incantation,\nplunge the Sword of Fire into the\nFire Gate marked on the ground.",
+          "arabic": "ماريبو:\nسنبدأ طقس النقل. حالما ننهي\nالتعويذة، اغرس سيف النار في\nبوابة النار المرسومة على الأرض.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0181",
+          "index": 181,
+          "original": "Musashi:\nGot it. So...where's\nthe Fire Sword?",
+          "arabic": "موساشي:\nفهمت. إذن... أين\nسيف النار؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0182",
+          "index": 182,
+          "original": "Maribo:\nDon't worry. You'll\nsee soon enough.",
+          "arabic": "ماريبو:\nلا تقلق، سترى قريباً\nبما يكفي.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0183",
+          "index": 183,
+          "original": "Maribo:\nHeh heh heh.",
+          "arabic": "ماريبو:\nهيه هيه هيه.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0184",
+          "index": 184,
+          "original": "Musashi:\nUh, okay.",
+          "arabic": "موساشي:\nآه، حسناً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0185",
+          "index": 185,
+          "original": "Mirabo and Maribo:\nLet's begin.",
+          "arabic": "ميرابو وماريبو:\nلنبدأ.",
+          "control_codes": [],
+          "speaker": "Mirabo and Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0186",
+          "index": 186,
+          "original": "Mirabo and Maribo:\nO sacred Sword of Fire,",
+          "arabic": "ميرابو وماريبو:\nيا سيف النار المقدّس،",
+          "control_codes": [],
+          "speaker": "Mirabo and Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0187",
+          "index": 187,
+          "original": "Mirabo and Maribo:\nthis brave soul from another world\nvows in the name of the five spirits,",
+          "arabic": "ميرابو وماريبو:\nهذه الروح الشجاعة من عالم آخر\nتقطع عهداً باسم الأرواح الخمس،",
+          "control_codes": [],
+          "speaker": "Mirabo and Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0188",
+          "index": 188,
+          "original": "Mirabo and Maribo:\nof mortals, and of the heavens\nto walk with you as long as he lives.",
+          "arabic": "ميرابو وماريبو:\nوباسم البشر والسماء، أن\nتسير معك ما دامت حيّة.",
+          "control_codes": [],
+          "speaker": "Mirabo and Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0189",
+          "index": 189,
+          "original": "Spark, flame, blaze, inferno!",
+          "arabic": "شرارة، لهب، وهج، جحيم!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0190",
+          "index": 190,
+          "original": "Musashi:\nSo, you had the Sword\nof Fire all along.",
+          "arabic": "موساشي:\nإذن كان سيف النار\nمعكما طوال الوقت.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0191",
+          "index": 191,
+          "original": "Mirabo:\nYeah. We are the Maidens\nof Fire, after all.",
+          "arabic": "ميرابو:\nأجل، فنحن عذراوا النار\nفي نهاية المطاف.",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0192",
+          "index": 192,
+          "original": "Musashi:\nDidn't take up much space, did it?",
+          "arabic": "موساشي:\nلم يشغل مساحة كبيرة، صحيح؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0193",
+          "index": 193,
+          "original": "Maribo:\nWe had to be sure it didn't fall into the\nwrong hands. The maidens have guarded\nthe Five Swords in this way for generations.",
+          "arabic": "ماريبو:\nكان علينا التأكد من ألا يقع في\nالأيدي الخطأ. هكذا حرست حارسات السيوف\nالسيوف الخمسة لأجيال.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0194",
+          "index": 194,
+          "original": "Musashi awakens the Sword of Fire's\nlatent power to learn [0xF959]Pyro Blast[0xF941].\n",
+          "arabic": "أيقظ موساشي قوة سيف النار الكامنة\nليتعلم [0xF959]انفجار النار[0xF941].\n",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0195",
+          "index": 195,
+          "original": "The Anthedon regains some of its strength\nand can now journey even farther.",
+          "arabic": "استعاد أنثيدون جزءاً من قوته\nوأصبح قادراً على الإبحار لمسافة أبعد.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0196",
+          "index": 196,
+          "original": "Clochette:\nMembers of the board, it's time\nfor our meeting! Who's first?",
+          "arabic": "كلوشيت:\nأعضاء مجلس الإدارة، حان وقت\nاجتماعنا! من سيبدأ أولاً؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0197",
+          "index": 197,
+          "original": "Riesling:\nYou good-for-nothing runt! My\nvolcano project's up in smoke,\nthanks to your suicidal gizmo!",
+          "arabic": "ريسلينغ:\nأيها القزم عديم الفائدة! ذهب\nمشروع البركان أدراج الرياح\nبسبب جهازك الانتحاري!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0198",
+          "index": 198,
+          "original": "Malbec:\nHere we go again. Don't blame me for your\nignorance. We spend millions on the modulator\nand then put a genius like you in charge.",
+          "arabic": "مالبيك:\nها قد عدنا مجدداً. لا تلمني على\nجهلك. ننفق الملايين على المعدّل\nثم نضع عبقرياً مثلك مسؤولاً عنه.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0199",
+          "index": 199,
+          "original": "Malbec:\nYou had no idea how to operate\nit, did you? Admit it, you didn't\neven glance at the manual!\n",
+          "arabic": "مالبيك:\nلم تكن لديك أدنى فكرة عن كيفية\nتشغيله، صحيح؟ اعترف، أنت لم تلقِ\nحتى نظرة على الدليل!\n",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0200",
+          "index": 200,
+          "original": "Riesling:\nManual!? Look, just\ndon't pawn off your\nold toys on me!",
+          "arabic": "ريسلينغ:\nالدليل؟! اسمع، توقف\nعن رمي ألعابك\nالقديمة عليّ!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0201",
+          "index": 201,
+          "original": "Malbec:\nYou are a moron.",
+          "arabic": "مالبيك:\nأنت أحمق.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0202",
+          "index": 202,
+          "original": "Riesling:\nWhat did you say!?",
+          "arabic": "ريسلينغ:\nماذا قلت؟!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0203",
+          "index": 203,
+          "original": "Malbec:\nOh, sorry. Do you\nprefer \"imbecile\"?\n",
+          "arabic": "مالبيك:\nعفواً. أتفضّل\nكلمة \"معتوه\"؟\n",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0204",
+          "index": 204,
+          "original": "Riesling:\nOh, you--! You're\nso dog meat!",
+          "arabic": "ريسلينغ:\nآه أيها--! سأجعلك\nتندم على ذلك!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0205",
+          "index": 205,
+          "original": "Glogg:\nAha! All right!\nHave at it, boys!",
+          "arabic": "غلوغ:\nآها! ممتاز!\nتقاتلا يا رفاق!",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0206",
+          "index": 206,
+          "original": "Clochette:\nGentlemen, gentlemen! You'll\nhave to finish this outside!",
+          "arabic": "كلوشيت:\nيا سادة، يا سادة! عليكما\nإنهاء هذا الشجار في الخارج!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0207",
+          "index": 207,
+          "original": "Glogg:\nWhy me!!\n",
+          "arabic": "غلوغ:\nلماذا أنا؟!\n",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0208",
+          "index": 208,
+          "original": "Shiraz:\nWipeout.",
+          "arabic": "شيراز:\nضربة قاضية.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0209",
+          "index": 209,
+          "original": "Clochette:\nOops.",
+          "arabic": "كلوشيت:\nعفواً.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0210",
+          "index": 210,
+          "original": "Clochette:\nMoving right along...\nBeckles, please update us\non the rain forest project.",
+          "arabic": "كلوشيت:\nلنواصل الاجتماع...\nبيكلز، أطلعنا على آخر\nأخبار مشروع الغابة المطيرة.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0211",
+          "index": 211,
+          "original": "Malbec:\nStop calling me Beckles!",
+          "arabic": "مالبيك:\nتوقفي عن مناداتي بيكلز!",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0212",
+          "index": 212,
+          "original": "Malbec:\nPicodon is my pet project, and I can assure\nyou it won't end up like the volcano.",
+          "arabic": "مالبيك:\nبيكودون هو مشروعي الخاص، وأؤكد\nلكِ أنه لن ينتهي مثل البركان.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0213",
+          "index": 213,
+          "original": "Riesling:\nExcuse me?",
+          "arabic": "ريسلينغ:\nعفواً، ماذا قلت؟",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0214",
+          "index": 214,
+          "original": "Rothschild:\nIf the jungle truly hides great resources,\nthen we must construct a base there.",
+          "arabic": "روتشيلد:\nإن كانت الأدغال تخفي حقاً موارد\nعظيمة، فعلينا بناء قاعدة هناك.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0215",
+          "index": 215,
+          "original": "Malbec:\nYeah, we know already!",
+          "arabic": "مالبيك:\nنعم، نعرف هذا مسبقاً!",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0216",
+          "index": 216,
+          "original": "Clochette:\nBy the way, I locked the princess and the\nfire maiden inside Nebulium Tower, but\nMusashi came and rescued them both.",
+          "arabic": "كلوشيت:\nبالمناسبة، حبستُ الأميرة وحارسة\nالنار داخل برج نيبوليوم، لكن\nموساشي جاء وأنقذهما معاً.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0217",
+          "index": 217,
+          "original": "Rothschild:\nYes, I'm terribly sorry. We\nplanned to increase output, but\nit all backfired. And we could\nhave used more security.",
+          "arabic": "روتشيلد:\nنعم، أنا آسف للغاية. خططنا\nلزيادة الإنتاج، لكن الأمر انقلب\nضدنا. وكان ينبغي تعزيز الحراسة.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0218",
+          "index": 218,
+          "original": "Gandrake:\nHmph. Let the maiden go.\nBut bring the princess\nback at any cost.",
+          "arabic": "غاندريك:\nهمف. دعوا الحارسة وشأنها.\nلكن أعيدوا الأميرة مهما\nكان الثمن.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0219",
+          "index": 219,
+          "original": "Rothschild:\nYes, sir!",
+          "arabic": "روتشيلد:\nأمرك يا سيدي!",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0220",
+          "index": 220,
+          "original": "Clochette:\nWell, if there are no other\nannouncements, that\nconcludes this meeting!",
+          "arabic": "كلوشيت:\nحسناً، إن لم تكن هناك\nإعلانات أخرى، فقد انتهى\nهذا الاجتماع!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0221",
+          "index": 221,
+          "original": "Mew:\nAh, where you been?",
+          "arabic": "ميو:\nآه، أين كنت؟",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0222",
+          "index": 222,
+          "original": "Mew:\nToday I teach you art of using\nenemy's strength against him.\nIt called \"[0xF950]Counterattack[0xF941].\"",
+          "arabic": "ميو:\nاليوم أعلمك فن استغلال قوة\nالعدو ضده. يُدعى \"[0xF950]الهجوم المضاد[0xF941].\"",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0223",
+          "index": 223,
+          "original": "Mew:\nYou watch me, and\nduplicate if you can!\n",
+          "arabic": "ميو:\nراقبني جيداً، وانسخ\nالحركة إن استطعت!\n",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0224",
+          "index": 224,
+          "original": "Mew:\nGood for you, duckling!\nYou improve.",
+          "arabic": "ميو:\nأحسنت يا صغيري!\nأنت تتحسن.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0225",
+          "index": 225,
+          "original": "Mew:\nYou can neow defend and counterattack\nwhenever you duplicate techniques you\nalready know.",
+          "arabic": "ميو:\nيمكنك الآن الدفاع وتنفيذ الهجوم\nالمضاد متى نسخت تقنيات تعرفها\nبالفعل.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0226",
+          "index": 226,
+          "original": "Mew:\nReduplicate foes\nmany times. You see.\n",
+          "arabic": "ميو:\nأعد نسخ تقنيات الأعداء\nمراراً، وسترى النتيجة.\n",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0227",
+          "index": 227,
+          "original": "Musashi:\nThanks! You're the cat's meow!",
+          "arabic": "موساشي:\nشكراً! أنت أروع معلم!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0228",
+          "index": 228,
+          "original": "Mew:\nNeow go! Make me\nproud, tiger cub.",
+          "arabic": "ميو:\nانطلق! واجعلني\nفخوراً يا شبل النمر.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0229",
+          "index": 229,
+          "original": "Mycella:\nWell, hello, Musashi.",
+          "arabic": "ميسيلا:\nأهلاً بك يا موساشي.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0230",
+          "index": 230,
+          "original": "Musashi:\nHi, Princess. How are ya?",
+          "arabic": "موساشي:\nأهلاً يا أميرة. كيف حالكِ؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0231",
+          "index": 231,
+          "original": "Mycella:\nI'm just fine.\nHow about you?",
+          "arabic": "ميسيلا:\nأنا بخير تماماً.\nماذا عنك؟",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0232",
+          "index": 232,
+          "original": "Musashi:\nI'm pretty good.\nFor now, anyway!\n",
+          "arabic": "موساشي:\nأنا بخير.\nحالياً على الأقل!\n",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0233",
+          "index": 233,
+          "original": "Mycella:\nGlad to hear it.\nWhat brings you here?",
+          "arabic": "ميسيلا:\nيسعدني سماع ذلك. ما\nالذي أتى بك إلى هنا؟",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0234",
+          "index": 234,
+          "original": "Musashi:\nNothing, really. I just thought I'd...\nlook in on you. See how you're doing.",
+          "arabic": "موساشي:\nلا شيء محدد. فقط أردت أن...\nأطمئن عليكِ وأرى أحوالكِ.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0235",
+          "index": 235,
+          "original": "Mycella:\nI'm flattered. It's so nice\nof you to come by. ",
+          "arabic": "ميسيلا:\nهذا لطف كبير منك.\nيسرني جداً مرورك بي.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0236",
+          "index": 236,
+          "original": "Mycella:\nYou're just in time for\ntea. Won't you join me?",
+          "arabic": "ميسيلا:\nجئتَ في وقت الشاي تماماً.\nألا تشاركني؟",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0237",
+          "index": 237,
+          "original": "Musashi:\nWhy, Princess, I'd\nbe honored.",
+          "arabic": "موساشي:\nبكل سرور يا أميرة،\nيشرفني ذلك.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0238",
+          "index": 238,
+          "original": "Musashi:\nThat's right!\nBaaaaahahaha!",
+          "arabic": "موساشي:\nهذا صحيح!\nباااهاهاهاها!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0239",
+          "index": 239,
+          "original": "Mycella:\nAhaha. You did, didn't you!",
+          "arabic": "ميسيلا:\nأهاها، لقد فعلتها حقاً!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0240",
+          "index": 240,
+          "original": "Mycella:\nMusashi, I've been thinking. I really\nfeel terrible about all the trouble I've\ncaused you by summoning you here.",
+          "arabic": "ميسيلا:\nموساشي، كنت أفكر في الأمر.\nأشعر بالأسف الشديد لكل المتاعب\nالتي سببتها لك باستدعائك هنا.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0241",
+          "index": 241,
+          "original": "Musashi:\nForget about it. I was in the market\nfor a fresh challenge anyhow. It lets\nme try out new techniques. ",
+          "arabic": "موساشي:\nانسي الأمر. كنت أبحث عن\nتحدٍّ جديد على أي حال، وهذا\nيتيح لي تجربة تقنيات جديدة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0242",
+          "index": 242,
+          "original": "Musashi:\nAnd besides, this isn't such a bad place.\n",
+          "arabic": "موساشي:\nوفوق ذلك، هذا المكان ليس سيئاً أبداً.\n",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0243",
+          "index": 243,
+          "original": "Mycella:\nThank you.",
+          "arabic": "ميسيلا:\nشكراً لك.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0244",
+          "index": 244,
+          "original": "Musashi:\nThings might be rough for\na while, but don't give up.\n",
+          "arabic": "موساشي:\nقد تكون الأمور صعبة لبعض\nالوقت، لكن لا تستسلمي.\n",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0245",
+          "index": 245,
+          "original": "Musashi:\nWell, I'd better get going.\nThanks for the tea and goodies.",
+          "arabic": "موساشي:\nحسناً، عليّ الذهاب الآن.\nشكراً على الشاي والحلويات.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0246",
+          "index": 246,
+          "original": "Mycella:\nYou're welcome. Oh, I\nhave something for you.",
+          "arabic": "ميسيلا:\nعلى الرحب والسعة.\nآه، لديّ شيء لك.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0247",
+          "index": 247,
+          "original": "Mycella:\nPlease keep it with you always.",
+          "arabic": "ميسيلا:\nأرجو أن تحتفظ به معك دائماً.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0248",
+          "index": 248,
+          "original": "Musashi obtains [0xF959]Mycella's amulet[0xF941].\n",
+          "arabic": "حصل موساشي على [0xF959]تميمة ميسيلا[0xF941].\n",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0249",
+          "index": 249,
+          "original": "Musashi:\nThanks! I will!",
+          "arabic": "موساشي:\nشكراً! سأفعل!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1300.CTD:ct030000.ctd:0250",
+          "index": 250,
+          "original": "         Latent Power: [0xF959]Pyro Blast[0xF941]\n\nLet loose a volley of blazing fireballs that\ncan scorch enemies and light torches.\n\n             Consumes 15 MP.",
+          "arabic": "         القوة الكامنة: [0xF959]انفجار النار[0xF941]\n\nأطلق وابلاً من الكرات النارية الملتهبة\nلإحراق الأعداء وإشعال المشاعل.\n\n             تستهلك 15 MP.",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1300/SY1300.CTD/ct030000.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

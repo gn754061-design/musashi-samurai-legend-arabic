@@ -1,0 +1,2351 @@
+{
+  "archive_id": "G000_SY1200_CTD_1c583e84",
+  "primary_name": "SY1200.CTD",
+  "raw_sha1": "1c583e844783da0daa08b253c90ca19488edea71",
+  "logical_size": 24672,
+  "is_compressed": 0,
+  "sector_count": 13,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1200,
+      "member_lba": 173760,
+      "record_index": 1,
+      "name": "SY1200.CTD",
+      "abs_lba": 173774,
+      "iso_offset": 355889152,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G100",
+      "member_id": 1,
+      "member_lba": 569906,
+      "record_index": 62,
+      "name": "SY1200.CTD",
+      "abs_lba": 571102,
+      "iso_offset": 1169616896,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G100",
+      "member_id": 2,
+      "member_lba": 571260,
+      "record_index": 16,
+      "name": "SY1200.CTD",
+      "abs_lba": 572424,
+      "iso_offset": 1172324352,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G100",
+      "member_id": 104,
+      "member_lba": 574496,
+      "record_index": 13,
+      "name": "SY1200.CTD",
+      "abs_lba": 574709,
+      "iso_offset": 1177004032,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G100",
+      "member_id": 108,
+      "member_lba": 575623,
+      "record_index": 16,
+      "name": "SY1200.CTD",
+      "abs_lba": 575941,
+      "iso_offset": 1179527168,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G100",
+      "member_id": 115,
+      "member_lba": 577200,
+      "record_index": 11,
+      "name": "SY1200.CTD",
+      "abs_lba": 577432,
+      "iso_offset": 1182580736,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G102",
+      "member_id": 1,
+      "member_lba": 623809,
+      "record_index": 108,
+      "name": "SY1200.CTD",
+      "abs_lba": 625637,
+      "iso_offset": 1281304576,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G102",
+      "member_id": 3,
+      "member_lba": 629073,
+      "record_index": 48,
+      "name": "SY1200.CTD",
+      "abs_lba": 630190,
+      "iso_offset": 1290629120,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G102",
+      "member_id": 4,
+      "member_lba": 630517,
+      "record_index": 64,
+      "name": "SY1200.CTD",
+      "abs_lba": 631705,
+      "iso_offset": 1293731840,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G102",
+      "member_id": 7,
+      "member_lba": 635984,
+      "record_index": 29,
+      "name": "SY1200.CTD",
+      "abs_lba": 636651,
+      "iso_offset": 1303861248,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G102",
+      "member_id": 8,
+      "member_lba": 636747,
+      "record_index": 97,
+      "name": "SY1200.CTD",
+      "abs_lba": 638191,
+      "iso_offset": 1307015168,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G102",
+      "member_id": 9,
+      "member_lba": 638802,
+      "record_index": 48,
+      "name": "SY1200.CTD",
+      "abs_lba": 639924,
+      "iso_offset": 1310564352,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G102",
+      "member_id": 11,
+      "member_lba": 642721,
+      "record_index": 101,
+      "name": "SY1200.CTD",
+      "abs_lba": 644500,
+      "iso_offset": 1319936000,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G102",
+      "member_id": 12,
+      "member_lba": 644822,
+      "record_index": 44,
+      "name": "SY1200.CTD",
+      "abs_lba": 646254,
+      "iso_offset": 1323528192,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G102",
+      "member_id": 16,
+      "member_lba": 653828,
+      "record_index": 88,
+      "name": "SY1200.CTD",
+      "abs_lba": 655432,
+      "iso_offset": 1342324736,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    },
+    {
+      "group": "G102",
+      "member_id": 17,
+      "member_lba": 655959,
+      "record_index": 99,
+      "name": "SY1200.CTD",
+      "abs_lba": 657561,
+      "iso_offset": 1346684928,
+      "sector_count": 13,
+      "is_compressed": 0,
+      "logical_size": 24672
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct02000.ctd",
+      "string_count": 211,
+      "entries": [
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0000",
+          "index": 0,
+          "original": "MUSASHI, SOMETHING\nTERRIBLE HAS HAPPENED!",
+          "arabic": "موساشي، لقد حدث\nأمر فظيع!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0001",
+          "index": 1,
+          "original": "Musashi:\nWhat's got you all\nhot and bothered?",
+          "arabic": "موساشي:\nما الذي أثار قلقك\nإلى هذا الحد؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0002",
+          "index": 2,
+          "original": "Banon:\nGandrake Enterprises kidnapped Fontina,\nthe Maiden of Water, while she was out\nlooking for the Sword of Water.",
+          "arabic": "بانون:\nاختطفت شركة غاندريك فونتينا،\nحارسة الماء، بينما كانت\nتبحث عن سيف الماء.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0003",
+          "index": 3,
+          "original": "Musashi:\nThey did what!?",
+          "arabic": "موساشي:\nفعلوا ماذا!؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0004",
+          "index": 4,
+          "original": "Musashi:\nDo you think they took\nher to get the sword?",
+          "arabic": "موساشي:\nهل تظن أنهم أخذوها\nللحصول على السيف؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0005",
+          "index": 5,
+          "original": "Banon:\nI don't believe so.",
+          "arabic": "بانون:\nلا أعتقد ذلك.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0006",
+          "index": 6,
+          "original": "Musashi:\nSo why would they\nwant to take her?",
+          "arabic": "موساشي:\nإذاً لماذا يريدون\nاختطافها؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0007",
+          "index": 7,
+          "original": "Asadero:\nShe is the wisest of the maidens. Her\nknowledge is the pride of our people.",
+          "arabic": "أساديرو:\nإنها أحكم حارسات السيوف.\nوعلمها هو فخر شعبنا.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0008",
+          "index": 8,
+          "original": "Asadero:\nIt seems Gandrake wants the\nmaidens to help them extract\nmore energy from nebulite.",
+          "arabic": "أساديرو:\nيبدو أن غاندريك يريد\nحارسات السيوف لاستخراج\nمزيد من طاقة النيبولايت.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0009",
+          "index": 9,
+          "original": "Asadero:\nMusashi, would you\nbring her back to us?",
+          "arabic": "أساديرو:\nموساشي، هل يمكنك\nإعادتها إلينا؟",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0010",
+          "index": 10,
+          "original": "I'll return her in mint condition!\nI'm booked right now.",
+          "arabic": "سأعيدها سالمة تماماً!\nأنا مشغول حالياً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0011",
+          "index": 11,
+          "original": "Musashi:\nI made up my mind to help the\nMystics. Of course I'll do it.",
+          "arabic": "موساشي:\nلقد قررت مساعدة الميستيك.\nبالطبع سأفعل ذلك.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0012",
+          "index": 12,
+          "original": "Banon:\nAh, accepting the challenge\nwithout hesitation! I expected\nno less of you, Musashi!",
+          "arabic": "بانون:\nآه، تقبل التحدي\nدون تردد! لم أتوقع\nأقل من ذلك يا موساشي!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0013",
+          "index": 13,
+          "original": "Musashi:\nDo you know where\nthey've got her?",
+          "arabic": "موساشي:\nهل تعرفون أين\nيحتجزونها؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0014",
+          "index": 14,
+          "original": "Banon:\nYes, in Roquefort Mine. That's\nwhere they acquire their nebulite.",
+          "arabic": "بانون:\nنعم، في منجم روكفور.\nمن هناك يستخرجون النيبولايت.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0015",
+          "index": 15,
+          "original": "Banon:\nWe fear they plan to build more\noutposts like Nebulium Tower.",
+          "arabic": "بانون:\nنخشى أنهم يخططون لبناء\nمواقع أخرى مثل برج نيبوليوم.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0016",
+          "index": 16,
+          "original": "Musashi:\nGot it. I'm off to Roquefort Mine\nto rescue da damsel in da dress!",
+          "arabic": "موساشي:\nفهمت. أنا ذاهب لمنجم روكفور\nلإنقاذ الآنسة المختطفة!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0017",
+          "index": 17,
+          "original": "Banon:\nWe are truly in your debt.",
+          "arabic": "بانون:\nنحن مدينون لك بالكثير حقاً.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0018",
+          "index": 18,
+          "original": "Asadero:\nI see. Most disappointing.",
+          "arabic": "أساديرو:\nفهمت. هذا مخيّب للآمال جداً.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0019",
+          "index": 19,
+          "original": "Asadero:\nFontina's knowledge is\nthe pride of our people.",
+          "arabic": "أساديرو:\nعلم فونتينا هو\nفخر شعبنا.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0020",
+          "index": 20,
+          "original": "Asadero:\nMusashi, would you\nbring her back to us?",
+          "arabic": "أساديرو:\nموساشي، هل يمكنك\nإعادتها إلينا؟",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0021",
+          "index": 21,
+          "original": "Banon:\nThank you, Musashi!",
+          "arabic": "بانون:\nشكراً لك يا موساشي!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0022",
+          "index": 22,
+          "original": "QUIT STUFFING AROUND,\nYOU LAZY BLUDGERS!!",
+          "arabic": "كفّوا عن التكاسل،\nأيها الكسالى!!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0023",
+          "index": 23,
+          "original": "Glogg:\nHappens every time!",
+          "arabic": "غلوغ:\nيحدث هذا في كل مرة!",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0024",
+          "index": 24,
+          "original": "Glogg:\nI guess I'd be bored stiff,\ntoo, diggin' holes all day.\n",
+          "arabic": "غلوغ:\nسأشعر بالملل الشديد أيضاً\nلو حفرت طوال اليوم.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0025",
+          "index": 25,
+          "original": "Glogg:\nListen, I'm going over to\nheadquarters. Keep an\neye on the water wench.",
+          "arabic": "غلوغ:\nاسمعوا، أنا ذاهب إلى\nالمقر الرئيسي. أبقوا\nأعينكم على فتاة الماء.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0026",
+          "index": 26,
+          "original": "Ninja Drillers:\nYes, sir!",
+          "arabic": "نينجا الحفر:\nحاضر يا سيدي!",
+          "control_codes": [],
+          "speaker": "Ninja Drillers",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0027",
+          "index": 27,
+          "original": "GET BACK TO WORK,\nTHE LOT OF YOU!!",
+          "arabic": "عودوا إلى العمل\nجميعكم فوراً!!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0028",
+          "index": 28,
+          "original": "Glogg:\nMaybe I can get in some\nsurfing on the way back...",
+          "arabic": "غلوغ:\nربما أستطيع ركوب الأمواج\nقليلاً في طريق العودة...",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0029",
+          "index": 29,
+          "original": "Glogg:\nHey! The dirt won't dig itself!",
+          "arabic": "غلوغ:\nمهلاً! التراب لن يحفر نفسه!",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0030",
+          "index": 30,
+          "original": "Musashi:\nWhat's going on?",
+          "arabic": "موساشي:\nماذا يجري هنا؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0031",
+          "index": 31,
+          "original": "Musashi:\nSo this is the Maiden of Water.",
+          "arabic": "موساشي:\nإذاً هذه هي حارسة الماء.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0032",
+          "index": 32,
+          "original": "Fontina:\nNnn...",
+          "arabic": "فونتينا:\nممم...",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0033",
+          "index": 33,
+          "original": "Musashi:\nHang on. I'll get you out!",
+          "arabic": "موساشي:\nتماسكي. سأخرجكِ من هنا!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0034",
+          "index": 34,
+          "original": "Fontina:\nHmm?\n",
+          "arabic": "فونتينا:\nهمم؟",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0035",
+          "index": 35,
+          "original": "Musashi:\nHey, wake up!",
+          "arabic": "موساشي:\nهيا، استيقظي!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0036",
+          "index": 36,
+          "original": "Fontina:\nWhat? Let go of me!",
+          "arabic": "فونتينا:\nماذا؟ اتركني!",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0037",
+          "index": 37,
+          "original": "Musashi:\nI'm Musashi. I'm on\nyour side, so relax.",
+          "arabic": "موساشي:\nأنا موساشي. أنا في\nصفكِ، لذا اهدئي.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0038",
+          "index": 38,
+          "original": "Musashi:\nYou're Fontina, Maiden of Water,\nright? I've come to get you out\nof here. Think you can walk?",
+          "arabic": "موساشي:\nأنتِ فونتينا، حارسة الماء،\nأليس كذلك؟ جئت لأخرجكِ\nمن هنا. هل تستطيعين المشي؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0039",
+          "index": 39,
+          "original": "Fontina:\nMmm...",
+          "arabic": "فونتينا:\nممم...",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0040",
+          "index": 40,
+          "original": "Musashi:\nWhat's wrong?\n",
+          "arabic": "موساشي:\nما الخطب؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0041",
+          "index": 41,
+          "original": "Fontina:\nWell...",
+          "arabic": "فونتينا:\nحسناً...",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0042",
+          "index": 42,
+          "original": "Musashi:\nOh, man!",
+          "arabic": "موساشي:\nيا إلهي!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0043",
+          "index": 43,
+          "original": "Musashi:\nShe passed out.",
+          "arabic": "موساشي:\nلقد أُغمي عليها.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0044",
+          "index": 44,
+          "original": "Musashi:\nGuess I'll have to\ncarry her for now.",
+          "arabic": "موساشي:\nيبدو أنني سأضطر\nلحملها الآن.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0045",
+          "index": 45,
+          "original": "Fontina:\nWh-where am I?",
+          "arabic": "فونتينا:\nأ... أين أنا؟",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0046",
+          "index": 46,
+          "original": "Musashi:\nAh, you're awake.",
+          "arabic": "موساشي:\nآه، لقد استيقظتِ.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0047",
+          "index": 47,
+          "original": "Fontina:\nY-yes...\n",
+          "arabic": "فونتينا:\nن... نعم...",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0048",
+          "index": 48,
+          "original": "Banon:\nYou'll be all right, Fontina.\nHow are you feeling?",
+          "arabic": "بانون:\nستكونين بخير يا فونتينا.\nكيف تشعرين الآن؟",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0049",
+          "index": 49,
+          "original": "Fontina:\nFine... I think. I must get\nback to the archives...",
+          "arabic": "فونتينا:\nبخير... أعتقد ذلك. يجب أن\nأعود إلى الأرشيف...",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0050",
+          "index": 50,
+          "original": "Musashi:\nYou think she's okay?",
+          "arabic": "موساشي:\nهل تظن أنها بخير؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0051",
+          "index": 51,
+          "original": "Banon:\nAh, yes. Well... Thank\nyou so very much!",
+          "arabic": "بانون:\nآه، نعم. حسناً... شكراً\nجزيلاً لك!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0052",
+          "index": 52,
+          "original": "Banon:\nFontina is a librarian at the\narchives. I'm sure she'll feel more\ncomfortable talking to us there.",
+          "arabic": "بانون:\nفونتينا أمينة مكتبة في\nالأرشيف. أنا متأكد أنها ستشعر\nبراحة أكبر للحديث معنا هناك.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0053",
+          "index": 53,
+          "original": "Asadero:\nI know you must be weary, Fontina,\nbut it is our duty to assist this\nbrave young lad who toils on our\nbehalf. Where exactly is the sword?",
+          "arabic": "أساديرو:\nأعلم أنكِ متعبة يا فونتينا،\nلكن من واجبنا مساعدة هذا\nالشاب الشجاع الذي يقاتل لأجلنا.\nأين يوجد السيف بالضبط؟",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0054",
+          "index": 54,
+          "original": "Fontina:\nDear...Asadero...",
+          "arabic": "فونتينا:\nعزيزي أساديرو...",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0055",
+          "index": 55,
+          "original": "Fontina:\nThe Sword of, ah, Water is...\nat the bottom...of the...",
+          "arabic": "فونتينا:\nسيف، آه، الماء موجود...\nفي قاع...",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0056",
+          "index": 56,
+          "original": "Fontina:\nZzzzz...",
+          "arabic": "فونتينا:\nزززز...",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0057",
+          "index": 57,
+          "original": "Asadero:\nNow, Fontina.\nWhere is the...",
+          "arabic": "أساديرو:\nوالآن يا فونتينا.\nأين يوجد...",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0058",
+          "index": 58,
+          "original": "Asadero:\nHm, she's dropped off to sleep.",
+          "arabic": "أساديرو:\nهمم، لقد غلبها النوم.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0059",
+          "index": 59,
+          "original": "Musashi:\nWell, she's been through a lot.\nWe ought to let her rest.",
+          "arabic": "موساشي:\nلقد مرت بالكثير.\nعلينا أن ندعها ترتاح.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0060",
+          "index": 60,
+          "original": "Musashi:\nShe can tell us where the\nsword is when she wakes up.\n",
+          "arabic": "موساشي:\nيمكنها إخبارنا بمكان\nالسيف عندما تستيقظ.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0061",
+          "index": 61,
+          "original": "Asadero:\nNo, she will not awaken so easily.",
+          "arabic": "أساديرو:\nلا، لن تستيقظ بهذه السهولة.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0062",
+          "index": 62,
+          "original": "Musashi:\nHuh?",
+          "arabic": "موساشي:\nهاه؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0063",
+          "index": 63,
+          "original": "Musashi:\nWhat do you mean? She's\ngot to wake up sometime.",
+          "arabic": "موساشي:\nماذا تقصد؟ لا بد أنها\nستستيقظ في وقت ما.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0064",
+          "index": 64,
+          "original": "Asadero:\nAlas, her sight is rather poor.\nWithout her glasses, everything is\na blur, which tires her out quickly.\nSee, her glasses are broken.",
+          "arabic": "أساديرو:\nللأسف، بصرها ضعيف جداً.\nبدون نظاراتها يبدو كل شيء\nضبابياً، مما يرهقها بسرعة.\nانظر، نظاراتها مكسورة.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0065",
+          "index": 65,
+          "original": "Musashi:\nShe doesn't have an extra pair?",
+          "arabic": "موساشي:\nألا تملك نظارة احتياطية؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0066",
+          "index": 66,
+          "original": "Asadero:\nNo, only these.\n",
+          "arabic": "أساديرو:\nلا، هذه فقط.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0067",
+          "index": 67,
+          "original": "Asadero:\nThe only way to wake her\nup is to fix her glasses.",
+          "arabic": "أساديرو:\nالطريقة الوحيدة لإيقاظها\nهي إصلاح نظاراتها.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0068",
+          "index": 68,
+          "original": "Asadero:\nBut these are no ordinary\nspectacles; the lenses are\nground from a rare material.",
+          "arabic": "أساديرو:\nلكنها ليست نظارات عادية؛\nعدساتها مصقولة من مادة\nنادرة.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0069",
+          "index": 69,
+          "original": "Musashi:\nLemme guess. The local\nhardware store is sold out.",
+          "arabic": "موساشي:\nدعني أخمن. المتجر المحلي\nنفدت بضاعته منها.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0070",
+          "index": 70,
+          "original": "Asadero:\nDeep in Wellspring Woods stands\nthe great and beautiful Wellspring\nTree, the only source of [0xF950]lazulnuts[0xF941].",
+          "arabic": "أساديرو:\nفي أعماق غابة الينبوع تقف\nشجرة الينبوع العظيمة والجميلة،\nالمصدر الوحيد لثمار [0xF950]جوز اللازول[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0071",
+          "index": 71,
+          "original": "Asadero:\nThe lazulnuts' crystalline cores\nare of unsurpassed clarity.",
+          "arabic": "أساديرو:\nتتمتع النواة البلورية لجوز\nاللازول بنقاء لا مثيل له.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0072",
+          "index": 72,
+          "original": "Asadero:\nFontina's lenses are made from\nthese precious spring crystals.",
+          "arabic": "أساديرو:\nعدسات فونتينا مصنوعة من\nبلورات النبع الثمينة هذه.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0073",
+          "index": 73,
+          "original": "Asadero:\nWe could fix her glasses if\nwe had a [0xF950]lazulnut[0xF941]. Musashi,\nwould you bring one back?",
+          "arabic": "أساديرو:\nيمكننا إصلاح نظارتها بـ\n[0xF950]جوزة لازول[0xF941]. يا موساشي،\nهل تحضر واحدة؟",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0074",
+          "index": 74,
+          "original": "You bet! I'm on my way.\nSorry. I have scheduling conflicts.",
+          "arabic": "بالتأكيد! أنا في طريقي.\nعذراً، لدي التزامات أخرى.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0075",
+          "index": 75,
+          "original": "Asadero:\nAh, I knew we could depend on\nyou! I entrust these to your care.",
+          "arabic": "أساديرو:\nآه، علمت أننا نستطيع الاعتماد\nعليك! أودع هذه في رعايتك.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0076",
+          "index": 76,
+          "original": "Musashi obtains the\n[0xF959]broken glasses[0xF941].",
+          "arabic": "حصل موساشي على\n[0xF959]النظارات المكسورة[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0077",
+          "index": 77,
+          "original": "Asadero:\nYou'll find the [0xF950]lazulnuts[0xF941] at the\nnorthern end of Wellspring Woods,\nbeneath the great Wellspring Tree.",
+          "arabic": "أساديرو:\nستجد [0xF950]جوز اللازول[0xF941] في الطرف\nالشمالي من غابة الينبوع،\nتحت شجرة الينبوع العظيمة.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0078",
+          "index": 78,
+          "original": "Asadero:\nOnly the blacksmith can mend \nthose glasses. Seek his assistance.",
+          "arabic": "أساديرو:\nالحداد وحده يستطيع إصلاح\nهذه النظارات. اطلب مساعدته.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0079",
+          "index": 79,
+          "original": "Asadero:\nBe careful out there, Musashi.\nI know you can do it!",
+          "arabic": "أساديرو:\nكن حذراً هناك يا موساشي.\nأنا واثق أنك ستنجح!",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0080",
+          "index": 80,
+          "original": "Asadero:\nWhat a sad state of affairs...",
+          "arabic": "أساديرو:\nيا له من وضع مؤسف...",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0081",
+          "index": 81,
+          "original": "Musashi:\nThe specs are good as new!",
+          "arabic": "موساشي:\nالنظارات عادت كالجديدة!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0082",
+          "index": 82,
+          "original": "Musashi hands over the\n[0xF959]maiden's glasses[0xF941].",
+          "arabic": "سلّم موساشي\n[0xF959]نظارات الحارسة[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0083",
+          "index": 83,
+          "original": "Asadero:\nLet me see them.",
+          "arabic": "أساديرو:\nدعني أرها.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0084",
+          "index": 84,
+          "original": "Fontina:\nHm?",
+          "arabic": "فونتينا:\nهمم؟",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0085",
+          "index": 85,
+          "original": "Fontina:\nAsadero?",
+          "arabic": "فونتينا:\nأساديرو؟",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0086",
+          "index": 86,
+          "original": "Asadero:\nGood. She has awoken.",
+          "arabic": "أساديرو:\nجيد. لقد استيقظت.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0087",
+          "index": 87,
+          "original": "Musashi:\nFeeling better?",
+          "arabic": "موساشي:\nأتشعرين بتحسن؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0088",
+          "index": 88,
+          "original": "Fontina:\nWell, I suppose I ought to thank\nyou for fixing my glasses.",
+          "arabic": "فونتينا:\nحسناً، أظن أن عليّ شكرك\nعلى إصلاح نظاراتي.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0089",
+          "index": 89,
+          "original": "Fontina:\nBut I'll tell you this much: You'd best seek\nsome help for yourself. You obviously\nsuffer from chronic meddling syndrome.",
+          "arabic": "فونتينا:\nلكن سأخبرك بهذا: الأفضل أن\nتطلب المساعدة لنفسك. من الواضح\nأنك تعاني من متلازمة التطفل المزمن.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0090",
+          "index": 90,
+          "original": "Asadero:\nFontina!",
+          "arabic": "أساديرو:\nفونتينا!",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0091",
+          "index": 91,
+          "original": "Fontina:\nYou needn't trouble yourself further with\nvillage affairs. We can handle the princess and\nthe Five Swords ourselves. Please leave us.",
+          "arabic": "فونتينا:\nلا داعي لإقحام نفسك أكثر في\nشؤون القرية. يمكننا التعامل مع\nالأميرة والسيوف الخمسة بأنفسنا. اتركنا رجاءً.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0092",
+          "index": 92,
+          "original": "Asadero:\nThat's no way to address\na legendary hero!\nApologize this instant!",
+          "arabic": "أساديرو:\nهذه ليست طريقة للتحدث مع\nبطل أسطوري!\nاعتذري في الحال!",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0093",
+          "index": 93,
+          "original": "Musashi:\nWhat's your problem, brainiac?\nYou guys called me, remember?\nI didn't ask for the job!",
+          "arabic": "موساشي:\nما مشكلتكِ أيتها العبقرية؟\nأنتم من استدعيتموني، أتذكرين؟\nأنا لم أطلب هذه المهمة!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0094",
+          "index": 94,
+          "original": "Musashi:\nAnd I sure didn't come here\nto play fetch-and-fix!\n",
+          "arabic": "موساشي:\nوبالتأكيد لم آتِ إلى هنا\nلألعب دور المصلح والمرسال!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0095",
+          "index": 95,
+          "original": "Well, I--!",
+          "arabic": "حسناً، أنا--!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0096",
+          "index": 96,
+          "original": "Fontina:\nYou, a legendary hero? Ha! What\ncould you possibly do for us?",
+          "arabic": "فونتينا:\nأنت بطل أسطوري؟ ها! ما الذي\nيمكنك فعله من أجلنا؟",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0097",
+          "index": 97,
+          "original": "Asadero:\nOh, dear me.",
+          "arabic": "أساديرو:\nيا إلهي.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0098",
+          "index": 98,
+          "original": "Asadero:\nI'm terribly sorry, Musashi.\nShe surely didn't mean a\nword. Pay her no mind.",
+          "arabic": "أساديرو:\nأنا آسف جداً يا موساشي.\nلا بد أنها لم تقصد كلمة مما\nقالته. لا تلقِ لها بالاً.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0099",
+          "index": 99,
+          "original": "Musashi:\nWhat's up with her?",
+          "arabic": "موساشي:\nما خطبها تلك؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0100",
+          "index": 100,
+          "original": "Asadero:\nI suppose she said all that\nbecause she opposed the idea\nof calling you in the first place.",
+          "arabic": "أساديرو:\nأظن أنها قالت كل ذلك\nلأنها عارضت فكرة\nاستدعائك من الأساس.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0101",
+          "index": 101,
+          "original": "Musashi:\nOh, yeah? How come? She\nwanted help, didn't she?",
+          "arabic": "موساشي:\nحقاً؟ ولماذا؟ ألم تكن\nتريد المساعدة؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0102",
+          "index": 102,
+          "original": "Asadero:\nShe believed we could\nrestore peace on our own.",
+          "arabic": "أساديرو:\nكانت تؤمن أننا نستطيع\nاستعادة السلام بأنفسنا.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0103",
+          "index": 103,
+          "original": "Asadero:\nShe spent many an hour\nporing over the books\nhere in search of a way.",
+          "arabic": "أساديرو:\nقضت ساعات طويلة\nغارقة في الكتب هنا\nبحثاً عن طريقة.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0104",
+          "index": 104,
+          "original": "Musashi:\nHey.",
+          "arabic": "موساشي:\nمهلاً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0105",
+          "index": 105,
+          "original": "Fontina:\nWhat do you want?",
+          "arabic": "فونتينا:\nماذا تريد؟",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0106",
+          "index": 106,
+          "original": "Musashi:\nDon't cop a 'tude.",
+          "arabic": "موساشي:\nلا تتعاملي معي بحدة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0107",
+          "index": 107,
+          "original": "Musashi:\nSo, Asadero said you weren't\nsold on the idea of calling me.",
+          "arabic": "موساشي:\nقال لي أساديرو إنكِ لم تكوني\nمقتنعة بفكرة استدعائي.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0108",
+          "index": 108,
+          "original": "Fontina:\nThat's right. I still believe we\ncan take care of ourselves.",
+          "arabic": "فونتينا:\nهذا صحيح. ما زلت أؤمن أننا\nنستطيع الاعتماد على أنفسنا.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0109",
+          "index": 109,
+          "original": "Musashi:\nYou really think so?",
+          "arabic": "موساشي:\nهل تعتقدين ذلك حقاً؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0110",
+          "index": 110,
+          "original": "Fontina:\nYes, I do.",
+          "arabic": "فونتينا:\nنعم، أعتقد ذلك.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0111",
+          "index": 111,
+          "original": "Musashi:\nThen why the heck am I here?",
+          "arabic": "موساشي:\nإذن لماذا أنا هنا أصلاً؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0112",
+          "index": 112,
+          "original": "Fontina:\nGood question.",
+          "arabic": "فونتينا:\nسؤال وجيه.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0113",
+          "index": 113,
+          "original": "Musashi:\nC'mon, throw me a bone here.\nI just wanna know where\nthe Sword of Water is.",
+          "arabic": "موساشي:\nهيا، أعطني خيطاً على الأقل.\nأريد فقط أن أعرف مكان\nسيف الماء.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0114",
+          "index": 114,
+          "original": "Fontina:\nYou just don't\nget it, do you!?",
+          "arabic": "فونتينا:\nأنت حقاً لا تفهم،\nأليس كذلك!؟",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0115",
+          "index": 115,
+          "original": "Fontina:\nI'm going to get the\nsword and then rescue\nPrincess Mycella!\n",
+          "arabic": "فونتينا:\nسأحصل على السيف\nبنفسي ثم أنقذ الأميرة\nميسيلا!",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0116",
+          "index": 116,
+          "original": "Musashi:\nYou're the one\nwho doesn't get it!",
+          "arabic": "موساشي:\nأنتِ من لا تفهم!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0117",
+          "index": 117,
+          "original": "Musashi:\nYou honestly think you can pull\nthat off? Gandrake will own you!",
+          "arabic": "موساشي:\nأتظنين حقاً أنكِ قادرة على ذلك؟\nغاندريك سيسحقكِ!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0118",
+          "index": 118,
+          "original": "Musashi:\nDo you have any idea how\nworried everyone was when you\ndisappeared the first time?\n",
+          "arabic": "موساشي:\nهل لديكِ أي فكرة عن مدى قلق\nالجميع عندما اختفيتِ\nفي المرة الأولى؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0119",
+          "index": 119,
+          "original": "I KNOW!",
+          "arabic": "أعلم ذلك!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0120",
+          "index": 120,
+          "original": "Fontina:\nI've studied so hard for this\nfor so long! But for what?\n",
+          "arabic": "فونتينا:\nدرستُ بجد طويل لأجل هذا!\nلكن لأي شيء؟",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0121",
+          "index": 121,
+          "original": "Fontina:\nWhat good is knowledge if it\ncan't get us out of this mess!\n",
+          "arabic": "فونتينا:\nما فائدة العلم إن كان لا\nيستطيع إخراجنا من هذه الورطة!",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0122",
+          "index": 122,
+          "original": "",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0123",
+          "index": 123,
+          "original": "Musashi:\nCome again?",
+          "arabic": "موساشي:\nماذا قلتِ؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0124",
+          "index": 124,
+          "original": "Fontina:\nFirst I get carried off by Gandrake.\nThen I lash out at the one who\nrescues me and fixes my glasses.",
+          "arabic": "فونتينا:\nأولاً يختطفني غاندريك.\nثم أنفجر غضباً في وجه من\nأنقذني وأصلح نظاراتي.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0125",
+          "index": 125,
+          "original": "Fontina:\nI don't hate you. I hate myself!",
+          "arabic": "فونتينا:\nأنا لا أكرهك. أنا أكره نفسي!",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0126",
+          "index": 126,
+          "original": "Musashi:\nWell, I don't hate you. And\nneither does anyone else. \nGive yourself a break.",
+          "arabic": "موساشي:\nحسناً، أنا لا أكرهكِ. ولا\nأحد غيري يكرهكِ أيضاً.\nكوني لطيفة مع نفسكِ قليلاً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0127",
+          "index": 127,
+          "original": "Fontina:\nReally?",
+          "arabic": "فونتينا:\nحقاً؟",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0128",
+          "index": 128,
+          "original": "Musashi:\nYou might feel useless,\nbut you're not.",
+          "arabic": "موساشي:\nقد تظنين أنكِ بلا نفع،\nلكنكِ لستِ كذلك.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0129",
+          "index": 129,
+          "original": "Musashi:\nEverybody can do something.\nWhat do you say we work\ntogether? You plan it, I'll man it.",
+          "arabic": "موساشي:\nالجميع قادر على فعل شيء ما.\nما رأيكِ أن نعمل معاً؟\nأنتِ تخططين وأنا أنفذ.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0130",
+          "index": 130,
+          "original": "Musashi:\nYou got the brains;\nI got the bronze!",
+          "arabic": "موساشي:\nأنتِ لديكِ العقل،\nوأنا لديّ العجلات!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0131",
+          "index": 131,
+          "original": "Fontina:\nI think you mean brawn.",
+          "arabic": "فونتينا:\nأظنك تقصد العضلات.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0132",
+          "index": 132,
+          "original": "Musashi:\nYeah, that too. So, are\nwe a team or what?",
+          "arabic": "موساشي:\nنعم، هذا أيضاً. إذاً، هل\nأصبحنا فريقاً أم ماذا؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0133",
+          "index": 133,
+          "original": "Fontina:\nWell, all right. \nHere's what I know:",
+          "arabic": "فونتينا:\nحسناً، موافقة.\nإليك ما أعرفه:",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0134",
+          "index": 134,
+          "original": "\"The scarlet stone ceph'lopod shields\n    the strength of sapphire seas.\n     Set to shaking the solid soil \n    where sleeps the sentry cerise...\"\n",
+          "arabic": "\"حبار الحجر القرمزي يحرس\nقوة البحار اللازوردية.\nزلزل الأرض الصلبة حيث\nيرقد الحارس القرمزي...\"",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0135",
+          "index": 135,
+          "original": "\"And salute its spirit's stirring,\n which signals slumber's cease.\"",
+          "arabic": "\"وحيّ نهوض روحه،\nفذلك إيذان بنهاية سباته.\"",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0136",
+          "index": 136,
+          "original": "Fontina:\nIt's an old poem I found in the archives.\nIt means that when you find the giant stone\nmonster that guards the Sword of Water,\nuse the [0xF950]Sword of Earth[0xF941] to awaken it.",
+          "arabic": "فونتينا:\nإنها قصيدة قديمة وجدتها في الأرشيف.\nتعني أنك عندما تجد الوحش الحجري\nالعملاق الذي يحرس سيف الماء،\nاستخدم [0xF950]سيف الأرض[0xF941] لإيقاظه.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0137",
+          "index": 137,
+          "original": "Musashi:\nI can do that. Thanks for the tip!",
+          "arabic": "موساشي:\nأستطيع ذلك. شكراً على النصيحة!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0138",
+          "index": 138,
+          "original": "Fontina:\nDon't think this means I trust you.\nBring back the Sword of Water\nand I might change my mind.",
+          "arabic": "فونتينا:\nلا تظن أن هذا يعني أنني أثق بك.\nأحضر سيف الماء وربما\nأغيّر رأيي.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0139",
+          "index": 139,
+          "original": "Fontina:\nHmph, some hero. You don't\neven have a [0xF950]dragonfly belt[0xF941]!",
+          "arabic": "فونتينا:\nهمف، يا لك من بطل. أنت لا\nتملك حتى [0xF950]حزام اليعسوب[0xF941]!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0140",
+          "index": 140,
+          "original": "Musashi:\nAh, no, I don't have it yet, but...",
+          "arabic": "موساشي:\nآه، لا، لم أحصل عليه بعد، لكن...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0141",
+          "index": 141,
+          "original": "Fontina:\nWell, you'll need it to\nrescue the princess.",
+          "arabic": "فونتينا:\nحسناً، ستحتاجه لإنقاذ\nالأميرة.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0142",
+          "index": 142,
+          "original": "Musashi:\nDang, this thing won't budge!",
+          "arabic": "موساشي:\nتباً، هذا الشيء لا يتزحزح!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0143",
+          "index": 143,
+          "original": "Musashi:\nWhew, that was close.",
+          "arabic": "موساشي:\nأوه، كان ذلك وشيكاً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0144",
+          "index": 144,
+          "original": "Fontina:\nI see you've brought back\nthe Sword of Water.",
+          "arabic": "فونتينا:\nأرى أنك أحضرت\nسيف الماء.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0145",
+          "index": 145,
+          "original": "Musashi:\nIt was like taking candy from a baby.",
+          "arabic": "موساشي:\nكان الأمر في غاية السهولة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0146",
+          "index": 146,
+          "original": "Fontina:\nI'm sorry for my earlier behavior.\nI knew I was wrong all along.\nBut I couldn't admit it.",
+          "arabic": "فونتينا:\nأنا آسفة على تصرفي السابق. كنت\nأعلم أنني مخطئة طوال الوقت،\nلكنني لم أستطع الاعتراف بذلك.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0147",
+          "index": 147,
+          "original": "Musashi:\nDon't sweat it. At this rate, I'll bring\nback the other swords in no time!",
+          "arabic": "موساشي:\nلا تشغلي بالكِ. بهذا المعدل،\nسأحضر بقية السيوف في لمح البصر!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0148",
+          "index": 148,
+          "original": "Fontina:\nYou've proven yourself, Musashi.\nNow I know we can count on you.",
+          "arabic": "فونتينا:\nلقد أثبتّ جدارتك يا موساشي.\nالآن أعلم أنه يمكننا الاعتماد عليك.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0149",
+          "index": 149,
+          "original": "Musashi:\nThat's the first time\nyou've said my name.",
+          "arabic": "موساشي:\nهذه أول مرة تنادينني\nفيها باسمي.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0150",
+          "index": 150,
+          "original": "Fontina:\nOh, is it? I wasn't\naware of that.",
+          "arabic": "فونتينا:\nأوه، حقاً؟ لم أنتبه\nلذلك.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0151",
+          "index": 151,
+          "original": "Fontina:\nAh, yes. We need to hold the rite of\ntransfer for the Sword of Water. Come\nby when you have time. I'll be waiting.",
+          "arabic": "فونتينا:\nآه، نعم. علينا إقامة طقس\nالنقل لسيف الماء. تعال\nعندما تجد وقتاً. سأكون بانتظارك.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0152",
+          "index": 152,
+          "original": "Musashi:\nOkay. I'll swing by.",
+          "arabic": "موساشي:\nحسناً. سأمرّ عليكِ.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0153",
+          "index": 153,
+          "original": "Fontina:\nOh!",
+          "arabic": "فونتينا:\nأوه!",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0154",
+          "index": 154,
+          "original": "Musashi:\nHm?",
+          "arabic": "موساشي:\nهمم؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0155",
+          "index": 155,
+          "original": "Fontina:\nYou're not so bad after all.",
+          "arabic": "فونتينا:\nأنت لست سيئاً بعد كل شيء.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0156",
+          "index": 156,
+          "original": "Musashi:\nDon't I know it!",
+          "arabic": "موساشي:\nأعرف ذلك جيداً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0157",
+          "index": 157,
+          "original": "Musashi:\nSay, pretty spiffy outfit.",
+          "arabic": "موساشي:\nبالمناسبة، زيكِ أنيق جداً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0158",
+          "index": 158,
+          "original": "Fontina:\nOh...you really think\nso? Thank you.",
+          "arabic": "فونتينا:\nأوه... هل تظن ذلك\nحقاً؟ شكراً لك.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0159",
+          "index": 159,
+          "original": "Musashi:\nWell, let's get this\nshow on the road.",
+          "arabic": "موساشي:\nحسناً، لنبدأ الآن.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0160",
+          "index": 160,
+          "original": "Fontina:\nBy all means.",
+          "arabic": "فونتينا:\nبكل تأكيد.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0161",
+          "index": 161,
+          "original": "Fontina:\nI will commence the rite of transfer. After I \ncomplete the incantation, thrust the Sword of\nWater into the Water Gate marked on the ground.",
+          "arabic": "فونتينا:\nسأبدأ طقس النقل. بعد أن\nأنهي التعويذة، اغرز سيف\nالماء في بوابة الماء المرسومة على الأرض.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0162",
+          "index": 162,
+          "original": "Fontina:\nLet's begin.",
+          "arabic": "فونتينا:\nلنبدأ.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0163",
+          "index": 163,
+          "original": "Fontina:\nO sacred Sword of Water,\nthis brave soul from another world",
+          "arabic": "فونتينا:\nيا سيف الماء المقدس،\nهذه الروح الشجاعة من عالم آخر",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0164",
+          "index": 164,
+          "original": "Fontina:\nvows in the name of the five spirits,\nof mortals, and of the heavens\nto walk with you as long as he lives.",
+          "arabic": "فونتينا:\nتقسم باسم الأرواح الخمس،\nوالبشر، والسماوات،\nأن تسير معك ما دام حياً.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0165",
+          "index": 165,
+          "original": "Trickle, stream, river, flood!",
+          "arabic": "قطرة، جدول، نهر، فيضان!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0166",
+          "index": 166,
+          "original": "Musashi:\nLooks like we're done here.",
+          "arabic": "موساشي:\nيبدو أننا انتهينا هنا.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0167",
+          "index": 167,
+          "original": "Fontina:\nThat was amazing. You might be a\nhero after all. I'm finally convinced\nthat the village is in good hands.",
+          "arabic": "فونتينا:\nكان ذلك مذهلاً. ربما أنت بطل\nبالفعل. لقد اقتنعت أخيراً\nأن القرية في أيدٍ أمينة.",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0168",
+          "index": 168,
+          "original": "Musashi awakens the Sword of Water's \nlatent power to learn [0xF959]Hydro Blast[0xF941].",
+          "arabic": "أيقظ موساشي القوة الكامنة لسيف\nالماء وتعلّم [0xF959]انفجار الماء[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0169",
+          "index": 169,
+          "original": "The Anthedon regains some of its strength\nand can now journey even farther.",
+          "arabic": "استعاد أنثيدون جزءاً من قوته\nوأصبح قادراً على الإبحار لمسافة أبعد.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0170",
+          "index": 170,
+          "original": "Mugwort:\nRrgh. No more nebulite.",
+          "arabic": "موغورت:\nغرغ. نفد النيبولايت.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0171",
+          "index": 171,
+          "original": "Musashi:\nWhat's the matter, bud?",
+          "arabic": "موساشي:\nما الأمر يا صاحبي؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0172",
+          "index": 172,
+          "original": "Mugwort:\nRrgh. Out of nebulite.\nMust keep furnace going.",
+          "arabic": "موغورت:\nغرغ. نفد النيبولايت.\nيجب إبقاء الفرن مشتعلاً.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0173",
+          "index": 173,
+          "original": "Mugwort:\nRrgh. Mug in trouble.\nNo fire, no work.",
+          "arabic": "موغورت:\nغرغ. موغ في ورطة.\nلا نار، لا عمل.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0174",
+          "index": 174,
+          "original": "Musashi:\nYou could keep the fire going\nif you had some nebulite?",
+          "arabic": "موساشي:\nيمكنك إبقاء النار مشتعلة\nإن حصلت على بعض النيبولايت؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0175",
+          "index": 175,
+          "original": "Mugwort:\nYeah.",
+          "arabic": "موغورت:\nنعم.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0176",
+          "index": 176,
+          "original": "Mugwort:\nBut Gandrake hogging nebulite.\nMug not able to get any.",
+          "arabic": "موغورت:\nلكن غاندريك يحتكر النيبولايت.\nموغ لا يستطيع الحصول عليه.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0177",
+          "index": 177,
+          "original": "Mugwort:\nYou bring Mug nebulite\nfrom Roquefort Mine?",
+          "arabic": "موغورت:\nأأحضرت لموغ نيبولايت\nمن منجم روكفور؟",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0178",
+          "index": 178,
+          "original": "No prob, big guy.\nNo way, Jose.",
+          "arabic": "لا مشكلة يا كبير.\nمستحيل تماماً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0179",
+          "index": 179,
+          "original": "Mugwort:\nGo Roquefort Mine, digging place.",
+          "arabic": "موغورت:\nاذهب لمنجم روكفور، مكان الحفر.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0180",
+          "index": 180,
+          "original": "Mugwort:\nRrgh...",
+          "arabic": "موغورت:\nغرغ...",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0181",
+          "index": 181,
+          "original": "Musashi:\nHey, buddy, I brought the nebulite.",
+          "arabic": "موساشي:\nمرحباً يا صاحبي، أحضرت النيبولايت.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0182",
+          "index": 182,
+          "original": "Mugwort:\nOoo, shiny rock!\nNo doubt this nebulite.",
+          "arabic": "موغورت:\nأوه، صخرة لامعة!\nلا شك أن هذا نيبولايت.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0183",
+          "index": 183,
+          "original": "Musashi hands over\n[0xF959]the nebulite[0xF941].",
+          "arabic": "سلّم موساشي\n[0xF959]النيبولايت[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0184",
+          "index": 184,
+          "original": "Mugwort:\nThanks. Now Mug smith again.",
+          "arabic": "موغورت:\nشكراً. الآن موغ يحدّد مجدداً.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0185",
+          "index": 185,
+          "original": "Musashi:\nHeh. What else would you be?",
+          "arabic": "موساشي:\nهه. وهل تجيد شيئاً غير الحدادة؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0186",
+          "index": 186,
+          "original": "Clochette:\nI would like to begin the board meeting.\nLet's start with announcements.",
+          "arabic": "كلوشيت:\nأود أن أفتتح اجتماع مجلس الإدارة.\nلنبدأ بالإعلانات.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0187",
+          "index": 187,
+          "original": "Glogg:\nYes, I have one.",
+          "arabic": "غلوغ:\nنعم، لدي إعلان.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0188",
+          "index": 188,
+          "original": "Clochette:\nOh, goody!",
+          "arabic": "كلوشيت:\nأوه، رائع!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0189",
+          "index": 189,
+          "original": "Glogg:\nA minor setback at the mine.\nA drill golem ruined one of\nthe excavating machines.",
+          "arabic": "غلوغ:\nنكسة بسيطة في المنجم.\nحطّم غولم الحفر إحدى\nآلات التنقيب.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0190",
+          "index": 190,
+          "original": "Malbec:\nWhat! Do you have any idea\nhow much those things cost!?",
+          "arabic": "مالبيك:\nماذا! هل لديك أي فكرة\nعن تكلفة تلك الآلات!؟",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0191",
+          "index": 191,
+          "original": "Glogg:\nWhoa, whoa! Don't blame me! It's\nthat nit Musashi's fault, sticking\nhis nose where it doesn't belong.\nHe even took the water wench.",
+          "arabic": "غلوغ:\nمهلاً، مهلاً! لا تلمني! إنه ذنب ذلك\nالأحمق موساشي الذي يحشر أنفه\nفيما لا يعنيه. حتى إنه أخذ فتاة\nالماء.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0192",
+          "index": 192,
+          "original": "Rothschild:\nAnd where were\nyou at the time?",
+          "arabic": "روتشيلد:\nوأين كنت أنت\nفي ذلك الوقت؟",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0193",
+          "index": 193,
+          "original": "Glogg:\nI was taking care of, um, a medical\ncondition on my way back here.",
+          "arabic": "غلوغ:\nكنت أعتني، ممم، بحالة\nطبية في طريق عودتي إلى هنا.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0194",
+          "index": 194,
+          "original": "Riesling:\nSee? I told you surfing\nwas bad for you.",
+          "arabic": "ريسلينغ:\nأرأيت؟ ركوب الأمواج\nيضر بصحتك فعلاً.",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0195",
+          "index": 195,
+          "original": "Glogg:\nShh! Let's look on\nthe bright side...",
+          "arabic": "غلوغ:\nصه! لننظر إلى\nالجانب المشرق...",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0196",
+          "index": 196,
+          "original": "Glogg:\nSure, we took some licks and lost\nmachinery and we're behind schedule and\nover budget.  But that big statue is gone\nand we can dig even deeper! We may have\nlost the battle, but we won the door!",
+          "arabic": "غلوغ:\nصحيح أننا تلقينا ضربات وخسرنا\nمعدات وتأخرنا وتجاوزنا الميزانية.\nلكن ذلك التمثال الضخم اختفى\nويمكننا الحفر أعمق! ربما خسرنا\nالمعركة، لكننا كسبنا الدرب!",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0197",
+          "index": 197,
+          "original": "Shiraz:\nGlogg, the poet laureate.",
+          "arabic": "شيراز:\nغلوغ، شاعرنا الكبير.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0198",
+          "index": 198,
+          "original": "Malbec:\nI'm surrounded\nby idiots.",
+          "arabic": "مالبيك:\nأنا محاط\nبالحمقى.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0199",
+          "index": 199,
+          "original": "Clochette:\nMoving right along...",
+          "arabic": "كلوشيت:\nلننتقل للتالي...",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0200",
+          "index": 200,
+          "original": "Riesling:\nWe're, ah, demodulating the\ncontrol  systems at Mt. Terroir.\nWe will be, um, operative soon.\n",
+          "arabic": "ريسلينغ:\nنحن، آه، نعيد ضبط أنظمة\nالتحكم في جبل تيروار.\nسنكون، ممم، جاهزين للعمل قريباً.",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0201",
+          "index": 201,
+          "original": "Clochette:\nOkay...and we're waiting on \nyour budget. Anyone else?",
+          "arabic": "كلوشيت:\nحسناً... وما زلنا ننتظر\nميزانيتك. هل من جديد؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0202",
+          "index": 202,
+          "original": "Rothschild:\nEnergy conversion at Nebulium\nTower is dropping. Clearly,\nalternative measures are in order.",
+          "arabic": "روتشيلد:\nتحويل الطاقة في برج نيبوليوم\nفي تراجع. من الواضح أننا\nبحاجة إلى تدابير بديلة.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0203",
+          "index": 203,
+          "original": "Clochette:\nPerhaps we should secure\nsome magical talent?\n",
+          "arabic": "كلوشيت:\nربما يجب أن نؤمّن\nبعض المواهب السحرية؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0204",
+          "index": 204,
+          "original": "Gandrake:\nBy all means. Find\na suitable candidate.",
+          "arabic": "غاندريك:\nبكل تأكيد. اعثروا\nعلى مرشح مناسب.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0205",
+          "index": 205,
+          "original": "Clochette:\nThis concludes today's meeting.\nSee you all again next time!",
+          "arabic": "كلوشيت:\nبهذا ينتهي اجتماع اليوم.\nأراكم جميعاً في المرة القادمة!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0206",
+          "index": 206,
+          "original": "You find a flying machine.\n       Fire it up!\n       Flying's overrated.",
+          "arabic": "عثرت على آلة طائرة.\n       شغّلها!\n       الطيران مبالغ فيه.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0207",
+          "index": 207,
+          "original": "Exit denied.",
+          "arabic": "الخروج مرفوض.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0208",
+          "index": 208,
+          "original": "Ride the elevator?\n       Yes\n       No",
+          "arabic": "هل تركب المصعد؟\n       نعم\n       لا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0209",
+          "index": 209,
+          "original": "Aren't you forgetting someone?",
+          "arabic": "ألا تنسى شخصاً ما؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1200.CTD:ct02000.ctd:0210",
+          "index": 210,
+          "original": "          Latent Power: [0xF959]Hydro Blast[0xF941]\n\nLaunch watery missiles that can extinguish\nflames and make hot objects cool instantly.\n\n               Consumes 15 MP.",
+          "arabic": "          القوة الكامنة: [0xF959]انفجار الماء[0xF941]\n\nأطلق قذائف مائية تطفئ اللهب\nوتبرّد الأجسام الساخنة فوراً.\n\n               تستهلك 15 MP.",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1200/SY1200.CTD/ct02000.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

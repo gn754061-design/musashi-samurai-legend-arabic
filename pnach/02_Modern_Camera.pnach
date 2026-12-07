@@ -1,0 +1,5 @@
+gametitle=Musashi: Samurai Legend (SLUS-20983)
+comment=Modern Camera Controls — Inverts right-stick manual camera axes in CPlayer::exeCamRStick
+
+patch=1,EE,001CDCC4,extended,46000547
+patch=1,EE,001CDCD4,extended,46000507

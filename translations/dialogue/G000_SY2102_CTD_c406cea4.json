@@ -1,0 +1,135 @@
+{
+  "archive_id": "G000_SY2102_CTD_c406cea4",
+  "primary_name": "SY2102.CTD",
+  "raw_sha1": "c406cea4ab6aa8e68d9c081decd6a6756db6dc37",
+  "logical_size": 608,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 2102,
+      "member_lba": 173943,
+      "record_index": 1,
+      "name": "SY2102.CTD",
+      "abs_lba": 173945,
+      "iso_offset": 356239360,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 608
+    },
+    {
+      "group": "G100",
+      "member_id": 1,
+      "member_lba": 569906,
+      "record_index": 77,
+      "name": "SY2102.CTD",
+      "abs_lba": 571204,
+      "iso_offset": 1169825792,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 608
+    },
+    {
+      "group": "G100",
+      "member_id": 103,
+      "member_lba": 574345,
+      "record_index": 15,
+      "name": "SY2102.CTD",
+      "abs_lba": 574495,
+      "iso_offset": 1176565760,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 608
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct210020.ctd",
+      "string_count": 8,
+      "entries": [
+        {
+          "id": "SY2102.CTD:ct210020.ctd:0000",
+          "index": 0,
+          "original": "Prologue",
+          "arabic": "المقدمة",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2102/SY2102.CTD/ct210020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2102.CTD:ct210020.ctd:0001",
+          "index": 1,
+          "original": "Chapter 1",
+          "arabic": "الفصل 1",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2102/SY2102.CTD/ct210020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2102.CTD:ct210020.ctd:0002",
+          "index": 2,
+          "original": "Chapter 2",
+          "arabic": "الفصل 2",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2102/SY2102.CTD/ct210020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2102.CTD:ct210020.ctd:0003",
+          "index": 3,
+          "original": "Chapter 3",
+          "arabic": "الفصل 3",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2102/SY2102.CTD/ct210020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2102.CTD:ct210020.ctd:0004",
+          "index": 4,
+          "original": "Chapter 4",
+          "arabic": "الفصل 4",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2102/SY2102.CTD/ct210020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2102.CTD:ct210020.ctd:0005",
+          "index": 5,
+          "original": "Chapter 5",
+          "arabic": "الفصل 5",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2102/SY2102.CTD/ct210020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2102.CTD:ct210020.ctd:0006",
+          "index": 6,
+          "original": "Chapter 6",
+          "arabic": "الفصل 6",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2102/SY2102.CTD/ct210020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY2102.CTD:ct210020.ctd:0007",
+          "index": 7,
+          "original": "Epilogue",
+          "arabic": "الخاتمة",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m2102/SY2102.CTD/ct210020.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "archive_id": "G000_SY1003_CTD_2e15a30c",
+  "primary_name": "SY1003.CTD",
+  "raw_sha1": "2e15a30caabbd136e6f8ac1b281a6e7ba26ffed6",
+  "logical_size": 2016,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1003,
+      "member_lba": 173660,
+      "record_index": 1,
+      "name": "SY1003.CTD",
+      "abs_lba": 173662,
+      "iso_offset": 355659776,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 2016
+    },
+    {
+      "group": "G100",
+      "member_id": 102,
+      "member_lba": 574120,
+      "record_index": 13,
+      "name": "SY1003.CTD",
+      "abs_lba": 574284,
+      "iso_offset": 1176133632,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 2016
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001020.ctd",
+      "string_count": 14,
+      "entries": [
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0000",
+          "index": 0,
+          "original": "Mew:\nRreow!",
+          "arabic": "ميو:\nمياو!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0001",
+          "index": 1,
+          "original": "Mew:\nAh, so glad you come visit\nmy new dojo, Musashi!",
+          "arabic": "ميو:\nيسعدني جداً أن تزور\nالدوجو الجديد يا موساشي!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0002",
+          "index": 2,
+          "original": "Mew:\nStop by and I give you tips\nto help you on your way.",
+          "arabic": "ميو:\nمرّ بي وسأعطيك نصائح\nتساعدك في رحلتك.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0003",
+          "index": 3,
+          "original": "Mew:\nSometimes I teach you other\nthings, too. So come often!\n",
+          "arabic": "ميو:\nأحياناً أعلمك أشياء أخرى أيضاً،\nفلا تتأخر عن زيارتي!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0004",
+          "index": 4,
+          "original": "Mew:\nI see you have Sword of Earth!\nYou know, Tremor Thrust can push\ndown buttons and smash big boulders.",
+          "arabic": "ميو:\nأرى أنك تملك سيف الأرض!\nطعنة الزلزال تضغط الأزرار\nوتحطم الصخور الكبيرة.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0005",
+          "index": 5,
+          "original": "Mew:\nWhen you find strange rocks or\nplatforms, try Tremor Thrust.\nIt bring earthshaking results!",
+          "arabic": "ميو:\nعندما تجد صخوراً أو منصات\nغريبة، جرب طعنة الزلزال.\nنتائجها مزلزلة!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0006",
+          "index": 6,
+          "original": "Mew:\nI see you have Sword of Water!\nYou know, Hydro Blast freezes\nlava and puts out fiery enemies.",
+          "arabic": "ميو:\nأرى أنك تملك سيف الماء!\nانفجار الماء يجمّد الحمم\nويطفئ الأعداء الناريين.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0007",
+          "index": 7,
+          "original": "Mew:\nWhen things get too\nhot, use Hydro Blast\nto cool them down!",
+          "arabic": "ميو:\nعندما تشتد الحرارة،\nاستخدم انفجار الماء\nلتبريد الأمور!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0008",
+          "index": 8,
+          "original": "Mew:\nI see you have Sword of Fire!\nYou know, Pyro Blast lights torches\nand reduces enemies to ash.",
+          "arabic": "ميو:\nأرى أنك تملك سيف النار!\nانفجار النار يشعل المشاعل\nويحيل الأعداء رماداً.",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0009",
+          "index": 9,
+          "original": "Mew:\nWhen you find something that\nlooks like torch, try Pyro Blast.\nIt may light up the way for you!",
+          "arabic": "ميو:\nإن وجدت شيئاً يشبه مشعلاً،\nجرّب انفجار النار!\nقد يضيء لك الطريق!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0010",
+          "index": 10,
+          "original": "Mew:\nI see you found Sword of Wind!\nYou know, Hurlwind sucks up\nenemies in big tornado!",
+          "arabic": "ميو:\nأرى أنك وجدت سيف الريح!\nعاصفة الريح تبتلع الأعداء\nفي إعصار كبير!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0011",
+          "index": 11,
+          "original": "Mew:\nWhen you find switch too far away\nto reach, try tossing enemies on\ntop with Hurlwind to activate it!",
+          "arabic": "ميو:\nإن وجدت مفتاحاً بعيداً،\nجرب قذف الأعداء فوقه بعاصفة\nالريح لتفعيله!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0012",
+          "index": 12,
+          "original": "Mew:\nI see you found Sword of Void!\nYou know, Shadow Warrior makes\nyou invisible. This is ultimate ability!",
+          "arabic": "ميو:\nأرى أنك وجدت سيف الفراغ!\nمحارب الظل يجعلك خفياً.\nإنها القدرة المطلقة!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1003.CTD:ct001020.ctd:0013",
+          "index": 13,
+          "original": "Mew:\nWhen you are target of many,\ntry Shadow Warrior. Remember,\nwith invisibility comes invincibility!",
+          "arabic": "ميو:\nإن حاصرك الكثيرون، جرب\nمحارب الظل. تذكّر، مع\nالاختفاء تأتي المناعة!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1003/SY1003.CTD/ct001020.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "tutorials"
+    }
+  ]
+}

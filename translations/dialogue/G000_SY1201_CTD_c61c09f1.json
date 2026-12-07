@@ -1,0 +1,63 @@
+{
+  "archive_id": "G000_SY1201_CTD_c61c09f1",
+  "primary_name": "SY1201.CTD",
+  "raw_sha1": "c61c09f19eec535d9d53a7e7fb64826acdd5b87e",
+  "logical_size": 224,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1201,
+      "member_lba": 173787,
+      "record_index": 1,
+      "name": "SY1201.CTD",
+      "abs_lba": 173789,
+      "iso_offset": 355919872,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 224
+    },
+    {
+      "group": "G102",
+      "member_id": 1,
+      "member_lba": 623809,
+      "record_index": 7,
+      "name": "SL20001.CTD",
+      "abs_lba": 623853,
+      "iso_offset": 1277650944,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 224
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct020010.ctd",
+      "string_count": 2,
+      "entries": [
+        {
+          "id": "SY1201.CTD:ct020010.ctd:0000",
+          "index": 0,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1201/SY1201.CTD/ct020010.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1201.CTD:ct020010.ctd:0001",
+          "index": 1,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1201/SY1201.CTD/ct020010.ctd",
+          "validation": "untouched"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

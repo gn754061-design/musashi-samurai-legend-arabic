@@ -1,0 +1,2549 @@
+{
+  "game": "Musashi: Samurai Legend (SLUS-20983)",
+  "style_guide": "translations/STYLE_GUIDE_AR.md",
+  "total_strings_analyzed": 4829,
+  "total_glossary_entries": 136,
+  "approved_count": 104,
+  "proposed_count": 32,
+  "entries": [
+    {
+      "english": "Musashi",
+      "arabic": "موساشي",
+      "category": "character",
+      "context": "Protagonist summoned to Antheum",
+      "occurrence_count": 842,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0243",
+        "SY0001.CTD:ct00000.ctd:0681",
+        "SY0001.CTD:ct00000.ctd:0688",
+        "SY0001.CTD:ct00000.ctd:0736",
+        "SY0001.CTD:ct00000.ctd:0756",
+        "SY0001.CTD:ct00000.ctd:0758",
+        "SY0001.CTD:ct00000.ctd:0759",
+        "SY0001.CTD:ct00000.ctd:0760"
+      ],
+      "alternatives": [
+        "موساشي"
+      ],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Mycella",
+      "arabic": "ميسيلا",
+      "category": "character",
+      "context": "Princess of the Mystics",
+      "occurrence_count": 141,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0097",
+        "SY0001.CTD:ct00000.ctd:0272",
+        "SY0001.CTD:ct00000.ctd:0671",
+        "SY0902.CTD:ct100010.ctd:0041",
+        "SY0902.CTD:ct100010.ctd:0099",
+        "SY1001.CTD:ct00001.ctd:0037",
+        "SY1001.CTD:ct00001.ctd:0083",
+        "SY1001.CTD:ct00001.ctd:0100"
+      ],
+      "alternatives": [
+        "الأميرة ميسيلا"
+      ],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Princess",
+      "arabic": "الأميرة",
+      "category": "character",
+      "context": "Royal title used for Mycella",
+      "occurrence_count": 58,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0660",
+        "SY1015.CTD:ct001140.ctd:0036",
+        "SY1016.CTD:ct001150.ctd:0031",
+        "SY1100.CTD:ct010000.ctd:0023",
+        "SY1100.CTD:ct010000.ctd:0026",
+        "SY1100.CTD:ct010000.ctd:0057",
+        "SY1200.CTD:ct02000.ctd:0091",
+        "SY1200.CTD:ct02000.ctd:0115"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Guard",
+      "arabic": "الحارس",
+      "category": "character",
+      "context": "Antheum temple guard in opening scene",
+      "occurrence_count": 5,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0059",
+        "SY2100.CTD:ct210000.ctd:0000",
+        "SY2100.CTD:ct210000.ctd:0002",
+        "SY2100.CTD:ct210000.ctd:0003",
+        "SY2100.CTD:ct210000.ctd:0004"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Master Mew",
+      "arabic": "المعلم ميو",
+      "category": "character",
+      "context": "Musashi's martial arts mentor",
+      "occurrence_count": 10,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0660",
+        "SY0001.CTD:ct00000.ctd:0683",
+        "SY0001.CTD:ct00000.ctd:0688",
+        "SY0001.CTD:ct00000.ctd:0689",
+        "SY1001.CTD:ct00001.ctd:0042",
+        "SY1001.CTD:ct00001.ctd:0051",
+        "SY1001.CTD:ct00001.ctd:0052",
+        "SY1100.CTD:ct010000.ctd:0010"
+      ],
+      "alternatives": [
+        "ميو"
+      ],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Mew",
+      "arabic": "ميو",
+      "category": "character",
+      "context": "Master Mew short name",
+      "occurrence_count": 172,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0660",
+        "SY0001.CTD:ct00000.ctd:0676",
+        "SY0001.CTD:ct00000.ctd:0677",
+        "SY0001.CTD:ct00000.ctd:0683",
+        "SY0001.CTD:ct00000.ctd:0688",
+        "SY0001.CTD:ct00000.ctd:0689",
+        "SY0001.CTD:ct00000.ctd:0690",
+        "SY0001.CTD:ct00000.ctd:0691"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Gandrake",
+      "arabic": "غاندريك",
+      "category": "character",
+      "context": "President of Gandrake Enterprises / main antagonist",
+      "occurrence_count": 199,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0130",
+        "SY0001.CTD:ct00000.ctd:0228",
+        "SY0001.CTD:ct00000.ctd:0660",
+        "SY0001.CTD:ct00000.ctd:0662",
+        "SY0001.CTD:ct00000.ctd:0674",
+        "SY0001.CTD:ct00000.ctd:0698",
+        "SY0902.CTD:ct100010.ctd:0107",
+        "SY0902.CTD:ct100010.ctd:0110"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "President Gandrake",
+      "arabic": "الرئيس غاندريك",
+      "category": "character",
+      "context": "Formal title of Gandrake",
+      "occurrence_count": 5,
+      "dialogue_references": [
+        "SY1400.CTD:ct040000.ctd:0253",
+        "SY2100.CTD:ct210000.ctd:0008",
+        "SL00117.CTD:ct040000.ctd:0253",
+        "SL00125.CTD:ct001260.ctd:0001",
+        "SL60017.CTD:ct040000.ctd:0253"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Rotschild",
+      "arabic": "روتشيلد",
+      "category": "character",
+      "context": "Antagonist / Gandrake executive",
+      "occurrence_count": 0,
+      "dialogue_references": [],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Shiraz",
+      "arabic": "شيراز",
+      "category": "character",
+      "context": "Antagonist / rival",
+      "occurrence_count": 35,
+      "dialogue_references": [
+        "SY0902.CTD:ct100010.ctd:0115",
+        "SY1100.CTD:ct010000.ctd:0137",
+        "SY1200.CTD:ct02000.ctd:0197",
+        "SY1300.CTD:ct030000.ctd:0208",
+        "SY1400.CTD:ct040000.ctd:0241",
+        "SY1400.CTD:ct040000.ctd:0242",
+        "SY1400.CTD:ct040000.ctd:0253",
+        "SY1400.CTD:ct040000.ctd:0258"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Maki",
+      "arabic": "ماكي",
+      "category": "character",
+      "context": "Character / ally",
+      "occurrence_count": 1,
+      "dialogue_references": [
+        "SL00125.CTD:ct001260.ctd:0015"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Modena",
+      "arabic": "مودينا",
+      "category": "character",
+      "context": "General goods shopkeeper",
+      "occurrence_count": 16,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0484",
+        "SY0001.CTD:ct00000.ctd:0535",
+        "SY0001.CTD:ct00000.ctd:0868",
+        "SY0001.CTD:ct00000.ctd:0875",
+        "SY0001.CTD:ct00000.ctd:0876",
+        "SY0001.CTD:ct00000.ctd:1087",
+        "SY0902.CTD:ct100010.ctd:0006",
+        "SY1000.CTD:ct210010.ctd:0000"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Pepper",
+      "arabic": "بيبر",
+      "category": "character",
+      "context": "Bakery / food shopkeeper",
+      "occurrence_count": 83,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0485",
+        "SY0001.CTD:ct00000.ctd:0536",
+        "SY0001.CTD:ct00000.ctd:0537",
+        "SY0001.CTD:ct00000.ctd:0668",
+        "SY0001.CTD:ct00000.ctd:0883",
+        "SY0001.CTD:ct00000.ctd:0889",
+        "SY0001.CTD:ct00000.ctd:0890",
+        "SY0001.CTD:ct00000.ctd:1088"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Banon",
+      "arabic": "بانون",
+      "category": "character",
+      "context": "Blacksmith / Antheum resident",
+      "occurrence_count": 164,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0710",
+        "SY0001.CTD:ct00000.ctd:0711",
+        "SY0001.CTD:ct00000.ctd:0712",
+        "SY0001.CTD:ct00000.ctd:0713",
+        "SY0001.CTD:ct00000.ctd:0714",
+        "SY0001.CTD:ct00000.ctd:0715",
+        "SY0001.CTD:ct00000.ctd:0716",
+        "SY0001.CTD:ct00000.ctd:0717"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Tunnbrod",
+      "arabic": "تونبرود",
+      "category": "character",
+      "context": "Shopkeeper / resident",
+      "occurrence_count": 50,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0848",
+        "SY0001.CTD:ct00000.ctd:0855",
+        "SY0001.CTD:ct00000.ctd:0856",
+        "SY0001.CTD:ct00000.ctd:1086",
+        "SY0902.CTD:ct100010.ctd:0004",
+        "SY1005.CTD:ct001040.ctd:0018",
+        "SY1006.CTD:ct001050.ctd:0000",
+        "SY1006.CTD:ct001050.ctd:0001"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Mugwort",
+      "arabic": "ماغورت",
+      "category": "character",
+      "context": "Antheum resident",
+      "occurrence_count": 46,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0487",
+        "SY0001.CTD:ct00000.ctd:0670",
+        "SY0001.CTD:ct00000.ctd:0713",
+        "SY0902.CTD:ct100010.ctd:0009",
+        "SY1000.CTD:ct210010.ctd:0010",
+        "SY1000.CTD:ct210010.ctd:0011",
+        "SY1000.CTD:ct210010.ctd:0012",
+        "SY1005.CTD:ct001040.ctd:0007"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Leyden",
+      "arabic": "لايدن",
+      "category": "character",
+      "context": "Antheum resident",
+      "occurrence_count": 19,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0488",
+        "SY0001.CTD:ct00000.ctd:0539",
+        "SY0001.CTD:ct00000.ctd:0720",
+        "SY0001.CTD:ct00000.ctd:0894",
+        "SY0001.CTD:ct00000.ctd:0903",
+        "SY0001.CTD:ct00000.ctd:0904",
+        "SY0001.CTD:ct00000.ctd:1090",
+        "SY0902.CTD:ct100010.ctd:0010"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Golovnin",
+      "arabic": "غولوفنين",
+      "category": "character",
+      "context": "Antheum resident",
+      "occurrence_count": 95,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0489",
+        "SY0001.CTD:ct00000.ctd:0669",
+        "SY0001.CTD:ct00000.ctd:0698",
+        "SY0001.CTD:ct00000.ctd:0699",
+        "SY0001.CTD:ct00000.ctd:0936",
+        "SY0902.CTD:ct100010.ctd:0011",
+        "SY1000.CTD:ct210010.ctd:0016",
+        "SY1000.CTD:ct210010.ctd:0017"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Geldbrenner",
+      "arabic": "غيلدبرينر",
+      "category": "character",
+      "context": "Antheum resident",
+      "occurrence_count": 55,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0491",
+        "SY0001.CTD:ct00000.ctd:0678",
+        "SY0001.CTD:ct00000.ctd:0718",
+        "SY0001.CTD:ct00000.ctd:0719",
+        "SY0001.CTD:ct00000.ctd:0752",
+        "SY0001.CTD:ct00000.ctd:0907",
+        "SY0001.CTD:ct00000.ctd:0908",
+        "SY0001.CTD:ct00000.ctd:0909"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Shiranzo",
+      "arabic": "شيرانزو",
+      "category": "character",
+      "context": "Antheum resident",
+      "occurrence_count": 32,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0493",
+        "SY0001.CTD:ct00000.ctd:0700",
+        "SY0001.CTD:ct00000.ctd:0701",
+        "SY0001.CTD:ct00000.ctd:0702",
+        "SY0001.CTD:ct00000.ctd:0703",
+        "SY0001.CTD:ct00000.ctd:0712",
+        "SY0001.CTD:ct00000.ctd:0916",
+        "SY0001.CTD:ct00000.ctd:0917"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Mrs. Tilsit",
+      "arabic": "السيدة تيلسيت",
+      "category": "character",
+      "context": "Antheum resident",
+      "occurrence_count": 86,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0494",
+        "SY0902.CTD:ct100010.ctd:0016",
+        "SY1000.CTD:ct210010.ctd:0031",
+        "SY1000.CTD:ct210010.ctd:0032",
+        "SY1000.CTD:ct210010.ctd:0033",
+        "SY1015.CTD:ct001140.ctd:0000",
+        "SY1015.CTD:ct001140.ctd:0015",
+        "SY1015.CTD:ct001140.ctd:0028"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Asadero",
+      "arabic": "أساديرو",
+      "category": "character",
+      "context": "Archivist at Antheum archives",
+      "occurrence_count": 80,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0497",
+        "SY0902.CTD:ct100010.ctd:0021",
+        "SY1000.CTD:ct210010.ctd:0040",
+        "SY1000.CTD:ct210010.ctd:0041",
+        "SY1000.CTD:ct210010.ctd:0042",
+        "SY1016.CTD:ct001150.ctd:0000",
+        "SY1016.CTD:ct001150.ctd:0001",
+        "SY1016.CTD:ct001150.ctd:0003"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Broccio",
+      "arabic": "بروتشيو",
+      "category": "character",
+      "context": "Troupe leader",
+      "occurrence_count": 30,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0499",
+        "SY0001.CTD:ct00000.ctd:0550",
+        "SY0001.CTD:ct00000.ctd:0551",
+        "SY0001.CTD:ct00000.ctd:0552",
+        "SY0902.CTD:ct100010.ctd:0024",
+        "SY1000.CTD:ct210010.ctd:0046",
+        "SY1000.CTD:ct210010.ctd:0047",
+        "SY1000.CTD:ct210010.ctd:0048"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Molbo",
+      "arabic": "مولبو",
+      "category": "character",
+      "context": "Antheum resident / trainer",
+      "occurrence_count": 37,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0503",
+        "SY0001.CTD:ct00000.ctd:0681",
+        "SY0001.CTD:ct00000.ctd:0682",
+        "SY0001.CTD:ct00000.ctd:0683",
+        "SY0001.CTD:ct00000.ctd:0684",
+        "SY0001.CTD:ct00000.ctd:0685",
+        "SY0001.CTD:ct00000.ctd:0686",
+        "SY0001.CTD:ct00000.ctd:0687"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Burrini",
+      "arabic": "بوريني",
+      "category": "character",
+      "context": "Antheum resident",
+      "occurrence_count": 135,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0098",
+        "SY0001.CTD:ct00000.ctd:0273",
+        "SY0001.CTD:ct00000.ctd:0673",
+        "SY0902.CTD:ct100010.ctd:0042",
+        "SY0902.CTD:ct100010.ctd:0100",
+        "SY1001.CTD:ct00001.ctd:0029",
+        "SY1001.CTD:ct00001.ctd:0030",
+        "SY1001.CTD:ct00001.ctd:0092"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Istara",
+      "arabic": "إستارا",
+      "category": "character",
+      "context": "Maiden / guardian",
+      "occurrence_count": 182,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0101",
+        "SY0001.CTD:ct00000.ctd:0276",
+        "SY0902.CTD:ct100010.ctd:0046",
+        "SY0902.CTD:ct100010.ctd:0104",
+        "SY1011.CTD:ct001100.ctd:0008",
+        "SY1011.CTD:ct001100.ctd:0015",
+        "SY1011.CTD:ct001100.ctd:0016",
+        "SY1400.CTD:ct040000.ctd:0074"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Fermi",
+      "arabic": "فيرمي",
+      "category": "character",
+      "context": "Resident / character",
+      "occurrence_count": 32,
+      "dialogue_references": [
+        "SY0902.CTD:ct100010.ctd:0000",
+        "SY1002.CTD:ct001010.ctd:0000",
+        "SY1002.CTD:ct001010.ctd:0002",
+        "SY1002.CTD:ct001010.ctd:0003",
+        "SY1002.CTD:ct001010.ctd:0004",
+        "SY1002.CTD:ct001010.ctd:0005",
+        "SY1002.CTD:ct001010.ctd:0006",
+        "SY1002.CTD:ct001010.ctd:0007"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Maiden of the Void",
+      "arabic": "عذراء الفراغ",
+      "category": "boss",
+      "context": "Boss / kidnapper of Mycella",
+      "occurrence_count": 15,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0671",
+        "SY1016.CTD:ct001150.ctd:0013",
+        "SY1400.CTD:ct040000.ctd:0196",
+        "SY1400.CTD:ct040000.ctd:0244",
+        "SY1400.CTD:ct040000.ctd:0257",
+        "SY1500.CTD:ct050000.ctd:0004",
+        "SY1500.CTD:ct050000.ctd:0015",
+        "SY1500.CTD:ct050000.ctd:0022"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Maiden of Earth",
+      "arabic": "عذراء الأرض",
+      "category": "character",
+      "context": "Elemental maiden",
+      "occurrence_count": 11,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0661",
+        "SY1100.CTD:ct010000.ctd:0056",
+        "SY1100.CTD:ct010000.ctd:0059",
+        "SY1100.CTD:ct010000.ctd:0064",
+        "SY1100.CTD:ct010000.ctd:0080",
+        "SY1100.CTD:ct010000.ctd:0090",
+        "SL60017.CTD:ct010000.ctd:0056",
+        "SL60017.CTD:ct010000.ctd:0059"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Maiden of Water",
+      "arabic": "عذراء الماء",
+      "category": "character",
+      "context": "Elemental maiden",
+      "occurrence_count": 8,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0662",
+        "SY1016.CTD:ct001150.ctd:0010",
+        "SY1200.CTD:ct02000.ctd:0002",
+        "SY1200.CTD:ct02000.ctd:0031",
+        "SY1200.CTD:ct02000.ctd:0038",
+        "SL60017.CTD:ct02000.ctd:0002",
+        "SL60017.CTD:ct02000.ctd:0031",
+        "SL60017.CTD:ct02000.ctd:0038"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Maiden of Fire",
+      "arabic": "عذراء النار",
+      "category": "character",
+      "context": "Elemental maiden",
+      "occurrence_count": 2,
+      "dialogue_references": [
+        "SY1300.CTD:ct030000.ctd:0045",
+        "SL60017.CTD:ct030000.ctd:0045"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Maiden of Wind",
+      "arabic": "عذراء الريح",
+      "category": "character",
+      "context": "Elemental maiden",
+      "occurrence_count": 4,
+      "dialogue_references": [
+        "SY1016.CTD:ct001150.ctd:0012",
+        "SY1400.CTD:ct040000.ctd:0103",
+        "SL00117.CTD:ct040000.ctd:0103",
+        "SL60017.CTD:ct040000.ctd:0103"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Antheum",
+      "arabic": "أنثيوم",
+      "category": "location",
+      "context": "Main floating hub city",
+      "occurrence_count": 37,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0412",
+        "SY0001.CTD:ct00000.ctd:0419",
+        "SY0001.CTD:ct00000.ctd:0420",
+        "SY0001.CTD:ct00000.ctd:0421",
+        "SY0001.CTD:ct00000.ctd:0422",
+        "SY0001.CTD:ct00000.ctd:0478",
+        "SY0001.CTD:ct00000.ctd:0705",
+        "SY0001.CTD:ct00000.ctd:1097"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Anthedon",
+      "arabic": "أنثيدون",
+      "category": "location",
+      "context": "Ancient kingdom / people of Mycella",
+      "occurrence_count": 47,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0024",
+        "SY0902.CTD:ct100010.ctd:0106",
+        "SY0902.CTD:ct100010.ctd:0107",
+        "SY1000.CTD:ct210010.ctd:0056",
+        "SY1001.CTD:ct00001.ctd:0055",
+        "SY1008.CTD:ct001070.ctd:0007",
+        "SY1016.CTD:ct001150.ctd:0031",
+        "SY1028.CTD:ct001270.ctd:0056"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Mystics",
+      "arabic": "الميستيك",
+      "category": "faction",
+      "context": "Mystic tribe of Anthedon",
+      "occurrence_count": 31,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0271",
+        "SY0001.CTD:ct00000.ctd:0660",
+        "SY0001.CTD:ct00000.ctd:0742",
+        "SY1016.CTD:ct001150.ctd:0001",
+        "SY1016.CTD:ct001150.ctd:0011",
+        "SY1016.CTD:ct001150.ctd:0028",
+        "SY1016.CTD:ct001150.ctd:0031",
+        "SY1100.CTD:ct010000.ctd:0001"
+      ],
+      "alternatives": [
+        "السحرة"
+      ],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Nebulium Tower",
+      "arabic": "برج نيبوليوم",
+      "category": "location",
+      "context": "Early fortress dungeon",
+      "occurrence_count": 15,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0666",
+        "SY1012.CTD:ct001110.ctd:0007",
+        "SY1015.CTD:ct001140.ctd:0007",
+        "SY1200.CTD:ct02000.ctd:0015",
+        "SY1300.CTD:ct030000.ctd:0096",
+        "SY1300.CTD:ct030000.ctd:0103",
+        "SY1300.CTD:ct030000.ctd:0105",
+        "SY1300.CTD:ct030000.ctd:0106"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Mouna Temple",
+      "arabic": "معبد مونا",
+      "category": "location",
+      "context": "Temple dungeon",
+      "occurrence_count": 21,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0417",
+        "SY0001.CTD:ct00000.ctd:0671",
+        "SY0001.CTD:ct00000.ctd:0672",
+        "SY0001.CTD:ct00000.ctd:0721",
+        "SY0001.CTD:ct00000.ctd:0726",
+        "SY1001.CTD:ct00001.ctd:0099",
+        "SY1012.CTD:ct001110.ctd:0011",
+        "SY1016.CTD:ct001150.ctd:0021"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Wellspring",
+      "arabic": "نبع السماء",
+      "category": "location",
+      "context": "World / sky island area",
+      "occurrence_count": 21,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0223",
+        "SY0001.CTD:ct00000.ctd:0413",
+        "SY0001.CTD:ct00000.ctd:0661",
+        "SY0001.CTD:ct00000.ctd:0663",
+        "SY0900.CTD:ct100011.ctd:0002",
+        "SY1005.CTD:ct001040.ctd:0003",
+        "SY1012.CTD:ct001110.ctd:0007",
+        "SY1016.CTD:ct001150.ctd:0021"
+      ],
+      "alternatives": [],
+      "status": "proposed",
+      "notes": ""
+    },
+    {
+      "english": "Gandrake Enterprises",
+      "arabic": "شركة غاندريك",
+      "category": "faction",
+      "context": "Antagonist corporation",
+      "occurrence_count": 8,
+      "dialogue_references": [
+        "SY1016.CTD:ct001150.ctd:0028",
+        "SY1016.CTD:ct001150.ctd:0030",
+        "SY1100.CTD:ct010000.ctd:0004",
+        "SY1100.CTD:ct010000.ctd:0040",
+        "SY1200.CTD:ct02000.ctd:0002",
+        "SL60017.CTD:ct010000.ctd:0004",
+        "SL60017.CTD:ct010000.ctd:0040",
+        "SL60017.CTD:ct02000.ctd:0002"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Nebulium",
+      "arabic": "نيبوليوم",
+      "category": "story",
+      "context": "Energy mineral central to the story",
+      "occurrence_count": 30,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0121",
+        "SY0001.CTD:ct00000.ctd:0660",
+        "SY0001.CTD:ct00000.ctd:0666",
+        "SY1012.CTD:ct001110.ctd:0007",
+        "SY1015.CTD:ct001140.ctd:0007",
+        "SY1016.CTD:ct001150.ctd:0022",
+        "SY1016.CTD:ct001150.ctd:0028",
+        "SY1016.CTD:ct001150.ctd:0030"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Great Oar",
+      "arabic": "المجداف العظيم",
+      "category": "legendary_sword",
+      "context": "Musashi's giant secondary weapon",
+      "occurrence_count": 6,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0069",
+        "SY0001.CTD:ct00000.ctd:0272",
+        "SY2100.CTD:ct210000.ctd:0061",
+        "SY2100.CTD:ct210000.ctd:0063"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Sword of Earth",
+      "arabic": "سيف الأرض",
+      "category": "legendary_sword",
+      "context": "Elemental legendary sword",
+      "occurrence_count": 23,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0070",
+        "SY0001.CTD:ct00000.ctd:0273",
+        "SY0001.CTD:ct00000.ctd:0664",
+        "SY0001.CTD:ct00000.ctd:0690",
+        "SY1003.CTD:ct001020.ctd:0004",
+        "SY1016.CTD:ct001150.ctd:0008",
+        "SY1100.CTD:ct010000.ctd:0056",
+        "SY1100.CTD:ct010000.ctd:0093"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Sword of Water",
+      "arabic": "سيف الماء",
+      "category": "legendary_sword",
+      "context": "Elemental legendary sword",
+      "occurrence_count": 25,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0071",
+        "SY0001.CTD:ct00000.ctd:0274",
+        "SY0001.CTD:ct00000.ctd:0664",
+        "SY0001.CTD:ct00000.ctd:0692",
+        "SY1003.CTD:ct001020.ctd:0006",
+        "SY1016.CTD:ct001150.ctd:0008",
+        "SY1200.CTD:ct02000.ctd:0002",
+        "SY1200.CTD:ct02000.ctd:0113"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Sword of Fire",
+      "arabic": "سيف النار",
+      "category": "legendary_sword",
+      "context": "Elemental legendary sword",
+      "occurrence_count": 20,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0072",
+        "SY0001.CTD:ct00000.ctd:0275",
+        "SY0001.CTD:ct00000.ctd:0667",
+        "SY0001.CTD:ct00000.ctd:0693",
+        "SY1003.CTD:ct001020.ctd:0008",
+        "SY1016.CTD:ct001150.ctd:0008",
+        "SY1016.CTD:ct001150.ctd:0011",
+        "SY1300.CTD:ct030000.ctd:0161"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Sword of Wind",
+      "arabic": "سيف الريح",
+      "category": "legendary_sword",
+      "context": "Elemental legendary sword",
+      "occurrence_count": 17,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0073",
+        "SY0001.CTD:ct00000.ctd:0276",
+        "SY0001.CTD:ct00000.ctd:0694",
+        "SY1003.CTD:ct001020.ctd:0010",
+        "SY1016.CTD:ct001150.ctd:0008",
+        "SY1400.CTD:ct040000.ctd:0176",
+        "SY1400.CTD:ct040000.ctd:0187",
+        "SY1400.CTD:ct040000.ctd:0190"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Sword of Void",
+      "arabic": "سيف الفراغ",
+      "category": "legendary_sword",
+      "context": "Elemental legendary sword",
+      "occurrence_count": 2,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0696",
+        "SY1003.CTD:ct001020.ctd:0012"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Samurai",
+      "arabic": "الساموراي",
+      "category": "story",
+      "context": "Warrior title of Musashi",
+      "occurrence_count": 13,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0361",
+        "SY0001.CTD:ct10000.ctd:0101",
+        "SY1400.CTD:ct040000.ctd:0100",
+        "SY1400.CTD:ct040000.ctd:0174",
+        "SY1600.CTD:ct06000.ctd:0144",
+        "SY1600.CTD:ct06000.ctd:0243",
+        "SY2100.CTD:ct210000.ctd:0087",
+        "SL00117.CTD:ct040000.ctd:0100"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Sword",
+      "arabic": "السيف",
+      "category": "weapon",
+      "context": "General sword term",
+      "occurrence_count": 184,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0070",
+        "SY0001.CTD:ct00000.ctd:0071",
+        "SY0001.CTD:ct00000.ctd:0072",
+        "SY0001.CTD:ct00000.ctd:0073",
+        "SY0001.CTD:ct00000.ctd:0074",
+        "SY0001.CTD:ct00000.ctd:0244",
+        "SY0001.CTD:ct00000.ctd:0245",
+        "SY0001.CTD:ct00000.ctd:0246"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Blade",
+      "arabic": "النصل",
+      "category": "weapon",
+      "context": "Sword blade",
+      "occurrence_count": 7,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0243",
+        "SY0001.CTD:ct00000.ctd:0622",
+        "SY0001.CTD:ct00000.ctd:0767",
+        "SY0001.CTD:ct00000.ctd:0768",
+        "SY0001.CTD:ct00000.ctd:0769",
+        "SY0001.CTD:ct00000.ctd:0770",
+        "SY0001.CTD:ct00000.ctd:1048"
+      ],
+      "alternatives": [
+        "السيف"
+      ],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Maelstrom",
+      "arabic": "الإعصار الدوامي",
+      "category": "technique",
+      "context": "Great Oar technique",
+      "occurrence_count": 2,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0244",
+        "SY2100.CTD:ct210000.ctd:0066"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Tremor Thrust",
+      "arabic": "طعنة الزلزال",
+      "category": "technique",
+      "context": "Earth sword technique",
+      "occurrence_count": 10,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0245",
+        "SY0001.CTD:ct00000.ctd:0690",
+        "SY0001.CTD:ct00000.ctd:0691",
+        "SY0001.CTD:ct00000.ctd:0704",
+        "SY1003.CTD:ct001020.ctd:0004",
+        "SY1003.CTD:ct001020.ctd:0005",
+        "SY1100.CTD:ct010000.ctd:0126",
+        "SY1100.CTD:ct010000.ctd:0160"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Hydro Blast",
+      "arabic": "انفجار الماء",
+      "category": "technique",
+      "context": "Water sword technique",
+      "occurrence_count": 9,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0246",
+        "SY0001.CTD:ct00000.ctd:0692",
+        "SY0001.CTD:ct00000.ctd:0706",
+        "SY1003.CTD:ct001020.ctd:0006",
+        "SY1003.CTD:ct001020.ctd:0007",
+        "SY1200.CTD:ct02000.ctd:0168",
+        "SY1200.CTD:ct02000.ctd:0210",
+        "SL60017.CTD:ct02000.ctd:0168"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Pyro Blast",
+      "arabic": "انفجار النار",
+      "category": "technique",
+      "context": "Fire sword technique",
+      "occurrence_count": 9,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0247",
+        "SY0001.CTD:ct00000.ctd:0693",
+        "SY0001.CTD:ct00000.ctd:0707",
+        "SY1003.CTD:ct001020.ctd:0008",
+        "SY1003.CTD:ct001020.ctd:0009",
+        "SY1300.CTD:ct030000.ctd:0194",
+        "SY1300.CTD:ct030000.ctd:0250",
+        "SL60017.CTD:ct030000.ctd:0194"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Hurlwind",
+      "arabic": "عاصفة الريح",
+      "category": "technique",
+      "context": "Wind sword technique",
+      "occurrence_count": 12,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0248",
+        "SY0001.CTD:ct00000.ctd:0694",
+        "SY0001.CTD:ct00000.ctd:0695",
+        "SY0001.CTD:ct00000.ctd:0708",
+        "SY1003.CTD:ct001020.ctd:0010",
+        "SY1003.CTD:ct001020.ctd:0011",
+        "SY1400.CTD:ct040000.ctd:0190",
+        "SY1400.CTD:ct040000.ctd:0262"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Shadow Warrior",
+      "arabic": "محارب الظل",
+      "category": "technique",
+      "context": "Void sword technique",
+      "occurrence_count": 8,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0249",
+        "SY0001.CTD:ct00000.ctd:0696",
+        "SY0001.CTD:ct00000.ctd:0697",
+        "SY0001.CTD:ct00000.ctd:0709",
+        "SY1003.CTD:ct001020.ctd:0012",
+        "SY1003.CTD:ct001020.ctd:0013",
+        "SY1500.CTD:ct050000.ctd:0159",
+        "SY1500.CTD:ct050000.ctd:0161"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Paralyzing Palm",
+      "arabic": "راحة الشلل",
+      "category": "technique",
+      "context": "Stun combat technique",
+      "occurrence_count": 3,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0615",
+        "SY0001.CTD:ct00000.ctd:1040",
+        "SY0001.CTD:ct00000.ctd:1041"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Focus",
+      "arabic": "التركيز",
+      "category": "skill",
+      "context": "Stat / enemy-ability learning mechanic",
+      "occurrence_count": 35,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0212",
+        "SY0001.CTD:ct00000.ctd:0216",
+        "SY0001.CTD:ct00000.ctd:0220",
+        "SY0001.CTD:ct00000.ctd:0286",
+        "SY0001.CTD:ct00000.ctd:0409",
+        "SY0001.CTD:ct00000.ctd:0638",
+        "SY0001.CTD:ct00000.ctd:0677",
+        "SY0001.CTD:ct00000.ctd:0703"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Duplicating",
+      "arabic": "النسخ",
+      "category": "skill",
+      "context": "Copying enemy techniques",
+      "occurrence_count": 3,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:1035",
+        "SY0001.CTD:ct10000.ctd:0062",
+        "SY1022.CTD:ct001210.ctd:0000"
+      ],
+      "alternatives": [
+        "التقليد"
+      ],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Potion",
+      "arabic": "جرعة",
+      "category": "item",
+      "context": "Basic healing item",
+      "occurrence_count": 12,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0000",
+        "SY0001.CTD:ct00000.ctd:0001",
+        "SY0001.CTD:ct00000.ctd:0112",
+        "SY0001.CTD:ct00000.ctd:0113"
+      ],
+      "alternatives": [
+        "جرعة شفاء"
+      ],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "X-Potion",
+      "arabic": "جرعة قوية",
+      "category": "item",
+      "context": "Strong healing item",
+      "occurrence_count": 3,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0001"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "HP",
+      "arabic": "الصحة",
+      "category": "stat",
+      "context": "Hit Points / Health",
+      "occurrence_count": 70,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0175",
+        "SY0001.CTD:ct00000.ctd:0176",
+        "SY0001.CTD:ct00000.ctd:0179",
+        "SY0001.CTD:ct00000.ctd:0180",
+        "SY0001.CTD:ct00000.ctd:0181",
+        "SY0001.CTD:ct00000.ctd:0182",
+        "SY0001.CTD:ct00000.ctd:0183",
+        "SY0001.CTD:ct00000.ctd:0184"
+      ],
+      "alternatives": [
+        "HP"
+      ],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "MP",
+      "arabic": "الطاقة",
+      "category": "stat",
+      "context": "Magic / Technique Points",
+      "occurrence_count": 103,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0186",
+        "SY0001.CTD:ct00000.ctd:0194",
+        "SY0001.CTD:ct00000.ctd:0195",
+        "SY0001.CTD:ct00000.ctd:0196",
+        "SY0001.CTD:ct00000.ctd:0197",
+        "SY0001.CTD:ct00000.ctd:0198",
+        "SY0001.CTD:ct00000.ctd:0199",
+        "SY0001.CTD:ct00000.ctd:0200"
+      ],
+      "alternatives": [
+        "MP"
+      ],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Strength",
+      "arabic": "القوة",
+      "category": "stat",
+      "context": "Attack damage stat",
+      "occurrence_count": 42,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0210",
+        "SY0001.CTD:ct00000.ctd:0214",
+        "SY0001.CTD:ct00000.ctd:0218",
+        "SY0001.CTD:ct00000.ctd:0407",
+        "SY0001.CTD:ct00000.ctd:0758",
+        "SY0001.CTD:ct00000.ctd:0779",
+        "SY0001.CTD:ct00000.ctd:0786",
+        "SY0001.CTD:ct00000.ctd:0814"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Defense",
+      "arabic": "الدفاع",
+      "category": "stat",
+      "context": "Damage reduction stat",
+      "occurrence_count": 18,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0211",
+        "SY0001.CTD:ct00000.ctd:0215",
+        "SY0001.CTD:ct00000.ctd:0219",
+        "SY0001.CTD:ct00000.ctd:0408",
+        "SY0001.CTD:ct00000.ctd:0724",
+        "SY0001.CTD:ct00000.ctd:0759",
+        "SY0001.CTD:ct00000.ctd:0780",
+        "SY0001.CTD:ct00000.ctd:0787"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Luck",
+      "arabic": "الحظ",
+      "category": "stat",
+      "context": "Luck stat",
+      "occurrence_count": 18,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0213",
+        "SY0001.CTD:ct00000.ctd:0217",
+        "SY0001.CTD:ct00000.ctd:0221",
+        "SY0001.CTD:ct00000.ctd:0410",
+        "SY0001.CTD:ct00000.ctd:0761",
+        "SY0001.CTD:ct00000.ctd:0789",
+        "SY0001.CTD:ct00000.ctd:0898",
+        "SY0001.CTD:ct00000.ctd:0902"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "EXP",
+      "arabic": "الخبرة",
+      "category": "stat",
+      "context": "Experience points",
+      "occurrence_count": 0,
+      "dialogue_references": [],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Level",
+      "arabic": "المستوى",
+      "category": "stat",
+      "context": "Character level",
+      "occurrence_count": 12,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0763",
+        "SY0001.CTD:ct00000.ctd:0764",
+        "SY0001.CTD:ct00000.ctd:0766",
+        "SY0001.CTD:ct00000.ctd:0767",
+        "SY0001.CTD:ct00000.ctd:0768",
+        "SY0001.CTD:ct00000.ctd:0769",
+        "SY0001.CTD:ct00000.ctd:0770",
+        "SY0001.CTD:ct10000.ctd:0054"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Summoning",
+      "arabic": "الاستدعاء",
+      "category": "story",
+      "context": "Ritual that brought Musashi",
+      "occurrence_count": 8,
+      "dialogue_references": [
+        "SY1015.CTD:ct001140.ctd:0033",
+        "SY1016.CTD:ct001150.ctd:0031",
+        "SY1100.CTD:ct010000.ctd:0015",
+        "SY1300.CTD:ct030000.ctd:0240",
+        "SY2100.CTD:ct210000.ctd:0001",
+        "SY2100.CTD:ct210000.ctd:0090",
+        "SL60017.CTD:ct010000.ctd:0015",
+        "SL60017.CTD:ct030000.ctd:0240"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Your Highness",
+      "arabic": "سموك",
+      "category": "story",
+      "context": "Form of address to Princess Mycella",
+      "occurrence_count": 4,
+      "dialogue_references": [
+        "SY1300.CTD:ct030000.ctd:0129",
+        "SY2100.CTD:ct210000.ctd:0000",
+        "SY2100.CTD:ct210000.ctd:0002",
+        "SL60017.CTD:ct030000.ctd:0129"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Prologue",
+      "arabic": "المقدمة",
+      "category": "story",
+      "context": "Opening chapter title",
+      "occurrence_count": 4,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0645",
+        "SY0001.CTD:ct00000.ctd:0967",
+        "SY0001.CTD:ct00000.ctd:0987",
+        "SY2102.CTD:ct210020.ctd:0000"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Transporter",
+      "arabic": "الناقل",
+      "category": "location",
+      "context": "Teleporter device",
+      "occurrence_count": 3,
+      "dialogue_references": [
+        "SY1001.CTD:ct00001.ctd:0000",
+        "SY1002.CTD:ct001010.ctd:0000",
+        "SY1500.CTD:ct050000.ctd:0064"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "NEW GAME",
+      "arabic": "لعبة جديدة",
+      "category": "menu",
+      "context": "Title screen main menu option",
+      "occurrence_count": 2,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0995",
+        "SY0001.CTD:ct10000.ctd:0078"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "CONTINUE",
+      "arabic": "متابعة",
+      "category": "menu",
+      "context": "Title screen continue option",
+      "occurrence_count": 4,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0996",
+        "SY0001.CTD:ct00000.ctd:1079",
+        "SY0001.CTD:ct00000.ctd:1105",
+        "SY0001.CTD:ct10000.ctd:0079"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "OPTIONS",
+      "arabic": "الخيارات",
+      "category": "menu",
+      "context": "Title screen options menu",
+      "occurrence_count": 3,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0997",
+        "SY0001.CTD:ct10000.ctd:0007",
+        "SY0001.CTD:ct10000.ctd:0080"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "PRESS START BUTTON",
+      "arabic": "اضغط زر البداية",
+      "category": "menu",
+      "context": "Title screen prompt",
+      "occurrence_count": 1,
+      "dialogue_references": [
+        "SY0001.CTD:ct10000.ctd:0077"
+      ],
+      "alternatives": [
+        "اضغط START"
+      ],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Press the START button",
+      "arabic": "اضغط زر البداية",
+      "category": "menu",
+      "context": "Prompt message",
+      "occurrence_count": 3,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0994",
+        "SY0001.CTD:ct00000.ctd:1001",
+        "SY2100.CTD:ct210000.ctd:0128"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Yes",
+      "arabic": "نعم",
+      "category": "menu",
+      "context": "Confirmation choice",
+      "occurrence_count": 78,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0477",
+        "SY0001.CTD:ct00000.ctd:0678",
+        "SY0001.CTD:ct00000.ctd:0923",
+        "SY0001.CTD:ct00000.ctd:1065",
+        "SY0001.CTD:ct10000.ctd:0097",
+        "SY0001.CTD:ct10020.ctd:0060",
+        "SY0900.CTD:ct100011.ctd:0037",
+        "SY0900.CTD:ct100012.ctd:0006"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "No",
+      "arabic": "لا",
+      "category": "menu",
+      "context": "Decline choice",
+      "occurrence_count": 166,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0477",
+        "SY0001.CTD:ct00000.ctd:0949",
+        "SY0001.CTD:ct00000.ctd:1032",
+        "SY0001.CTD:ct00000.ctd:1033",
+        "SY0001.CTD:ct00000.ctd:1034",
+        "SY0001.CTD:ct00000.ctd:1065",
+        "SY0001.CTD:ct10000.ctd:0097",
+        "SY0001.CTD:ct10020.ctd:0009"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Cancel",
+      "arabic": "إلغاء",
+      "category": "menu",
+      "context": "Cancel action",
+      "occurrence_count": 25,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0822",
+        "SY0001.CTD:ct00000.ctd:0824",
+        "SY0001.CTD:ct00000.ctd:0837",
+        "SY0001.CTD:ct00000.ctd:0838",
+        "SY0001.CTD:ct00000.ctd:0840",
+        "SY0001.CTD:ct00000.ctd:1056",
+        "SY0001.CTD:ct00000.ctd:1057",
+        "SY0001.CTD:ct00000.ctd:1058"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Confirm",
+      "arabic": "تأكيد",
+      "category": "menu",
+      "context": "Confirm action",
+      "occurrence_count": 5,
+      "dialogue_references": [
+        "SY0001.CTD:ct10000.ctd:0093",
+        "SY0001.CTD:ct10000.ctd:0094",
+        "SY1028.CTD:ct001270.ctd:0056",
+        "SY1028.CTD:ct001270.ctd:0057"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Save",
+      "arabic": "حفظ",
+      "category": "menu",
+      "context": "Save game action",
+      "occurrence_count": 38,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0662",
+        "SY0001.CTD:ct00000.ctd:1080",
+        "SY0001.CTD:ct10020.ctd:0000",
+        "SY0001.CTD:ct10020.ctd:0003",
+        "SY0001.CTD:ct10020.ctd:0010",
+        "SY0001.CTD:ct10020.ctd:0011",
+        "SY0001.CTD:ct10020.ctd:0030",
+        "SY0001.CTD:ct10020.ctd:0032"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Load",
+      "arabic": "تحميل",
+      "category": "menu",
+      "context": "Load game action",
+      "occurrence_count": 8,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0917",
+        "SY0001.CTD:ct10020.ctd:0005",
+        "SY0001.CTD:ct10020.ctd:0008",
+        "SY0001.CTD:ct10020.ctd:0048",
+        "SY0001.CTD:ct10020.ctd:0050",
+        "SY0001.CTD:ct10020.ctd:0053",
+        "SY1300.CTD:ct030000.ctd:0095",
+        "SL60017.CTD:ct030000.ctd:0095"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Rest",
+      "arabic": "استراحة",
+      "category": "menu",
+      "context": "Rest at inn/bed",
+      "occurrence_count": 14,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0021",
+        "SY1004.CTD:ct001030.ctd:0000",
+        "SY1004.CTD:ct001030.ctd:0001",
+        "SY1006.CTD:ct001050.ctd:0003",
+        "SY1100.CTD:ct010000.ctd:0108",
+        "SY1122.CTD:ct001220.ctd:0001",
+        "SY1200.CTD:ct02000.ctd:0059",
+        "SY1400.CTD:ct040000.ctd:0011"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Buy",
+      "arabic": "شراء",
+      "category": "menu",
+      "context": "Shop buy action",
+      "occurrence_count": 5,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0819",
+        "SY0001.CTD:ct00000.ctd:0837",
+        "SY0001.CTD:ct00000.ctd:1104",
+        "SY0900.CTD:ct100011.ctd:0033",
+        "SY0900.CTD:ct100011.ctd:0040"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Sell",
+      "arabic": "بيع",
+      "category": "menu",
+      "context": "Shop sell action",
+      "occurrence_count": 9,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0820",
+        "SY0001.CTD:ct00000.ctd:0838",
+        "SY0001.CTD:ct00000.ctd:0845",
+        "SY0001.CTD:ct00000.ctd:0846",
+        "SY0001.CTD:ct00000.ctd:0890",
+        "SY0900.CTD:ct100011.ctd:0034",
+        "SY0900.CTD:ct100011.ctd:0038",
+        "SY0900.CTD:ct100011.ctd:0040"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Items",
+      "arabic": "الأدوات",
+      "category": "menu",
+      "context": "Inventory menu",
+      "occurrence_count": 11,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0278",
+        "SY0001.CTD:ct00000.ctd:0711",
+        "SY0001.CTD:ct00000.ctd:0737",
+        "SY0001.CTD:ct00000.ctd:0747",
+        "SY0001.CTD:ct00000.ctd:0748",
+        "SY0001.CTD:ct00000.ctd:0845",
+        "SY0001.CTD:ct00000.ctd:0946",
+        "SY0001.CTD:ct00000.ctd:0947"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Equipment",
+      "arabic": "المعدات",
+      "category": "menu",
+      "context": "Equipment menu",
+      "occurrence_count": 1,
+      "dialogue_references": [
+        "SY0001.CTD:ct10000.ctd:0001"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Skills",
+      "arabic": "المهارات",
+      "category": "menu",
+      "context": "Skills / techniques menu",
+      "occurrence_count": 2,
+      "dialogue_references": [
+        "SY1011.CTD:ct001100.ctd:0001",
+        "SL00117.CTD:ct001100.ctd:0001"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Status",
+      "arabic": "الحالة",
+      "category": "menu",
+      "context": "Character status menu",
+      "occurrence_count": 4,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0741",
+        "SY0001.CTD:ct10000.ctd:0004",
+        "SY2100.CTD:ct210000.ctd:0122",
+        "SY2100.CTD:ct210000.ctd:0128"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Settings",
+      "arabic": "الإعدادات",
+      "category": "menu",
+      "context": "Options / settings",
+      "occurrence_count": 2,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0777",
+        "SY0001.CTD:ct10000.ctd:0069"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Sound",
+      "arabic": "الصوت",
+      "category": "menu",
+      "context": "Audio settings",
+      "occurrence_count": 12,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0774",
+        "SY0001.CTD:ct10000.ctd:0066",
+        "SY1001.CTD:ct00001.ctd:0062",
+        "SY1300.CTD:ct030000.ctd:0111",
+        "SY1500.CTD:ct050000.ctd:0016",
+        "SY1600.CTD:ct06000.ctd:0089",
+        "SL00125.CTD:ct001260.ctd:0005",
+        "SL60017.CTD:ct030000.ctd:0111"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Vibration",
+      "arabic": "الاهتزاز",
+      "category": "menu",
+      "context": "Controller vibration",
+      "occurrence_count": 2,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0772",
+        "SY0001.CTD:ct10000.ctd:0065"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Camera",
+      "arabic": "الكاميرا",
+      "category": "menu",
+      "context": "Camera settings",
+      "occurrence_count": 6,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0317",
+        "SY0001.CTD:ct10000.ctd:0091",
+        "SY0001.CTD:ct10000.ctd:0092",
+        "SY0900.CTD:ct100012.ctd:0007",
+        "SY2100.CTD:ct210000.ctd:0018",
+        "SY2100.CTD:ct210000.ctd:0020"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Normal",
+      "arabic": "عادي",
+      "category": "menu",
+      "context": "Normal setting",
+      "occurrence_count": 1,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0002"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Reverse",
+      "arabic": "معكوس",
+      "category": "menu",
+      "context": "Inverted camera setting",
+      "occurrence_count": 0,
+      "dialogue_references": [],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "ON",
+      "arabic": "تشغيل",
+      "category": "menu",
+      "context": "Toggle enabled",
+      "occurrence_count": 217,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0255",
+        "SY0001.CTD:ct00000.ctd:0285",
+        "SY0001.CTD:ct00000.ctd:0661",
+        "SY0001.CTD:ct00000.ctd:0674",
+        "SY0001.CTD:ct00000.ctd:0676",
+        "SY0001.CTD:ct00000.ctd:0678",
+        "SY0001.CTD:ct00000.ctd:0686",
+        "SY0001.CTD:ct00000.ctd:0695"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "OFF",
+      "arabic": "إيقاف",
+      "category": "menu",
+      "context": "Toggle disabled",
+      "occurrence_count": 36,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0258",
+        "SY0001.CTD:ct00000.ctd:0680",
+        "SY0001.CTD:ct00000.ctd:0706",
+        "SY0001.CTD:ct00000.ctd:0813",
+        "SY0001.CTD:ct00000.ctd:0908",
+        "SY0001.CTD:ct00000.ctd:0913",
+        "SY0001.CTD:ct00000.ctd:0951",
+        "SY0001.CTD:ct00000.ctd:1054"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "END GAME",
+      "arabic": "إنهاء اللعبة",
+      "category": "menu",
+      "context": "Exit / end game option",
+      "occurrence_count": 2,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:1081",
+        "SY0001.CTD:ct00000.ctd:1105"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Game Over",
+      "arabic": "انتهت اللعبة",
+      "category": "system",
+      "context": "Defeat screen",
+      "occurrence_count": 0,
+      "dialogue_references": [],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Memory Card",
+      "arabic": "بطاقة الذاكرة",
+      "category": "system",
+      "context": "PS2 Memory Card (8MB)",
+      "occurrence_count": 69,
+      "dialogue_references": [
+        "SY0001.CTD:ct10020.ctd:0001",
+        "SY0001.CTD:ct10020.ctd:0002",
+        "SY0001.CTD:ct10020.ctd:0003",
+        "SY0001.CTD:ct10020.ctd:0004",
+        "SY0001.CTD:ct10020.ctd:0005",
+        "SY0001.CTD:ct10020.ctd:0006",
+        "SY0001.CTD:ct10020.ctd:0007",
+        "SY0001.CTD:ct10020.ctd:0009"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Loading",
+      "arabic": "جارٍ التحميل",
+      "category": "system",
+      "context": "Loading message",
+      "occurrence_count": 2,
+      "dialogue_references": [
+        "SY0001.CTD:ct10020.ctd:0006",
+        "SY0001.CTD:ct10020.ctd:0046"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Saving",
+      "arabic": "جارٍ الحفظ",
+      "category": "system",
+      "context": "Saving message",
+      "occurrence_count": 13,
+      "dialogue_references": [
+        "SY0001.CTD:ct10020.ctd:0004",
+        "SY0001.CTD:ct10020.ctd:0031",
+        "SY0001.CTD:ct10020.ctd:0038",
+        "SY1000.CTD:ct210010.ctd:0038",
+        "SY1001.CTD:ct00001.ctd:0096",
+        "SY1006.CTD:ct001050.ctd:0007",
+        "SY1015.CTD:ct001140.ctd:0038",
+        "SY1400.CTD:ct040000.ctd:0031"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Attack",
+      "arabic": "هجوم",
+      "category": "tutorial",
+      "context": "Combat attack instruction",
+      "occurrence_count": 16,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0607",
+        "SY0001.CTD:ct00000.ctd:0687",
+        "SY0001.CTD:ct00000.ctd:0727",
+        "SY0001.CTD:ct00000.ctd:0794",
+        "SY0001.CTD:ct00000.ctd:1032",
+        "SY0001.CTD:ct00000.ctd:1035",
+        "SY0001.CTD:ct00000.ctd:1053",
+        "SY1001.CTD:ct00001.ctd:0049"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Jump",
+      "arabic": "قفز",
+      "category": "tutorial",
+      "context": "Jump instruction",
+      "occurrence_count": 18,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0701",
+        "SY0001.CTD:ct00000.ctd:0795",
+        "SY0001.CTD:ct00000.ctd:1036",
+        "SY0001.CTD:ct10000.ctd:0091",
+        "SY0001.CTD:ct10000.ctd:0092",
+        "SY1014.CTD:ct001130.ctd:0007",
+        "SY1016.CTD:ct001150.ctd:0017",
+        "SY1400.CTD:ct040000.ctd:0201"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Guard",
+      "arabic": "دفاع",
+      "category": "tutorial",
+      "context": "Block / guard combat action",
+      "occurrence_count": 5,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0059",
+        "SY2100.CTD:ct210000.ctd:0000",
+        "SY2100.CTD:ct210000.ctd:0002",
+        "SY2100.CTD:ct210000.ctd:0003",
+        "SY2100.CTD:ct210000.ctd:0004"
+      ],
+      "alternatives": [],
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "english": "Clochette",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (146 lines)",
+      "occurrence_count": 146,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0680",
+        "SY1005.CTD:ct001040.ctd:0004",
+        "SY1005.CTD:ct001040.ctd:0016",
+        "SY1005.CTD:ct001040.ctd:0017",
+        "SY1100.CTD:ct010000.ctd:0139",
+        "SY1100.CTD:ct010000.ctd:0145",
+        "SY1100.CTD:ct010000.ctd:0151",
+        "SY1200.CTD:ct02000.ctd:0186"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Fontina",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (113 lines)",
+      "occurrence_count": 113,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0724",
+        "SY0001.CTD:ct00000.ctd:0725",
+        "SY0001.CTD:ct00000.ctd:0726",
+        "SY0001.CTD:ct00000.ctd:0727",
+        "SY1016.CTD:ct001150.ctd:0005",
+        "SY1016.CTD:ct001150.ctd:0006",
+        "SY1016.CTD:ct001150.ctd:0033",
+        "SY1016.CTD:ct001150.ctd:0034"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Malbec",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (93 lines)",
+      "occurrence_count": 93,
+      "dialogue_references": [
+        "SY1100.CTD:ct010000.ctd:0134",
+        "SY1100.CTD:ct010000.ctd:0136",
+        "SY1100.CTD:ct010000.ctd:0144",
+        "SY1200.CTD:ct02000.ctd:0190",
+        "SY1200.CTD:ct02000.ctd:0198",
+        "SY1300.CTD:ct030000.ctd:0198",
+        "SY1300.CTD:ct030000.ctd:0199",
+        "SY1300.CTD:ct030000.ctd:0201"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Mirabo",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (89 lines)",
+      "occurrence_count": 89,
+      "dialogue_references": [
+        "SY1015.CTD:ct001140.ctd:0005",
+        "SY1015.CTD:ct001140.ctd:0007",
+        "SY1015.CTD:ct001140.ctd:0008",
+        "SY1015.CTD:ct001140.ctd:0017",
+        "SY1015.CTD:ct001140.ctd:0018",
+        "SY1015.CTD:ct001140.ctd:0019",
+        "SY1015.CTD:ct001140.ctd:0020",
+        "SY1015.CTD:ct001140.ctd:0021"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Rothschild",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (73 lines)",
+      "occurrence_count": 73,
+      "dialogue_references": [
+        "SY1100.CTD:ct010000.ctd:0080",
+        "SY1100.CTD:ct010000.ctd:0081",
+        "SY1100.CTD:ct010000.ctd:0083",
+        "SY1100.CTD:ct010000.ctd:0085",
+        "SY1100.CTD:ct010000.ctd:0087",
+        "SY1100.CTD:ct010000.ctd:0088",
+        "SY1100.CTD:ct010000.ctd:0089",
+        "SY1100.CTD:ct010000.ctd:0132"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Riesling",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (59 lines)",
+      "occurrence_count": 59,
+      "dialogue_references": [
+        "SY1100.CTD:ct010000.ctd:0135",
+        "SY1200.CTD:ct02000.ctd:0194",
+        "SY1200.CTD:ct02000.ctd:0200",
+        "SY1300.CTD:ct030000.ctd:0017",
+        "SY1300.CTD:ct030000.ctd:0018",
+        "SY1300.CTD:ct030000.ctd:0020",
+        "SY1300.CTD:ct030000.ctd:0021",
+        "SY1300.CTD:ct030000.ctd:0023"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Picobean",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (57 lines)",
+      "occurrence_count": 57,
+      "dialogue_references": [
+        "SY1400.CTD:ct040000.ctd:0200",
+        "SY1400.CTD:ct040000.ctd:0201",
+        "SY1400.CTD:ct040000.ctd:0202",
+        "SY1400.CTD:ct040000.ctd:0203",
+        "SY1400.CTD:ct040000.ctd:0204",
+        "SY1400.CTD:ct040000.ctd:0205",
+        "SY1400.CTD:ct040000.ctd:0206",
+        "SY1400.CTD:ct040000.ctd:0207"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Glogg",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (56 lines)",
+      "occurrence_count": 56,
+      "dialogue_references": [
+        "SY1100.CTD:ct010000.ctd:0131",
+        "SY1100.CTD:ct010000.ctd:0133",
+        "SY1100.CTD:ct010000.ctd:0138",
+        "SY1100.CTD:ct010000.ctd:0143",
+        "SY1100.CTD:ct010000.ctd:0147",
+        "SY1100.CTD:ct010000.ctd:0149",
+        "SY1200.CTD:ct02000.ctd:0023",
+        "SY1200.CTD:ct02000.ctd:0024"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Picobean Chief",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (52 lines)",
+      "occurrence_count": 52,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0679",
+        "SY1400.CTD:ct040000.ctd:0131",
+        "SY1400.CTD:ct040000.ctd:0132",
+        "SY1400.CTD:ct040000.ctd:0133",
+        "SY1400.CTD:ct040000.ctd:0141",
+        "SY1400.CTD:ct040000.ctd:0142",
+        "SY1400.CTD:ct040000.ctd:0143",
+        "SY1400.CTD:ct040000.ctd:0144"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Maribo",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (51 lines)",
+      "occurrence_count": 51,
+      "dialogue_references": [
+        "SY1015.CTD:ct001140.ctd:0006",
+        "SY1015.CTD:ct001140.ctd:0024",
+        "SY1015.CTD:ct001140.ctd:0025",
+        "SY1015.CTD:ct001140.ctd:0026",
+        "SY1015.CTD:ct001140.ctd:0027",
+        "SY1015.CTD:ct001140.ctd:0038",
+        "SY1300.CTD:ct030000.ctd:0108",
+        "SY1300.CTD:ct030000.ctd:0110"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Selfie",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (33 lines)",
+      "occurrence_count": 33,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0722",
+        "SY0001.CTD:ct00000.ctd:0723",
+        "SY1000.CTD:ct210010.ctd:0049",
+        "SY1000.CTD:ct210010.ctd:0050",
+        "SY1000.CTD:ct210010.ctd:0051",
+        "SY1001.CTD:ct00001.ctd:0011",
+        "SY1001.CTD:ct00001.ctd:0079",
+        "SY1001.CTD:ct00001.ctd:0080"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Taleggio",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (25 lines)",
+      "occurrence_count": 25,
+      "dialogue_references": [
+        "SY0900.CTD:ct100011.ctd:0025",
+        "SY0900.CTD:ct100011.ctd:0026",
+        "SY0900.CTD:ct100011.ctd:0027",
+        "SY0900.CTD:ct100011.ctd:0028",
+        "SY0900.CTD:ct100011.ctd:0029",
+        "SY0900.CTD:ct100011.ctd:0030",
+        "SY0900.CTD:ct100011.ctd:0031",
+        "SY0900.CTD:ct100011.ctd:0039"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Trixie",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (22 lines)",
+      "occurrence_count": 22,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0007",
+        "SY1000.CTD:ct210010.ctd:0008",
+        "SY1000.CTD:ct210010.ctd:0009",
+        "SY1008.CTD:ct001070.ctd:0005",
+        "SY1008.CTD:ct001070.ctd:0006",
+        "SY1008.CTD:ct001070.ctd:0007",
+        "SY1008.CTD:ct001070.ctd:0008",
+        "SY1008.CTD:ct001070.ctd:0009"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Girl",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (18 lines)",
+      "occurrence_count": 18,
+      "dialogue_references": [
+        "SY1400.CTD:ct040000.ctd:0016",
+        "SY1400.CTD:ct040000.ctd:0018",
+        "SY1400.CTD:ct040000.ctd:0020",
+        "SY1400.CTD:ct040000.ctd:0022",
+        "SY1400.CTD:ct040000.ctd:0024",
+        "SY1400.CTD:ct040000.ctd:0025",
+        "SL00117.CTD:ct040000.ctd:0016",
+        "SL00117.CTD:ct040000.ctd:0018"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Mystic",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (16 lines)",
+      "occurrence_count": 16,
+      "dialogue_references": [
+        "SY1001.CTD:ct00001.ctd:0032",
+        "SY1001.CTD:ct00001.ctd:0033",
+        "SY1001.CTD:ct00001.ctd:0034",
+        "SY1001.CTD:ct00001.ctd:0035",
+        "SY1001.CTD:ct00001.ctd:0054",
+        "SY1001.CTD:ct00001.ctd:0055",
+        "SY1001.CTD:ct00001.ctd:0056",
+        "SY1001.CTD:ct00001.ctd:0057"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Nox",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (13 lines)",
+      "occurrence_count": 13,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0064",
+        "SY1000.CTD:ct210010.ctd:0065",
+        "SY1000.CTD:ct210010.ctd:0066",
+        "SY1001.CTD:ct00001.ctd:0017",
+        "SY1001.CTD:ct00001.ctd:0090",
+        "SY1001.CTD:ct00001.ctd:0091",
+        "SY1001.CTD:ct00001.ctd:0092",
+        "SY1001.CTD:ct00001.ctd:0093"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Ninja Lab Tech",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (13 lines)",
+      "occurrence_count": 13,
+      "dialogue_references": [
+        "SY1300.CTD:ct030000.ctd:0040",
+        "SY1300.CTD:ct030000.ctd:0041",
+        "SY1400.CTD:ct040000.ctd:0028",
+        "SY1400.CTD:ct040000.ctd:0029",
+        "SY1400.CTD:ct040000.ctd:0030",
+        "SY1500.CTD:ct050000.ctd:0074",
+        "SY1500.CTD:ct050000.ctd:0076",
+        "SY1500.CTD:ct050000.ctd:0078"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Fiore",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (12 lines)",
+      "occurrence_count": 12,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0719",
+        "SY0001.CTD:ct00000.ctd:0720",
+        "SY0001.CTD:ct00000.ctd:0721",
+        "SY1000.CTD:ct210010.ctd:0073",
+        "SY1000.CTD:ct210010.ctd:0074",
+        "SY1000.CTD:ct210010.ctd:0075",
+        "SY1001.CTD:ct00001.ctd:0020",
+        "SY1001.CTD:ct00001.ctd:0096"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Sybella",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (12 lines)",
+      "occurrence_count": 12,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0025",
+        "SY1000.CTD:ct210010.ctd:0026",
+        "SY1000.CTD:ct210010.ctd:0027",
+        "SY1013.CTD:ct001120.ctd:0005",
+        "SY1013.CTD:ct001120.ctd:0006",
+        "SY1013.CTD:ct001120.ctd:0007",
+        "SY1013.CTD:ct001120.ctd:0008",
+        "SY1013.CTD:ct001120.ctd:0009"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Hosomaki",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (10 lines)",
+      "occurrence_count": 10,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0865",
+        "SY0001.CTD:ct00000.ctd:0866",
+        "SY1000.CTD:ct210010.ctd:0082",
+        "SY1000.CTD:ct210010.ctd:0083",
+        "SY1000.CTD:ct210010.ctd:0084",
+        "SY1001.CTD:ct00001.ctd:0024",
+        "SY1001.CTD:ct00001.ctd:0025",
+        "SY1001.CTD:ct00001.ctd:0027"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Kiri",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (10 lines)",
+      "occurrence_count": 10,
+      "dialogue_references": [
+        "SY0001.CTD:ct00000.ctd:0933",
+        "SY0001.CTD:ct00000.ctd:0934",
+        "SY1000.CTD:ct210010.ctd:0043",
+        "SY1000.CTD:ct210010.ctd:0044",
+        "SY1000.CTD:ct210010.ctd:0045",
+        "SY1001.CTD:ct00001.ctd:0005",
+        "SY1001.CTD:ct00001.ctd:0006",
+        "SY1001.CTD:ct00001.ctd:0008"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Palou",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (10 lines)",
+      "occurrence_count": 10,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0037",
+        "SY1000.CTD:ct210010.ctd:0038",
+        "SY1000.CTD:ct210010.ctd:0039",
+        "SY1015.CTD:ct001140.ctd:0003",
+        "SY1015.CTD:ct001140.ctd:0004",
+        "SY1015.CTD:ct001140.ctd:0011",
+        "SY1015.CTD:ct001140.ctd:0012",
+        "SY1015.CTD:ct001140.ctd:0013"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Pecorino",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (10 lines)",
+      "occurrence_count": 10,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0052",
+        "SY1000.CTD:ct210010.ctd:0053",
+        "SY1000.CTD:ct210010.ctd:0054",
+        "SY1001.CTD:ct00001.ctd:0012",
+        "SY1001.CTD:ct00001.ctd:0061",
+        "SY1001.CTD:ct00001.ctd:0085",
+        "SY1001.CTD:ct00001.ctd:0086",
+        "SY1001.CTD:ct00001.ctd:0087"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Chimay",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (10 lines)",
+      "occurrence_count": 10,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0067",
+        "SY1000.CTD:ct210010.ctd:0068",
+        "SY1000.CTD:ct210010.ctd:0069",
+        "SY1001.CTD:ct00001.ctd:0018",
+        "SY1001.CTD:ct00001.ctd:0066",
+        "SY1001.CTD:ct00001.ctd:0068",
+        "SY1001.CTD:ct00001.ctd:0070",
+        "SY1001.CTD:ct00001.ctd:0071"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Mirabo and Maribo",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (9 lines)",
+      "occurrence_count": 9,
+      "dialogue_references": [
+        "SY1300.CTD:ct030000.ctd:0185",
+        "SY1300.CTD:ct030000.ctd:0186",
+        "SY1300.CTD:ct030000.ctd:0187",
+        "SY1300.CTD:ct030000.ctd:0188",
+        "SY1600.CTD:ct06000.ctd:0196",
+        "SL60017.CTD:ct030000.ctd:0185",
+        "SL60017.CTD:ct030000.ctd:0186",
+        "SL60017.CTD:ct030000.ctd:0187"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Lou",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (8 lines)",
+      "occurrence_count": 8,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0034",
+        "SY1000.CTD:ct210010.ctd:0035",
+        "SY1000.CTD:ct210010.ctd:0036",
+        "SY1015.CTD:ct001140.ctd:0001",
+        "SY1015.CTD:ct001140.ctd:0002",
+        "SY1015.CTD:ct001140.ctd:0009",
+        "SY1015.CTD:ct001140.ctd:0010",
+        "SY1015.CTD:ct001140.ctd:0015"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Colby",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (8 lines)",
+      "occurrence_count": 8,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0076",
+        "SY1000.CTD:ct210010.ctd:0077",
+        "SY1000.CTD:ct210010.ctd:0078",
+        "SY1001.CTD:ct00001.ctd:0022",
+        "SY1001.CTD:ct00001.ctd:0101",
+        "SY1001.CTD:ct00001.ctd:0102",
+        "SY1001.CTD:ct00001.ctd:0103",
+        "SY1001.CTD:ct00001.ctd:0104"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Mimolette",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (8 lines)",
+      "occurrence_count": 8,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0079",
+        "SY1000.CTD:ct210010.ctd:0080",
+        "SY1000.CTD:ct210010.ctd:0081",
+        "SY1001.CTD:ct00001.ctd:0023",
+        "SY1001.CTD:ct00001.ctd:0105",
+        "SY1001.CTD:ct00001.ctd:0106",
+        "SY1001.CTD:ct00001.ctd:0107",
+        "SY1001.CTD:ct00001.ctd:0108"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Bel",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (7 lines)",
+      "occurrence_count": 7,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0061",
+        "SY1000.CTD:ct210010.ctd:0062",
+        "SY1000.CTD:ct210010.ctd:0063",
+        "SY1001.CTD:ct00001.ctd:0015",
+        "SY1001.CTD:ct00001.ctd:0036",
+        "SY1001.CTD:ct00001.ctd:0037",
+        "SY1001.CTD:ct00001.ctd:0062"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Raclette",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (7 lines)",
+      "occurrence_count": 7,
+      "dialogue_references": [
+        "SY1000.CTD:ct210010.ctd:0070",
+        "SY1000.CTD:ct210010.ctd:0071",
+        "SY1000.CTD:ct210010.ctd:0072",
+        "SY1001.CTD:ct00001.ctd:0019",
+        "SY1001.CTD:ct00001.ctd:0074",
+        "SY1001.CTD:ct00001.ctd:0075",
+        "SY1001.CTD:ct00001.ctd:0076"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    },
+    {
+      "english": "Ninjaroid",
+      "arabic": "",
+      "category": "character",
+      "context": "Recurring dialogue speaker (6 lines)",
+      "occurrence_count": 6,
+      "dialogue_references": [
+        "SY1100.CTD:ct010000.ctd:0079",
+        "SY1500.CTD:ct050000.ctd:0069",
+        "SL00117.CTD:ct040000.ctd:0028",
+        "SL00117.CTD:ct040000.ctd:0029",
+        "SL00117.CTD:ct040000.ctd:0030",
+        "SL60017.CTD:ct010000.ctd:0079"
+      ],
+      "alternatives": [],
+      "status": "proposed_needs_transliteration",
+      "notes": "Auto-detected from extracted CTD speaker headers"
+    }
+  ]
+}

@@ -1,0 +1,2957 @@
+{
+  "archive_id": "G100_SL00117_CTD_11b9aae2",
+  "primary_name": "SL00117.CTD",
+  "raw_sha1": "11b9aae2ab1501c946ce56a070d7c9f3f1349f6b",
+  "logical_size": 35232,
+  "is_compressed": 1,
+  "sector_count": 9,
+  "disc_locations": [
+    {
+      "group": "G100",
+      "member_id": 117,
+      "member_lba": 577522,
+      "record_index": 4,
+      "name": "SL00117.CTD",
+      "abs_lba": 577563,
+      "iso_offset": 1182849024,
+      "sector_count": 9,
+      "is_compressed": 1,
+      "logical_size": 35232
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001100.ctd",
+      "string_count": 19,
+      "entries": [
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0000",
+          "index": 0,
+          "original": "Golovnin:\nGlad you stopped by.",
+          "arabic": "غولوفنين:\nيسعدني مرورك هنا.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0001",
+          "index": 1,
+          "original": "Golovnin:\nWhy, if it isn't Musashi!\nHere to test your skills?",
+          "arabic": "غولوفنين:\nأهذا أنت يا موساشي!\nهل جئت لتختبر مهاراتك؟",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0002",
+          "index": 2,
+          "original": "Golovnin:\nBe sure to come back.",
+          "arabic": "غولوفنين:\nعد لزيارتنا مجدداً.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0003",
+          "index": 3,
+          "original": "Let me into the ring!\nTell me what you know.\nEh, I'm busy.",
+          "arabic": "أدخلني إلى الحلبة!\nأخبرني بما تعرفه.\nأنا مشغول الآن.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0004",
+          "index": 4,
+          "original": "Golovnin:\nSo you're itching for a fight, eh?",
+          "arabic": "غولوفنين:\nإذن تتوق إلى القتال، هاه؟",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0005",
+          "index": 5,
+          "original": "Golovnin:\nAn impressive victory! Bravo! You\nhave shown your mettle here today.",
+          "arabic": "غولوفنين:\nنصر مبهر! أحسنت! لقد\nأثبتّ شجاعتك هنا اليوم.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0006",
+          "index": 6,
+          "original": "Golovnin:\nAh, too bad! But don't let it get\nyou down. The gods of gladitorial\ncombat may smile upon you again.",
+          "arabic": "غولوفنين:\nآه، يا للخسارة! لا تيأس،\nربما يبتسم لك حظ الحلبة\nفي المرة القادمة.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0007",
+          "index": 7,
+          "original": "Golovnin:\nOi vay, you're pathetic! Forget Gandrake.\nMy own grandmother could thrash you.\nI'd get back to training if I were you!",
+          "arabic": "غولوفنين:\nباه، أداء ضعيف! انسَ غاندريك،\nحتى جدتي تستطيع هزيمتك!\nعُد إلى التدريب فوراً.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0008",
+          "index": 8,
+          "original": "Golovnin:\nMusashi, please go to Picodon Jungle!\nI hear Istara's living there among some\nodd little creatures called \"Picobeans.\"",
+          "arabic": "غولوفنين:\nموساشي، اذهب لأدغال بيكودون!\nسمعت أن إستارا تعيش هناك مع\nمخلوقات غريبة تدعى \"بيكوبين\".",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0009",
+          "index": 9,
+          "original": "Golovnin:\nThere's talk in the village that Gandrake\nEnterprises has developed a do-it-yourself\nkit for making your own robotic warriors.",
+          "arabic": "غولوفنين:\nيُشاع في القرية أن شركة غاندريك\nطوّرت طقماً جاهزاً لصناعة\nمحاربين آليين.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0010",
+          "index": 10,
+          "original": "Golovnin:\nIf only I had one of those, I could\nput together a magnificent bout \nthat would outdo all others...",
+          "arabic": "غولوفنين:\nلو كان لدي واحد منها، لاستطعت\nتنظيم نزال رائع يتفوق على\nكل النزالات الأخرى...",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0011",
+          "index": 11,
+          "original": "Golovnin:\nOh, you've brought me one of Gandrake's\nrevolutionary [0xF950]galvabot kits[0xF941][0xF948]! Now I can\nput together the battle of my dreams.",
+          "arabic": "غولوفنين:\nأوه! أحضرت لي [0xF950]طقم غالفابوت[0xF941][0xF948]\nمن غاندريك! الآن سأقيم\nنزال أحلامي!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]",
+            "[0xF948]"
+          ],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0012",
+          "index": 12,
+          "original": "Golovnin:\nI'm going to arrange a very special\nbout for you next time you come!",
+          "arabic": "غولوفنين:\nسأجهز لك تحدياً خاصاً جداً\nفي زيارتك القادمة!",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0013",
+          "index": 13,
+          "original": "Golovnin:\nThanks to the [0xF950]galvabot kit[0xF941][0xF948] you\ngave me, Musashi, you can have\na crack at some new opponents!",
+          "arabic": "غولوفنين:\nبفضل [0xF950]طقم غالفابوت[0xF941][0xF948] الذي\nأحضرته يا موساشي، يمكنك\nمواجهة خصوم جدد الآن!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]",
+            "[0xF948]"
+          ],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0014",
+          "index": 14,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0015",
+          "index": 15,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0016",
+          "index": 16,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0017",
+          "index": 17,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SL00117.CTD:ct001100.ctd:0018",
+          "index": 18,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct001100.ctd",
+          "validation": "untouched"
+        }
+      ],
+      "category": "dialogue"
+    },
+    {
+      "subfile": "ct040000.ctd",
+      "string_count": 262,
+      "entries": [
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0000",
+          "index": 0,
+          "original": "Pepper:\nYou're just in time!",
+          "arabic": "بيبر:\nجئت بالوقت المناسب!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0001",
+          "index": 1,
+          "original": "Pepper:\nI'm about to whip up a batch of my [0xF950]Five- \nAlarm Angry Angler Hellstew[0xF941] to put some\nfight back into the wimps in this town.\n",
+          "arabic": "بيبر:\nسأطبخ قدراً من [0xF950]حساء الجحيم\nبالسمك الغاضب الحارق[0xF941] لأبث\nالحماس في جبناء هذه البلدة.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0002",
+          "index": 2,
+          "original": "Musashi:\nH-Hellstew!?\n",
+          "arabic": "موساشي:\nح-حساء الجحيم!؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0003",
+          "index": 3,
+          "original": "Pepper:\nIf they're gonna get all fired up\nabout taking Gandrake on, they'll\nneed some fire in the belly, right?",
+          "arabic": "بيبر:\nإن أرادوا أن يتحمسوا لمواجهة\nغاندريك، فعليهم أن يشعلوا\nالنار في بطونهم، أليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0004",
+          "index": 4,
+          "original": "Pepper:\nSo I'll be needin' some of that\nnutritious and delicious [0xF950]angry\nangler[0xF941]. Can ya get me one?",
+          "arabic": "بيبر:\nلذا أحتاج إلى [0xF950]سمكة غاضبة[0xF941]\nلذيذة ومغذية. هل تحضر لي واحدة؟",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0005",
+          "index": 5,
+          "original": "Sure, I'll do it!\nWell, I hate to let you down, but...",
+          "arabic": "بالتأكيد، سأفعلها!\nلا أريد خذلانك، ولكن...",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0006",
+          "index": 6,
+          "original": "Pepper:\nOf course, you'll do it!",
+          "arabic": "بيبر:\nبالطبع ستفعلها!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0007",
+          "index": 7,
+          "original": "Pepper:\nMm-hmm. If you didn't help out, I guess\nthe whole town would be disappointed.\nThanks! I knew we could count on ya!",
+          "arabic": "بيبر:\nهمم، لو لم تساعدنا لخاب أمل\nالبلدة كلها. شكراً لك!\nكنت أعلم أننا نعتمد عليك!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0008",
+          "index": 8,
+          "original": "Pepper:\nYou'll find angry anglers in a\nspring in Picodon Jungle. They're\nthe ornery-looking [0xF950]yellow fish[0xF941].",
+          "arabic": "بيبر:\nستجد السمك الغاضب في نبع\nبأدغال بيكودون. إنها تلك\n[0xF950]الأسماك الصفراء[0xF941] الشرسة.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0009",
+          "index": 9,
+          "original": "Pepper:\nWow, you catch on mighty quick!\n",
+          "arabic": "بيبر:\nرائع، أنت سريع البديهة جداً!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0010",
+          "index": 10,
+          "original": "Pepper:\nAnglers attack by jumping out\nof the water. That's when to\nuse the slash move I showed ya.",
+          "arabic": "بيبر:\nتهاجم السمكة بالقفز من الماء.\nعندها استخدم ضربة القطع\nالتي أريتك إياها.",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0011",
+          "index": 11,
+          "original": "Pepper:\nAlrighty, the rest is up to you!",
+          "arabic": "بيبر:\nحسناً، الباقي عليك الآن!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0012",
+          "index": 12,
+          "original": "Trixie:\n(Right behind you.)",
+          "arabic": "تريكسي:\n(أنا خلفك تماماً.)",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0013",
+          "index": 13,
+          "original": "Molbo:\n(Take cover.)",
+          "arabic": "مولبو:\n(احتموا!)",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0014",
+          "index": 14,
+          "original": "Musashi:\nBut I--!",
+          "arabic": "موساشي:\nلكنني--!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0015",
+          "index": 15,
+          "original": "Pepper:\nI want ya to [0xF950]fillet[0xF941] one and bring\nit on back. Here's how Ma used\nto do it. Watch and learn, now!\n",
+          "arabic": "بيبر:\nأريدك أن تقطع منها [0xF950]شريحة[0xF941]\nوتعود بها. هكذا كانت أمي\nتفعلها. راقب وتعلّم الآن!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0016",
+          "index": 16,
+          "original": "Girl:\nTell me.",
+          "arabic": "فتاة:\nأخبرني.",
+          "control_codes": [],
+          "speaker": "Girl",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0017",
+          "index": 17,
+          "original": "Musashi:\nWha--! Who are you? Not\nyour average Joe, I bet!",
+          "arabic": "موساشي:\nما--! من أنتِ؟\nلستِ شخصاً عادياً بالتأكيد!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0018",
+          "index": 18,
+          "original": "Girl:\nWhat brings you here? Are\nyou one of Gandrake's goons?",
+          "arabic": "فتاة:\nما الذي جاء بك إلى هنا؟\nهل أنت من أتباع غاندريك؟",
+          "control_codes": [],
+          "speaker": "Girl",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0019",
+          "index": 19,
+          "original": "Musashi:\nI can't stand Gandrake! I'm just\nhere looking for angry anglers.\nKnow where I can find some?",
+          "arabic": "موساشي:\nأنا لا أطيق غاندريك! جئت\nأبحث عن السمك الغاضب فقط.\nأتعرفين أين أجده؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0020",
+          "index": 20,
+          "original": "Girl:\nAngry anglers? What\ndo you want 'em for?",
+          "arabic": "فتاة:\nالسمك الغاضب؟\nفيمَ تريده؟",
+          "control_codes": [],
+          "speaker": "Girl",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0021",
+          "index": 21,
+          "original": "Musashi:\nFor some stew.",
+          "arabic": "موساشي:\nلإعداد الحساء.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0022",
+          "index": 22,
+          "original": "Girl:\nAngry Angler Hellstew, eh?",
+          "arabic": "فتاة:\nحساء السمك الغاضب، هاه؟",
+          "control_codes": [],
+          "speaker": "Girl",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0023",
+          "index": 23,
+          "original": "Musashi:\nHow'd you know?\nWho are you, anyway?",
+          "arabic": "موساشي:\nكيف عرفتِ؟\nومن أنتِ على أي حال؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0024",
+          "index": 24,
+          "original": "Girl:\nIt's dangerous here. Head back as\nsoon as you've caught your angler.",
+          "arabic": "فتاة:\nالمكان خطر هنا. عُد فور\nأن تصطاد سمكتك.",
+          "control_codes": [],
+          "speaker": "Girl",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0025",
+          "index": 25,
+          "original": "Girl:\nAnd just so you know...\nthat fish tastes awful.",
+          "arabic": "فتاة:\nوللعلم فقط...\nطعم السمكة سيئ جداً.",
+          "control_codes": [],
+          "speaker": "Girl",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0026",
+          "index": 26,
+          "original": "Musashi:\nHey!",
+          "arabic": "موساشي:\nمهلاً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0027",
+          "index": 27,
+          "original": "Musashi:\nHmph, gone already.\nWouldn't want to get\non her bad side...",
+          "arabic": "موساشي:\nهمف، اختفت بالفعل.\nلا أريد إغضابها\nأبداً...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0028",
+          "index": 28,
+          "original": "Ninjaroid:\nSir, they have completed\nthe area survey.",
+          "arabic": "نينجارويد:\nسيدي، لقد أتموا\nمسح المنطقة.",
+          "control_codes": [],
+          "speaker": "Ninjaroid",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0029",
+          "index": 29,
+          "original": "Ninjaroid:\nIt's just as the research team \nexpected. Vast deposits of\nnebulite lie buried underground.\n\n",
+          "arabic": "نينجارويد:\nكما توقع فريق البحث تماماً.\nتوجد رواسب ضخمة من\nالنيبولايت مدفونة تحت الأرض.",
+          "control_codes": [],
+          "speaker": "Ninjaroid",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0030",
+          "index": 30,
+          "original": "Ninjaroid:\nHeadquarters has advised us to \nbegin constructing a nebulite mine\nand fortifications immediately.",
+          "arabic": "نينجارويد:\nأوصت القيادة العامة بالبدء\nفوراً في بناء منجم نيبولايت\nوتحصينات عسكرية.",
+          "control_codes": [],
+          "speaker": "Ninjaroid",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0031",
+          "index": 31,
+          "original": "Malbec:\nI see. So much for\nsaving the rainforests.",
+          "arabic": "مالبيك:\nفهمت. وداعاً لإنقاذ\nالغابات المطيرة إذن.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0032",
+          "index": 32,
+          "original": "Malbec:\nIn the hands of my genius, this\nordinary jungle you see before\nyou will be transformed into a\nfantastic concrete jungle.",
+          "arabic": "مالبيك:\nبفضل عبقريتي، ستتحول هذه\nالأدغال العادية التي تراها\nأمامك إلى غابة إسمنتية رائعة.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0033",
+          "index": 33,
+          "original": "Malbec:\nYes, I will make it my own \ngiant research center!",
+          "arabic": "مالبيك:\nنعم، سأجعلها مركز أبحاثي\nالعملاق الخاص!",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0034",
+          "index": 34,
+          "original": "Malbec:\nSoon all the world shall know\nthe magnitude of my brilliance!\n",
+          "arabic": "مالبيك:\nقريباً سيعرف العالم أجمع\nمدى عظمة عبقريتي!",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0035",
+          "index": 35,
+          "original": "Malbec:\nFirst, we must do away with\nthose pathetic nuisances and\ntheir beloved beast...\n",
+          "arabic": "مالبيك:\nأولاً، علينا التخلص من أولئك\nالمزعجين البائسين ووحشهم\nالمحبوب...",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0036",
+          "index": 36,
+          "original": "Pepper:\nYa done good! Now I can make\nmy [0xF950]Five-Alarm Angry Angler\nHellstew[0xF941]. Stand back and watch\na crackerjack chef at work.",
+          "arabic": "بيبر:\nأحسنت صنعاً! الآن أستطيع طبخ\n[0xF950]حساء الجحيم بالسمك الغاضب\nالحارق[0xF941]. تراجع وشاهد طاهية\nبارعة وهي تبدع!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0037",
+          "index": 37,
+          "original": "Pepper:\nThere ya go! A complete\nmeal guaranteed to put hair\non your chest. Try some.",
+          "arabic": "بيبر:\nتفضل! وجبة متكاملة كفيلة\nبمنحك قوة خارقة.\nتذوّق قليلاً.",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0038",
+          "index": 38,
+          "original": "Just a taste.\nI don't think so!",
+          "arabic": "لقمة صغيرة فقط.\nلا أظن ذلك!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0039",
+          "index": 39,
+          "original": "Pepper:\nIsn't that the sweetest thing, giving up\nyour portion so there'll be more for the\nvillage folk! Kid, I like that kind o' thinkin'!",
+          "arabic": "بيبر:\nيا للطفك! تتنازل عن حصتك\nليحصل أهل القرية على المزيد!\nأعجبني تفكيرك يا فتى!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0040",
+          "index": 40,
+          "original": "Pepper:\nBut don't worry, there's plenty \nfor everybody. Go on and dig in.\n",
+          "arabic": "بيبر:\nلكن لا تقلق، فهناك ما يكفي\nللجميع. هيا، ابدأ الأكل.",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0041",
+          "index": 41,
+          "original": "Pepper:\nOh, and would ya mind takin' a helping over\nto that inventor Geldbrenner when you're done?\nHe's been a fan of the stuff since way back.",
+          "arabic": "بيبر:\nآه، وهل تمانع أخذ حصة إلى\nالمخترع غيلدبرينر بعد أن تنتهي؟\nفهو من عشاق هذا الطبق منذ زمن.",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0042",
+          "index": 42,
+          "original": "Musashi loses [0xF959]5[0xF941] HP.",
+          "arabic": "فقد موساشي [0xF959]5[0xF941] من الصحة.",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0043",
+          "index": 43,
+          "original": "Musashi's maximum strength\n    increases [0xF959]5[0xF941] points.",
+          "arabic": "ارتفع الحد الأقصى لقوة\nموساشي بمقدار [0xF959]5[0xF941] نقاط.",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0044",
+          "index": 44,
+          "original": "Half an hour later",
+          "arabic": "بعد نصف ساعة",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0045",
+          "index": 45,
+          "original": "Geldbrenner:\nMusashi, you brought me some of my\nfavorite Five-Alarm Angry Angler Hellstew!\nAh, how that rustic aroma stirs the soul...\n",
+          "arabic": "غيلدبرينر:\nموساشي، أحضرتَ لي طبقي المفضل:\nحساء الجحيم بالسمك الغاضب!\nآه، كم تنعش رائحته الريفية الروح...",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0046",
+          "index": 46,
+          "original": "Musashi:\nMore like exterminates the soul.\n",
+          "arabic": "موساشي:\nبل تقضي على الروح تماماً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0047",
+          "index": 47,
+          "original": "Geldbrenner:\nWords cannot express my\nprofound gratitude. Tears of\njoy flow freely from my eyes.",
+          "arabic": "غيلدبرينر:\nتعجز الكلمات عن وصف\nامتناني. دموع الفرح تنهمر\nمن عيني بلا توقف.",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0048",
+          "index": 48,
+          "original": "Geldbrenner:\nAh, yes. To thank you, I present you\nwith my latest invention: [0xF950]waterbug\nshoes[0xF941]. While wearing them, you can\nwalk on water and cross ponds easily!\n",
+          "arabic": "غيلدبرينر:\nآه نعم، وشكراً لك أهديك\nأحدث اختراعاتي: [0xF950]حذاء بق\nالماء[0xF941]. بارتدائه يمكنك المشي\nعلى الماء وعبور البرك بسهولة!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Geldbrenner",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0049",
+          "index": 49,
+          "original": "Musashi obtains waterbug shoes.\nHe is now able to walk on water.",
+          "arabic": "حصل موساشي على حذاء الماء.\nيمكنه الآن المشي على الماء.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0050",
+          "index": 50,
+          "original": "Geldbrenner:\nLife is one big experiment...",
+          "arabic": "غيلدبرينر:\nالحياة كلها تجربة كبيرة...",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0051",
+          "index": 51,
+          "original": "Clochette:\nMyyy, my, my. Oh, Princess.\nStaying up late is sooo bad\nfor your complexion.",
+          "arabic": "كلوشيت:\nيا إلهي، يا أيتها الأميرة.\nالسهر لوقت متأخر يضر\nببشرتكِ كثيراً.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0052",
+          "index": 52,
+          "original": "\n",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0053",
+          "index": 53,
+          "original": "Mycella:\nClochette?\n\n",
+          "arabic": "ميسيلا:\nكلوشيت؟",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0054",
+          "index": 54,
+          "original": "Clochette:\nIt's been ages,\nhasn't it, Mycella?",
+          "arabic": "كلوشيت:\nمضى وقت طويل،\nأليس كذلك يا ميسيلا؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0055",
+          "index": 55,
+          "original": "Mycella:\nWhen did you get back?",
+          "arabic": "ميسيلا:\nمتى عدتِ؟",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0056",
+          "index": 56,
+          "original": "Clochette:\nJust now. But I must\nbe on my way...",
+          "arabic": "كلوشيت:\nالآن فقط. لكن عليّ\nأن أغادر فوراً...",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0057",
+          "index": 57,
+          "original": "Clochette:\n...with you, of course.\n",
+          "arabic": "كلوشيت:\n...معكِ بالطبع.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0058",
+          "index": 58,
+          "original": "Mycella:\nWhat!?\n",
+          "arabic": "ميسيلا:\nماذا!؟",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0059",
+          "index": 59,
+          "original": "Banon:\nAh, Musashi...\n",
+          "arabic": "بانون:\nآه، موساشي...",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0060",
+          "index": 60,
+          "original": "Musashi:\nWhat's the matter?\nYou look wiped out.\n\n",
+          "arabic": "موساشي:\nما الأمر؟\nتبدو منهكاً تماماً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0061",
+          "index": 61,
+          "original": "Banon:\nMycella has been missing\nsince last night.\n",
+          "arabic": "بانون:\nاختفت ميسيلا منذ الليلة\nالماضية.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0062",
+          "index": 62,
+          "original": "Musashi:\nSay what!? Did you\nlook everywhere?\n",
+          "arabic": "موساشي:\nماذا قلت!؟ هل بحثتم\nفي كل مكان؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0063",
+          "index": 63,
+          "original": "Banon:\nWell... It appears that\nsomeone from Gandrake\nhas taken her.\n\n",
+          "arabic": "بانون:\nحسناً... يبدو أن أحد\nأتباع غاندريك قد اختطفها.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0064",
+          "index": 64,
+          "original": "Banon:\nSomeone spotted a strange\nflying machine parked nearby\nlate last night.",
+          "arabic": "بانون:\nشاهد أحدهم آلة طائرة غريبة\nمتوقفة في الجوار في وقت\nمتأخر من الليلة الماضية.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0065",
+          "index": 65,
+          "original": "Musashi:\nAnd that's how they took\nher, huh? Talk about low!\n",
+          "arabic": "موساشي:\nوهكذا خطفوها إذن؟\nيا لها من خسة!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0066",
+          "index": 66,
+          "original": "Banon:\nYes, I couldn't agree more...\nSomeone among them must know\nthe village well. What can we do?\n\n",
+          "arabic": "بانون:\nنعم، أوافقك تماماً...\nلا بد أن بينهم من يعرف\nالقرية جيداً. ماذا عسانا نفعل؟",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0067",
+          "index": 67,
+          "original": "Musashi:\nChin up, Chief! Even if we can't do\nmuch right now, she'll be fine. She\ncan take whatever they dish out.\n",
+          "arabic": "موساشي:\nارفع رأسك يا زعيم! حتى لو لم\nنستطع فعل الكثير الآن، ستكون\nبخير. إنها أقوى من أن ينالوا منها.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0068",
+          "index": 68,
+          "original": "Musashi:\nI'll rescue her. I promise.",
+          "arabic": "موساشي:\nسأنقذها. أعدك بذلك.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0069",
+          "index": 69,
+          "original": "Banon:\nMy heartfelt thanks to you, Musashi!\nYou're right. As chief, I must keep\nmy wits about me. My daughter\nwould laugh if she saw me like this.\n",
+          "arabic": "بانون:\nشكراً لك من أعماق قلبي يا موساشي!\nأنت محق. بصفتي الزعيم يجب أن\nأتماسك. ابنتي ستسخر مني\nلو رأتني بهذه الحالة.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0070",
+          "index": 70,
+          "original": "Musashi:\nYou've got that right. Pull yourself\ntogether! Grit your teeth and\npaste a smile on, Pops!",
+          "arabic": "موساشي:\nهذا هو الكلام الصحيح. تمالك\nنفسك! اشدد عزمك وارسم\nابتسامة على وجهك يا عم!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0071",
+          "index": 71,
+          "original": "Banon:\nYes, sir! You've quite a\ntalent for pep talks, Musashi!\n",
+          "arabic": "بانون:\nحاضر يا سيدي! لديك موهبة رائعة\nفي رفع المعنويات يا موساشي!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0072",
+          "index": 72,
+          "original": "Musashi:\nWhat's up, sunshine? You\nlook like death warmed over.",
+          "arabic": "موساشي:\nما أخبارك أيها المتفائل؟\nتبدو في حالة يُرثى لها.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0073",
+          "index": 73,
+          "original": "Golovnin:\nIt is good to have the arena open again,\nbut business is bad. We have nothing to\ndraw customers in like before.",
+          "arabic": "غولوفنين:\nمن الجيد إعادة فتح الحلبة، لكن\nالعمل راكد. لا نملك ما يجذب\nالجمهور كما في السابق.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0074",
+          "index": 74,
+          "original": "Golovnin:\nIf only Istara would come back...\n",
+          "arabic": "غولوفنين:\nليت إستارا تعود فقط...",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0075",
+          "index": 75,
+          "original": "Musashi:\nIstara?\n",
+          "arabic": "موساشي:\nإستارا؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0076",
+          "index": 76,
+          "original": "Golovnin:\n[0xF950]Maiden of the Wind[0xF941]. My best pupil. She has\nlived for fencing ever since she was a little\ngirl. She became champ and wowed the crowd.\n",
+          "arabic": "غولوفنين:\n[0xF950]حارسة الريح[0xF941]. أفضل تلميذاتي.\nعاشت للمبارزة منذ طفولتها.\nأصبحت بطلة وأبهرت الجمهور.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0077",
+          "index": 77,
+          "original": "Golovnin:\nShe endured my rigorous training admirably\nin hopes that I would offer her recognition...\nyet for all her victories, I never did...",
+          "arabic": "غولوفنين:\nتحمّلت تدريبي القاسي ببسالة\nعلى أمل أن أعترف بمهارتها...\nلكن رغم كل انتصاراتها، لم أفعل...",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0078",
+          "index": 78,
+          "original": "Golovnin:\nWe got into an argument a year ago\nand haven't spoken since.",
+          "arabic": "غولوفنين:\nتشاجرنا قبل عام ولم\nنتحدث منذ ذلك الحين.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0079",
+          "index": 79,
+          "original": "Musashi:\nIn that case, leave it to me!\nI was looking for the Winded\nOne anyway. I'm sure I can\nhelp you patch things up.\n",
+          "arabic": "موساشي:\nفي هذه الحالة، اترك الأمر\nلي! كنت أبحث عن حارسة\nالريح على أي حال.\nسأساعدكما على التصالح.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0080",
+          "index": 80,
+          "original": "Golovnin:\nYoung Musashi, you\nwould do that for me?\n",
+          "arabic": "غولوفنين:\nيا موساشي، أتفعل\nذلك من أجلي حقاً؟",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0081",
+          "index": 81,
+          "original": "Golovnin:\nThen by all means, head to Picodon\nJungle! I hear she's living there among\nsome odd creatures called \"[0xF950]Picobeans[0xF941].\"\n",
+          "arabic": "غولوفنين:\nإذن انطلق إلى أدغال بيكودون!\nسمعت أنها تعيش هناك بين\nمخلوقات غريبة تدعى \"[0xF950]البيكوبين[0xF941]\".",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0082",
+          "index": 82,
+          "original": "Golovnin:\nI will warn you. She is\nstubborn. I doubt she'll\ncome back without a fight.\n",
+          "arabic": "غولوفنين:\nأحذرك، إنها عنيدة جداً.\nلا أظنها ستعود دون قتال.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0083",
+          "index": 83,
+          "original": "Golovnin:\nGive her this for me.",
+          "arabic": "غولوفنين:\nأعطها هذا مني.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0084",
+          "index": 84,
+          "original": "Ninjaroid #1:\nHeh heh heh. Malbec tamed that\nferocious jungle queen as easily\nas a kitten. She didn't stand a\nchance against him.\n",
+          "arabic": "نينجارويد 1:\nهه هه هه. روّض مالبيك ملكة\nالأدغال الشرسة تلك بسهولة\nالقطة. لم تصمد أمامه لحظة.",
+          "control_codes": [],
+          "speaker": "Ninjaroid #1",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0085",
+          "index": 85,
+          "original": "Ninjaroid #2:\nIt's no wonder Malbec is the\npride of the company. A genius\nlike him could develop biological\nweapons in his sleep.",
+          "arabic": "نينجارويد 2:\nلا عجب أن مالبيك فخر الشركة.\nعبقري مثله يطوّر أسلحة\nبيولوجية وهو نائم.",
+          "control_codes": [],
+          "speaker": "Ninjaroid #2",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0086",
+          "index": 86,
+          "original": "Istara:\nI'll give you five seconds before\nI run you through with my sword.",
+          "arabic": "إستارا:\nأمهلكما خمس ثوانٍ قبل\nأن أخترقكما بسيفي.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0087",
+          "index": 87,
+          "original": "Istara:\nFive...",
+          "arabic": "إستارا:\nخمسة...",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0088",
+          "index": 88,
+          "original": "Istara:\nFour...",
+          "arabic": "إستارا:\nأربعة...",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0089",
+          "index": 89,
+          "original": "Istara:\nThree!",
+          "arabic": "إستارا:\nثلاثة!",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0090",
+          "index": 90,
+          "original": "Istara:\nNobody takes\nover this jungle.",
+          "arabic": "إستارا:\nلن يستولي أحد\nعلى هذه الأدغال.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0091",
+          "index": 91,
+          "original": "Malbec:\nNow, now, now. No fair\nhaving fun without me.",
+          "arabic": "مالبيك:\nمهلاً مهلاً! ليس عدلاً\nأن تستمتعوا بدوني.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0092",
+          "index": 92,
+          "original": "Malbec:\nWhat? You've killed\nunits 1 and 2 already!?",
+          "arabic": "مالبيك:\nماذا؟ قضيتِ على الوحدتين\n1 و 2 بهذه السرعة!؟",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0093",
+          "index": 93,
+          "original": "Istara:\nSo you're Malbec, eh?",
+          "arabic": "إستارا:\nإذن أنت مالبيك، هاه؟",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0094",
+          "index": 94,
+          "original": "Malbec:\nWhat if I am?\n",
+          "arabic": "مالبيك:\nوماذا إن كنت أنا؟",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0095",
+          "index": 95,
+          "original": "Istara:\nWhat have you done\nto Arachnolia!?",
+          "arabic": "إستارا:\nماذا فعلتَ\nبأراكنوليا!؟",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0096",
+          "index": 96,
+          "original": "Malbec:\nNyuh, uh, uh. Telling you now\nwould spoil the surprise.",
+          "arabic": "مالبيك:\nكلا كلا كلا. إخبارك الآن\nسيفسد المفاجأة.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0097",
+          "index": 97,
+          "original": "Malbec:\nYou know, I've been feeling a bit bored.\nHere's a thought! Why don't you play with\nmy adorable pets and alleviate my ennui?\n",
+          "arabic": "مالبيك:\nأتعلمين، أشعر ببعض الملل.\nلدي فكرة! لمَ لا تلعبين مع\nحيواناتي الأليفة اللطيفة لتبديد سأمي؟",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0098",
+          "index": 98,
+          "original": "Musashi:\nHey, are you okay?",
+          "arabic": "موساشي:\nمهلاً، هل أنتِ بخير؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0099",
+          "index": 99,
+          "original": "Istara:\nUngh! My legs...\nWho are you?\n",
+          "arabic": "إستارا:\nآه! ساقاي...\nمن أنت؟",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0100",
+          "index": 100,
+          "original": "I'm Musashi, swordsman extraordinaire!\nI'm Musashi, the famous samurai!\nI'm Musashi, the legendary heartbreaker!",
+          "arabic": "أنا موساشي، السياف الخارق!\nأنا موساشي، الساموراي الشهير!\nأنا موساشي، سارق القلوب الأسطوري!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0101",
+          "index": 101,
+          "original": "Istara:\nWell, you do look like a warrior.\nI... I have a favor to ask.\n\n",
+          "arabic": "إستارا:\nحسناً، تبدو كمحارب حقاً.\nأنا... أريد منك معروفاً.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0102",
+          "index": 102,
+          "original": "Istara:\nMy legs have fallen asleep. Would you\nmind carrying me for a while? And...\ncould you save the Picobeans, too?",
+          "arabic": "إستارا:\nساقاي مخدرتان. هل تمانع\nفي حملي قليلاً؟ و...\nهل تنقذ البيكوبين أيضاً؟",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0103",
+          "index": 103,
+          "original": "Musashi:\nLet me guess. You're\nIstara, Maiden of Wind.",
+          "arabic": "موساشي:\nدعيني أخمن. أنتِ\nإستارا، حارسة الريح.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0104",
+          "index": 104,
+          "original": "Istara:\nAh...yeah. What's\nit...ow...to you?",
+          "arabic": "إستارا:\nآه... نعم.\nوما شأنك... آي؟",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0105",
+          "index": 105,
+          "original": "Musashi:\nWe've met before.\n",
+          "arabic": "موساشي:\nلقد التقينا من قبل.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0106",
+          "index": 106,
+          "original": "Istara:\nOh, right. That guy...\nSo how was the Hellstew?\n",
+          "arabic": "إستارا:\nصحيح، ذلك الفتى...\nكيف كان حساء الجحيم؟",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0107",
+          "index": 107,
+          "original": "Musashi:\nSimply hellacious.",
+          "arabic": "موساشي:\nجهنمي بكل معنى.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0108",
+          "index": 108,
+          "original": "Istara:\nHahaha.",
+          "arabic": "إستارا:\nهاهاها.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0109",
+          "index": 109,
+          "original": "Musashi:\nAll right, down to business.\nI'll rescue the picobeans.\nYou just hold on tight!",
+          "arabic": "موساشي:\nحسناً، لنبدأ العمل.\nسأنقذ البيكوبين.\nفقط تمسّكي بي جيداً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0110",
+          "index": 110,
+          "original": "And you said you \nwanted to be a hero!",
+          "arabic": "وأنت تقول إنك\nتريد أن تصبح بطلاً!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0111",
+          "index": 111,
+          "original": "No picobeans that way...",
+          "arabic": "لا يوجد بيكوبين في هذا\nالاتجاه...",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0112",
+          "index": 112,
+          "original": "Istara:\nI'm fine now. You can put\nme down. I think I can walk.",
+          "arabic": "إستارا:\nأنا بخير الآن. يمكنك إنزالي.\nأظن أنني أستطيع المشي.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0113",
+          "index": 113,
+          "original": "Istara:\nYou go on from here, Mr. Legend.\nFind the picobeans trapped in\nthe upper part of the jungle. \n",
+          "arabic": "إستارا:\nأكمل من هنا يا سيد أسطورة.\nابحث عن البيكوبين المحتجزين\nفي الجزء العلوي من الأدغال.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0114",
+          "index": 114,
+          "original": "Istara:\nI've got a little hunting\nof my own to do.\n",
+          "arabic": "إستارا:\nلديّ حساب صغير\nعليّ تصفيته بنفسي.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0115",
+          "index": 115,
+          "original": "Musashi:\nOkay.",
+          "arabic": "موساشي:\nحسناً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0116",
+          "index": 116,
+          "original": "Musashi:\nHey, Istara!\n\n",
+          "arabic": "موساشي:\nمهلاً، إستارا!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0117",
+          "index": 117,
+          "original": "Istara:\nWhat?",
+          "arabic": "إستارا:\nماذا؟",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0118",
+          "index": 118,
+          "original": "Musashi:\nWatch your back.",
+          "arabic": "موساشي:\nانتبهي لنفسك.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0119",
+          "index": 119,
+          "original": "Istara:\nYeah. You too.",
+          "arabic": "إستارا:\nنعم، وأنت أيضاً.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0120",
+          "index": 120,
+          "original": "Istara:\n[0x81F4]Nowhere to run. Nowhere\nto hide.[0x81F4] Now, answer me!\nWhat did you do to Arachnolia?",
+          "arabic": "إستارا:\n[0x81F4]لا مفر ولا مهرب.[0x81F4]\nالآن أجبني!\nماذا فعلت بأراكنوليا؟",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0121",
+          "index": 121,
+          "original": "Malbec:\nYou short-fused cretins are so\nproblematic! I'll tell you everything.\n",
+          "arabic": "مالبيك:\nما أصعب التعامل مع الحمقى\nسريعي الغضب! سأخبرك بكل شيء.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0122",
+          "index": 122,
+          "original": "Malbec:\nThere's no need for violence.\nThe creature lacked a certain charm.\nSo I simply did a bit of...fine-tuning.\n",
+          "arabic": "مالبيك:\nلا داعي للعنف. كان المخلوق\nيفتقر إلى بعض السحر، لذا أجريت\nله بعض... التعديلات الدقيقة.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0123",
+          "index": 123,
+          "original": "Malbec:\nI deleted her will and memory, then\nreprogrammed her cognitive circuitry.",
+          "arabic": "مالبيك:\nمحوت إرادتها وذاكرتها، ثم\nأعدت برمجة دوائرها الإدراكية.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0124",
+          "index": 124,
+          "original": "Malbec:\nI made a few other \"improvements,\" but\nyou'll just have to discover them yourself!",
+          "arabic": "مالبيك:\nوأضفت بعض \"التحسينات\" الأخرى،\nلكن عليكِ اكتشافها بنفسك!",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0125",
+          "index": 125,
+          "original": "Istara:\nYou put her back\nthe way she was!",
+          "arabic": "إستارا:\nأعِدها كما كانت\nفوراً!",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0126",
+          "index": 126,
+          "original": "Malbec:\nI'm afraid that's impossible. You\nsee, removing the modifications\nwould kill the poor creature.",
+          "arabic": "مالبيك:\nأخشى أن ذلك مستحيل.\nإزالة التعديلات ستقتل\nالمخلوقة المسكينة فوراً.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0127",
+          "index": 127,
+          "original": "WHAT HAVE YOU\nDONE, YOU--!\n",
+          "arabic": "ماذا فعلتَ\nأيها--!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0128",
+          "index": 128,
+          "original": "Malbec:\nSay, I just deactivated the\nself-control mechanism. You\nmay want to hurry. There's\nno telling what she'll do.",
+          "arabic": "مالبيك:\nبالمناسبة، لقد عطّلتُ آلية\nالتحكم الذاتي للتو. أسرعي،\nفلا أحد يعلم ما ستفعله الآن.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0129",
+          "index": 129,
+          "original": "Malbec:\nAnd on that note...\nI bid you adieu!",
+          "arabic": "مالبيك:\nوعلى هذا النحو...\nأودعكِ الآن!",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0130",
+          "index": 130,
+          "original": "Istara:\nArgh!",
+          "arabic": "إستارا:\nآرغ!",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0131",
+          "index": 131,
+          "original": "Picobean Chief:\nPicopicopico! Intrepid young fellow,\nI am the chief of the Picobeans,\npico. You have my deepest gratitude\nfor saving my people, pico.",
+          "arabic": "زعيم البيكوبين:\nبيكوبيكوبيكو! أيها الفتى الشجاع،\nأنا زعيم البيكوبين، بيكو.\nلك عميق شكري لإنقاذ شعبي، بيكو.",
+          "control_codes": [],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0132",
+          "index": 132,
+          "original": "Picobean Chief:\nIn order to stop Arachnolia's rampage, you\nmust leap up onto her stomach and destroy\nthe control panel on her lower jaw, pico.",
+          "arabic": "زعيم البيكوبين:\nلإيقاف هياج أراكنوليا، عليك\nالقفز على بطنها وتدمير لوحة\nالتحكم في فكها السفلي، بيكو.",
+          "control_codes": [],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0133",
+          "index": 133,
+          "original": "Picobean Chief:\nI'll grow a [0xF950]big blossom[0xF941] you can\nuse to get up there, pico.",
+          "arabic": "زعيم البيكوبين:\nسأنبِت [0xF950]زهرة كبيرة[0xF941] يمكنك\nاستخدامها للصعود هناك، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0134",
+          "index": 134,
+          "original": "Istara:\nArachnolia, noble queen\nof Picodon... I won't let\nGandrake enslave you.",
+          "arabic": "إستارا:\nأراكنوليا، ملكة\nبيكودون... لن أدع\nغاندريك يستعبدك.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0135",
+          "index": 135,
+          "original": "Istara:\nI'll release you from the\nchains of nebulium that have\nstolen your mind and spirit.",
+          "arabic": "إستارا:\nسأحرركِ من سلاسل\nالنيبوليوم التي سلبت\nعقلك وروحك.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0136",
+          "index": 136,
+          "original": "Istara:\nForgive me!",
+          "arabic": "إستارا:\nسامحيني!",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0137",
+          "index": 137,
+          "original": "Musashi:\nWhoa, you mean\nyou were friends?",
+          "arabic": "موساشي:\nمهلاً، هل كنتما\nصديقتين؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0138",
+          "index": 138,
+          "original": "Istara:\nArachnolia has faithfully\ndefended this jungle for\nhundreds of years.",
+          "arabic": "إستارا:\nدافعت أراكنوليا بإخلاص\nعن هذه الأدغال\nلمئات السنين.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0139",
+          "index": 139,
+          "original": "Istara:\nWe weren't exactly friends, but I\nrespected what she tried to do.",
+          "arabic": "إستارا:\nلم نكن صديقتين تماماً، لكنني\nاحترمت ما كانت تسعى لحمايته.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0140",
+          "index": 140,
+          "original": "Musashi:\nI've always tried to use my sword\nonly for good. Guess it's been a\ndouble-edged sword all along.",
+          "arabic": "موساشي:\nلطالما حاولت استخدام سيفي\nللخير فقط. يبدو أنه كان\nسلاحاً ذا حدين طوال الوقت.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0141",
+          "index": 141,
+          "original": "Picobean Chief:\nEvery sword is double-edged, pico.\n\n",
+          "arabic": "زعيم البيكوبين:\nكل سيف ذو حدين يا فتى، بيكو.",
+          "control_codes": [],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0142",
+          "index": 142,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]0[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]0[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0143",
+          "index": 143,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]1[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]1[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0144",
+          "index": 144,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]2[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]2[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0145",
+          "index": 145,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]3[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]3[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0146",
+          "index": 146,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]4[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]4[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0147",
+          "index": 147,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]5[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]5[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0148",
+          "index": 148,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]6[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]6[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0149",
+          "index": 149,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]7[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]7[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0150",
+          "index": 150,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]8[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]8[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0151",
+          "index": 151,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]9[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]9[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0152",
+          "index": 152,
+          "original": "Picobean Chief:\nYou foiled part of Gandrake's\nplan, and you rescued [0xF950]10[0xF941] of\nmy fellow picobeans, pico.",
+          "arabic": "زعيم البيكوبين:\nأحبطتَ جزءاً من خطة غاندريك،\nوأنقذتَ [0xF950]10[0xF941] من أبناء\nشعبي البيكوبين، بيكو.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0153",
+          "index": 153,
+          "original": "Picobean Chief:\nThis is our way of\nsaying thanks, pico.",
+          "arabic": "زعيم البيكوبين:\nهذه طريقتنا في\nشكرك، بيكو.",
+          "control_codes": [],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0154",
+          "index": 154,
+          "original": "Musashi:\nOh, right! I totally forgot! Golovnin\nasked me to give you this.",
+          "arabic": "موساشي:\nأوه صحيح! نسيت تماماً!\nطلب مني غولوفنين أن أعطيك هذا.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0155",
+          "index": 155,
+          "original": "Istara:\nBut this is the...\nThanks, Musashi.\n",
+          "arabic": "إستارا:\nلكن هذا...\nشكراً موساشي.\n",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0156",
+          "index": 156,
+          "original": "Istara:\nI guess the picobeans\naren't the only ones\nyou saved today...\n",
+          "arabic": "إستارا:\nيبدو أن البيكوبين\nليسوا وحدهم من\nأنقذتهم اليوم...\n",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0157",
+          "index": 157,
+          "original": "Musashi:\nI ought to be thanking you.\nI'm so psyched to finally meet\na gutsy girl like you.",
+          "arabic": "موساشي:\nبل أنا من يجب أن يشكركِ.\nسعيد جداً بلقاء فتاة\nجريئة مثلكِ أخيراً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0158",
+          "index": 158,
+          "original": "Istara:\nGutsy girl, hm? Can't say\nthat's the case, but...",
+          "arabic": "إستارا:\nفتاة شجاعة، همم؟ لا أظن\nالأمر كذلك، ولكن...",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0159",
+          "index": 159,
+          "original": "Musashi:\nJust take the compliment. Hey,\nwe should get going. Golovnin is\nwaiting for you back in town.",
+          "arabic": "موساشي:\nتقبّلي المديح وحسب. هيا،\nعلينا المغادرة. غولوفنين\nينتظرك في البلدة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0160",
+          "index": 160,
+          "original": "Istara:\nRight!",
+          "arabic": "إستارا:\nحاضر!",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0161",
+          "index": 161,
+          "original": "Picobean Chief:\nYour swords took a life, but in doing\nso they also cut us free from tyranny\nand preserved our way of life, pico.",
+          "arabic": "زعيم البيكوبين:\nسيفك أزهق روحاً، لكنه بذلك\nحررنا من الطغيان وحفظ\nأسلوب حياتنا، بيكو.",
+          "control_codes": [],
+          "speaker": "Picobean Chief",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0162",
+          "index": 162,
+          "original": "Musashi gives the [0xF959]%S[0xF941].",
+          "arabic": "سلّم موساشي [0xF959]%S[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0163",
+          "index": 163,
+          "original": "Golovnin:\nWelcome back, Istara.",
+          "arabic": "غولوفنين:\nأهلاً بعودتكِ يا إستارا.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0164",
+          "index": 164,
+          "original": "Istara:\nYeah, I'm...ah...back.",
+          "arabic": "إستارا:\nنعم، لقد... آه... عدت.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0165",
+          "index": 165,
+          "original": "Golovnin:\nSo...",
+          "arabic": "غولوفنين:\nإذن...",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0166",
+          "index": 166,
+          "original": "Golovnin:\nUm, the thing is... See I...",
+          "arabic": "غولوفنين:\nأمم، الأمر هو... انظري...",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0167",
+          "index": 167,
+          "original": "Golovnin:\nI'm sorry, Istara.",
+          "arabic": "غولوفنين:\nأنا آسف يا إستارا.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0168",
+          "index": 168,
+          "original": "Golovnin:\nI know I was tough on you,\nbut it wasn't because I\ndidn't believe in you.",
+          "arabic": "غولوفنين:\nأعلم أنني كنت قاسياً عليكِ،\nلكن لم يكن ذلك لأنني\nلم أؤمن بكِ.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0169",
+          "index": 169,
+          "original": "Golovnin:\nI was your biggest fan as well as your\nmentor. I only wanted you to get stronger\nand stronger, which you did, but...",
+          "arabic": "غولوفنين:\nكنتُ أكبر معجبيكِ إلى جانب كوني\nمعلمكِ. أردتُكِ فقط أن تزدادي\nقوة، وقد فعلتِ ذلك، لكن...",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0170",
+          "index": 170,
+          "original": "Istara:\nI know... You don't\nhave to explain.",
+          "arabic": "إستارا:\nأعلم... لا داعي\nللتبرير.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0171",
+          "index": 171,
+          "original": "Golovnin:\nWould you fire up the arena \ncrowd and give me something\nto cheer about again?",
+          "arabic": "غولوفنين:\nهل تُشعلين حماس جمهور الحلبة\nوتمنحينني ما أهتف له\nمجدداً؟",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0172",
+          "index": 172,
+          "original": "Istara:\nYou got it! Let me at 'em!",
+          "arabic": "إستارا:\nبكل سرور! أين الخصوم؟!",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0173",
+          "index": 173,
+          "original": "Istara:\nOh, yeah. Musashi, I want you\nto have this. It would suit a\n[0xF950]swordsman extraordinaire[0xF941] like you.",
+          "arabic": "إستارا:\nآه صحيح. موساشي، أريدك أن\nتأخذ هذا. إنه يليق ب[0xF950]سياف\nخارق[0xF941] مثلك.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0174",
+          "index": 174,
+          "original": "Istara:\nOh, yeah. Musashi, I want you to\nhave this. It would suit a [0xF950]famous\nsamurai[0xF941] like you.",
+          "arabic": "إستارا:\nآه، نعم. موساشي، أريدك أن\nتأخذ هذا. إنه يليق\nب[0xF950]ساموراي شهير[0xF941] مثلك.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0175",
+          "index": 175,
+          "original": "Istara:\nOh, yeah. Musashi, I want you to\nhave this. It would suit a [0xF950]legendary\nheartbreaker[0xF941] like you.",
+          "arabic": "إستارا:\nآه، نعم. موساشي، أريدك أن\nتأخذ هذا. إنه يليق\nب[0xF950]سارق قلوب أسطوري[0xF941] مثلك.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0176",
+          "index": 176,
+          "original": "Musashi:\nSo this is the Sword of Wind...\n",
+          "arabic": "موساشي:\nإذن هذا هو سيف الريح...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0177",
+          "index": 177,
+          "original": "Istara:\nMm-hmm. Now we need to hold\nthe ceremony to release it.",
+          "arabic": "إستارا:\nأجل. والآن علينا إقامة\nالطقس لتحرير قوته.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0178",
+          "index": 178,
+          "original": "Istara:\nI'll be in the Chamber of Rites.\nCome by whenever you're ready.",
+          "arabic": "إستارا:\nسأنتظرك في قاعة الطقوس.\nتعال متى أصبحت مستعداً.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0179",
+          "index": 179,
+          "original": "Istara:\n......\n",
+          "arabic": "إستارا:\n......",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0180",
+          "index": 180,
+          "original": "Istara:\nWe need to release\nthe sword's power.",
+          "arabic": "إستارا:\nعلينا تحرير\nقوة السيف.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0181",
+          "index": 181,
+          "original": "Istara:\nMeet me in the\nChamber of Rites.",
+          "arabic": "إستارا:\nقابلني في\nقاعة الطقوس.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0182",
+          "index": 182,
+          "original": "Istara:\nTook you long enough!",
+          "arabic": "إستارا:\nتأخرت كثيراً!",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0183",
+          "index": 183,
+          "original": "Musashi:\nWow, you look pretty good in that.",
+          "arabic": "موساشي:\nواو، تبدين رائعة بهذا الزي.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0184",
+          "index": 184,
+          "original": "Istara:\nWhat, this thing?\nYeah, right...",
+          "arabic": "إستارا:\nماذا، هذا الزي؟\nنعم، طبعاً...",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0185",
+          "index": 185,
+          "original": "Musashi:\nAll right, then. Let's\nget this party started!\n",
+          "arabic": "موساشي:\nحسناً إذن.\nلنبدأ الطقس!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0186",
+          "index": 186,
+          "original": "Istara:\nOkay. I will begin\nthe rite of transfer.",
+          "arabic": "إستارا:\nحسناً. سأبدأ\nطقس النقل الآن.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0187",
+          "index": 187,
+          "original": "O sacred Sword of Wind, this\nbrave soul from another world...",
+          "arabic": "يا سيف الريح المقدس، هذه\nالروح الشجاعة من عالم آخر...",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0188",
+          "index": 188,
+          "original": "vows in the name of the five spirits,\nof mortals, and of the heavens\nto walk with you as long as he lives.",
+          "arabic": "تُقسم باسم الأرواح الخمس،\nوالبشر، والسماوات، أن تسير\nمعك ما دامت على قيد الحياة.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0189",
+          "index": 189,
+          "original": "Zephyr, wind, gale, typhoon!\n",
+          "arabic": "نسيم، ريح، عاصفة، إعصار!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0190",
+          "index": 190,
+          "original": "Musashi awakens the Sword of Wind's\nlatent power to learn [0xF959]Hurlwind[0xF941].",
+          "arabic": "أيقظ موساشي قوة سيف الريح\nالكامنة وتعلّم [0xF959]عاصفة الريح[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0191",
+          "index": 191,
+          "original": "The Anthedon regains some of its strength\nand can now journey even farther.",
+          "arabic": "استعاد أنثيدون جزءاً من قوته\nوأصبح قادراً على الإبحار لمسافة أبعد.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0192",
+          "index": 192,
+          "original": "Musashi:\nWhew. Hm? The sword's\ndifferent now!",
+          "arabic": "موساشي:\nأوف. همم؟ لقد تغيّر\nشكل السيف الآن!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0193",
+          "index": 193,
+          "original": "Istara:\nIt's really something, isn't it?\nThat's the sword's true shape.",
+          "arabic": "إستارا:\nمذهل، أليس كذلك؟\nهذا هو الشكل الحقيقي للسيف.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0194",
+          "index": 194,
+          "original": "Musashi:\nWow... Well, this makes four now. That\njust leaves the Sword of the Void.",
+          "arabic": "موساشي:\nواو... صار لدينا أربعة الآن.\nلم يبقَ سوى سيف الفراغ.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0195",
+          "index": 195,
+          "original": "Istara:\nNice work. You're\nalmost there.",
+          "arabic": "إستارا:\nأحسنت. لقد اقتربت\nكثيراً من النهاية.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0196",
+          "index": 196,
+          "original": "Istara:\nBut getting that sword won't be easy.\nThe Maiden of the Void is kinda...",
+          "arabic": "إستارا:\nلكن الحصول على ذلك السيف لن\nيكون سهلاً. حارسة الفراغ...",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0197",
+          "index": 197,
+          "original": "Musashi:\nKinda what?",
+          "arabic": "موساشي:\nما بها؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0198",
+          "index": 198,
+          "original": "Istara:\nOh, nothing.\nNever mind.",
+          "arabic": "إستارا:\nآه، لا شيء.\nلا تهتم.",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0199",
+          "index": 199,
+          "original": "Istara:\nThe ceremony was a success.\nYou should be able to use the\nhidden power of the wind. I only\nwish I'd had a chance to use it...",
+          "arabic": "إستارا:\nنجح الطقس. يمكنك الآن\nاستخدام قوة الريح الخفية.\nليتني حظيت بفرصة أخرى...",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0200",
+          "index": 200,
+          "original": "Picobean:\nPico, pico! The creepies shrink-\nwrapped the pico population in webby\nsacks, pico! Please save them!",
+          "arabic": "بيكوبين:\nبيكو، بيكو! الوحوش المقززة لفّت\nسكان بيكو في أكياس خيوط،\nبيكو! أرجوك أنقذهم!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0201",
+          "index": 201,
+          "original": "Picobean:\nJump on da big web, pico, and then jump\nagain as soon as you land! You'll shoot\nup high so you can reach them, pico!\n",
+          "arabic": "بيكوبين:\nاقفز على الشبكة الكبيرة، بيكو،\nثم اقفز ثانية فور هبوطك! ستندفع\nعالياً لتصل إليهم، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0202",
+          "index": 202,
+          "original": "Picobean:\nOh, pico! It was so dark and suffocatin'\nin there, pico! Any longer and I'd have\nbeen picoburger! Do us all a favor,\npico, and smack those creepies!",
+          "arabic": "بيكوبين:\nآه، بيكو! كان المكان مظلماً\nوخانقاً هناك، بيكو! لو تأخرتَ\nلصرتُ برغر بيكو! اسحق أولئك\nالأشرار من أجلنا، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0203",
+          "index": 203,
+          "original": "Picobean:\nThank you! We'll never forget da day\nthat giant came and saved us, pico!",
+          "arabic": "بيكوبين:\nشكراً لك! لن ننسى أبداً اليوم\nالذي أنقذنا فيه هذا العملاق، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0204",
+          "index": 204,
+          "original": "Picobean:\nOh, picobleep! I almost forgot! Our\ngreat ancestor's statue stands deep\nin da jungle, pico! Go pray to him\nand he'll show you da way, pico!",
+          "arabic": "بيكوبين:\nأوه، كدت أنسى! تمثال جدّنا\nالعظيم يقف في أعماق الأدغال،\nبيكو! ادعُ عنده وسيرشدك\nإلى الطريق، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0205",
+          "index": 205,
+          "original": "Picobean:\nPico! I was this close to\nbeing a baked picobean! Hurry\nand save da others, pico!",
+          "arabic": "بيكوبين:\nبيكو! كنت على وشك أن أصير\nبيكوبين مشوياً! أسرع وأنقذ\nالآخرين، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0206",
+          "index": 206,
+          "original": "Picobean:\nPico! Pico! I'm just burstin'\nwith gratitude, pico! May da\njungle breezes guide you!",
+          "arabic": "بيكوبين:\nبيكو! بيكو! أكاد أنفجر من\nالامتنان، بيكو! لترشدك\nنسائم الأدغال!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0207",
+          "index": 207,
+          "original": "Picobean:\nThe picoful and magnificent\nArachnolia needs help up there! She's\nunder some kind of awful spell, pico!\n",
+          "arabic": "بيكوبين:\nأراكنوليا الرائعة والعظيمة\nتحتاج المساعدة هناك! إنها تحت\nتأثير تعويذة رهيبة، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0208",
+          "index": 208,
+          "original": "Picobean:\nPico! Why, hello! I'm a lucky\npicobeanie today! I can feel baddies\nclose by, so heads up, pico!",
+          "arabic": "بيكوبين:\nبيكو! أهلاً بك! يا لحسن حظي\nاليوم! أشعر بوجود أشرار\nبالقرب، فكن حذراً، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0209",
+          "index": 209,
+          "original": "Picobean:\nPicoloco! I owe you my life,\npico! May da holy trees grant\nyou peace and shade, pico!",
+          "arabic": "بيكوبين:\nبيكو! أدين لك بحياتي، بيكو!\nلتمنحك الأشجار المقدسة\nالسلام والظل، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0210",
+          "index": 210,
+          "original": "Picobean:\nI'm saved, pico, thanks to you! Now go\nchop those baddies down to size, pico!",
+          "arabic": "بيكوبين:\nلقد نجوت بفضلك، بيكو! الآن انطلق\nولقّن أولئك الأشرار درساً، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0211",
+          "index": 211,
+          "original": "Musashi:\nHuh. Wonder whose\nschool project this was.",
+          "arabic": "موساشي:\nهمم. أتساءل أي طفل\nصنع هذا المشروع المدرسي.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0212",
+          "index": 212,
+          "original": "Picobean:\nPicorrific! You saved my life!\nCome pray to da ancestor,\npico, to open da secret path!",
+          "arabic": "بيكوبين:\nبيكو رائع! أنقذت حياتي!\nتعال وصلِّ لجدّنا العظيم،\nبيكو، لتفتح الطريق السري!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0213",
+          "index": 213,
+          "original": "Musashi:\nThat's your ancestor? Good\nthing there's no going back...\n",
+          "arabic": "موساشي:\nهذا هو جدّكم؟ لحسن الحظ\nلا يمكنني التراجع الآن...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0214",
+          "index": 214,
+          "original": "Picobean:\nYou dishonor Don Keecrup, pico!\n",
+          "arabic": "بيكوبين:\nأنت تُهين دون راوث، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0215",
+          "index": 215,
+          "original": "Musashi:\nDonkey Crap? Oh, like\nfertilizer. That makes sense.",
+          "arabic": "موساشي:\nروث؟ أوه، مثل السماد.\nهذا منطقي تماماً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0216",
+          "index": 216,
+          "original": "Picobean:\nNo, not donkey crap, pico! \nDon Keecrup, pico! I'll demonstrate\nhis power! Pay attention, pico!\n",
+          "arabic": "بيكوبين:\nلا، ليس روثاً، بيكو!\nدون راوث، بيكو! سأريك قوته\nبنفسي! انتبه جيداً، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0217",
+          "index": 217,
+          "original": "Picobean:\nUmpico, umpico, uhoho!",
+          "arabic": "بيكوبين:\nأومبيكو، أوهوهو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0218",
+          "index": 218,
+          "original": "Picobean:\nUmpi, umpi, uhoho!",
+          "arabic": "بيكوبين:\nأومبي، أومبي، أوهوهو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0219",
+          "index": 219,
+          "original": "Musashi:\nBeans? Nope,\nthey're nuts.",
+          "arabic": "موساشي:\nبيكوبين؟ كلا،\nإنهم مجانين.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0220",
+          "index": 220,
+          "original": "Picobean:\nUmpico, umpico,\nokipoki-okipoki!",
+          "arabic": "بيكوبين:\nأومبيكو، أومبيكو،\nأوكيبوكي-أوكيبوكي!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0221",
+          "index": 221,
+          "original": "Picobean:\nSee? Our prayers are answered!",
+          "arabic": "بيكوبين:\nأرأيت؟ لقد استُجيبت دعواتنا!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0222",
+          "index": 222,
+          "original": "Musashi:\nPraise be to Donkey Crap!",
+          "arabic": "موساشي:\nالمجد للروث إذن!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0223",
+          "index": 223,
+          "original": "Picobean:\nDon Keecrup, pico!",
+          "arabic": "بيكوبين:\nدون راوث، بيكو!",
+          "control_codes": [],
+          "speaker": "Picobean",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0224",
+          "index": 224,
+          "original": "Clochette:\nShall we begin the board meeting?\nFirst, I have a little announcement.",
+          "arabic": "كلوشيت:\nهل نبدأ اجتماع مجلس الإدارة؟\nأولاً، لديّ إعلان صغير.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0225",
+          "index": 225,
+          "original": "Clochette:\nGentlemen, I've brought back\nthe Mystic princess. Well? Quite\nthe feat, wouldn't you say?\n",
+          "arabic": "كلوشيت:\nأيها السادة، لقد أحضرت\nأميرة الميستيك. حسناً؟ إنجاز\nرائع، ألا توافقونني؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0226",
+          "index": 226,
+          "original": "Clochette:\nI've put her away in the detention room.\n",
+          "arabic": "كلوشيت:\nوضعتها في غرفة الاحتجاز.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0227",
+          "index": 227,
+          "original": "Gandrake:\nMm, well done.",
+          "arabic": "غاندريك:\nهمم، أحسنتِ.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0228",
+          "index": 228,
+          "original": "Glogg:\nHmph!",
+          "arabic": "غلوغ:\nهمف!",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0229",
+          "index": 229,
+          "original": "Rothschild:\nSo you've made yourself\nuseful for once?",
+          "arabic": "روتشيلد:\nإذن أثبتِّ فائدتك\nأخيراً ولو لمرة؟",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0230",
+          "index": 230,
+          "original": "Clochette:\nSay what you will. I doubt\nany of you could do better.",
+          "arabic": "كلوشيت:\nقل ما تشاء. أشك أن أيّاً منكم\nكان سيُحسن الصنع مثلي.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0231",
+          "index": 231,
+          "original": "Clochette:\nWouldn't you agree,\nMr. Gandrake?\n",
+          "arabic": "كلوشيت:\nألا توافقني الرأي\nيا سيد غاندريك؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0232",
+          "index": 232,
+          "original": "Rothschild:\nTch.",
+          "arabic": "روتشيلد:\nتشه.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0233",
+          "index": 233,
+          "original": "Clochette:\nAre there any other\nannouncements?\n",
+          "arabic": "كلوشيت:\nهل هناك أي\nإعلانات أخرى؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0234",
+          "index": 234,
+          "original": "Malbec:\nWell, regarding the\ndevelopment of Picodon...\n",
+          "arabic": "مالبيك:\nحسناً، بخصوص تطوير\nمنطقة بيكودون...",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0235",
+          "index": 235,
+          "original": "Malbec:\nI've lost interest.",
+          "arabic": "مالبيك:\nفقدت اهتمامي بالأمر.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0236",
+          "index": 236,
+          "original": "Glogg:\nPacking up your toys so soon?",
+          "arabic": "غلوغ:\nتجمع ألعابك وترحل بهذه السرعة؟",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0237",
+          "index": 237,
+          "original": "Riesling:\nHa! I knew you wouldn't see it through!",
+          "arabic": "ريسلينغ:\nها! كنت أعلم أنك لن تكمل الأمر!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0238",
+          "index": 238,
+          "original": "Malbec:\nThey don't play fair! I've decided\nto turn my attention fully to\nresearch and development.",
+          "arabic": "مالبيك:\nإنهم لا يلعبون بنزاهة! قررت\nتوجيه كامل تركيزي نحو\nالبحث والتطوير.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0239",
+          "index": 239,
+          "original": "Rothschild:\nHmph. Do as you like.",
+          "arabic": "روتشيلد:\nهمف. افعل ما تشاء.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0240",
+          "index": 240,
+          "original": "Clochette:\nAnything else?",
+          "arabic": "كلوشيت:\nأي شيء آخر؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0241",
+          "index": 241,
+          "original": "Shiraz:\nMr. Gandrake, the Mouna Temple survey\nteam reports that an ancient advanced \ncivilization lies dormant below.",
+          "arabic": "شيراز:\nسيد غاندريك، يفيد فريق مسح\nمعبد مونا بوجود حضارة قديمة\nمتطورة ترقد في الأسفل.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0242",
+          "index": 242,
+          "original": "Shiraz:\nTo revive it, we must solve the riddle\nof the temple's inner gate. The key to\nthat riddle belongs to a Mystic maiden.\n",
+          "arabic": "شيراز:\nلإحيائها، علينا حل لغز البوابة\nالداخلية للمعبد. ومفتاح اللغز\nتملكه إحدى حارسات الميستيك.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0243",
+          "index": 243,
+          "original": "Gandrake:\nHm, is that so? It just so\nhappens I have that key. We'll\nuse it to revitalize the temple.",
+          "arabic": "غاندريك:\nهمم، أحقاً؟ من حسن الحظ أنني\nأملك ذلك المفتاح. سنستخدمه\nلإعادة إحياء المعبد.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0244",
+          "index": 244,
+          "original": "Gandrake:\nYou understand, don't you,\nClochette... Maiden of the Void?",
+          "arabic": "غاندريك:\nتفهمين قصدي، أليس كذلك\nيا كلوشيت... حارسة الفراغ؟",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0245",
+          "index": 245,
+          "original": "Clochette:\nHuh?",
+          "arabic": "كلوشيت:\nهاه؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0246",
+          "index": 246,
+          "original": "Clochette:\nSurely you don't mean...?\n",
+          "arabic": "كلوشيت:\nأنت لا تقصد بالتأكيد...؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0247",
+          "index": 247,
+          "original": "Clochette:\nW-wait a minute! I've \nworked my fingers to the \nbone for you all this time!\n",
+          "arabic": "كلوشيت:\nا-انتظر لحظة! لقد\nأفنيت نفسي في خدمتك\nطوال هذا الوقت!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0248",
+          "index": 248,
+          "original": "Gandrake:\nTake Clochette to\nMouna Temple.",
+          "arabic": "غاندريك:\nخذوا كلوشيت إلى\nمعبد مونا.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0249",
+          "index": 249,
+          "original": "Clochette:\nYou've got to be kidding!\nI brought you Princess\nMycella, didn't I?",
+          "arabic": "كلوشيت:\nلا بد أنك تمزح!\nلقد أحضرت لك الأميرة\nميسيلا، أليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0250",
+          "index": 250,
+          "original": "Clochette:\nNo! What are you doing!?\nStop this instant! This\nis an outrage! Please, don't!",
+          "arabic": "كلوشيت:\nلا! ماذا تفعلون!؟\nتوقفوا حالاً! هذا\nمشين! أرجوكم، لا!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0251",
+          "index": 251,
+          "original": "Clochette:\nVillains! Fiends! You'll\nall live to regret this!!",
+          "arabic": "كلوشيت:\nأوغاد! شياطين!\nستندمون على هذا!!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0252",
+          "index": 252,
+          "original": "Glogg:\nServes her right, the vixen!",
+          "arabic": "غلوغ:\nتستحق ذلك، تلك الماكرة!",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0253",
+          "index": 253,
+          "original": "Shiraz:\nI am most grateful, President Gandrake.\nNow the temple will be born anew.",
+          "arabic": "شيراز:\nأنا ممتن جداً يا الرئيس غاندريك.\nالآن سيولد المعبد من جديد.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0254",
+          "index": 254,
+          "original": "Riesling:\nStill, that's pretty cold, don't ya think?",
+          "arabic": "ريسلينغ:\nألا تظنون أن هذا قاسٍ جداً؟",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0255",
+          "index": 255,
+          "original": "Rothschild:\nPlease. Why do you think Mr. Gandrake\nbrought her here in the first place?\nBesides, she always wanted to be of use.",
+          "arabic": "روتشيلد:\nأرجوك. لمَ تظن أن السيد غاندريك\nأحضرها إلى هنا أصلاً؟ فضلاً عن\nأنها أرادت دائماً أن تكون مفيدة.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0256",
+          "index": 256,
+          "original": "Malbec:\nShe's the Maiden of the Void?",
+          "arabic": "مالبيك:\nإنها حارسة الفراغ؟",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0257",
+          "index": 257,
+          "original": "Gandrake:\nShiraz, the temple is all yours.",
+          "arabic": "غاندريك:\nشيراز، المعبد كله تحت إمرتك.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0258",
+          "index": 258,
+          "original": "Shiraz:\nYes, sir!",
+          "arabic": "شيراز:\nأمرك يا سيدي!",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0259",
+          "index": 259,
+          "original": "Outwitting the Gorger\n\nDon't be the Crimson Gorger's next\nmeal. Leap from bug to bug to avoid\nhis attacks and land hits of your own.",
+          "arabic": "التغلب على غورجر\n\nلا تكن وجبة غورجر القرمزي التالية.\nاقفز من حشرة إلى أخرى لتفادي\nهجماته وتوجيه ضرباتك الخاصة.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0260",
+          "index": 260,
+          "original": "Don't just hack away at it.\nFillet it the way Pepper did!",
+          "arabic": "لا تقطعها عشوائياً.\nشرّحها كما فعلت بيبر!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00117.CTD:ct040000.ctd:0261",
+          "index": 261,
+          "original": "            Latent Power: [0xF959]Hurlwind[0xF941]\n\nWhip up a vicious cyclone that lets you pick\nup and drop enemies and destroy obstacles.\nControl the chaos with the left analog stick,\nand press [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B6][0xF941]+[0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941] to end it.\n\n                Consumes 10 MP.",
+          "arabic": "القوة الكامنة: [0xF959]عاصفة الريح[0xF941]\n\nأطلق إعصاراً عاتياً يتيح لك رفع الأعداء\nوإلقاءهم وتدمير العوائق. تحكّم بالعاصفة\nبعصا التحكم اليسرى، واضغط\n[0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B6][0xF941]+[0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941] لإنهائها.\n\nتستهلك 10 طاقة.",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B6]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF956]",
+            "[0xF1AE]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G100/m117/SL00117.CTD/ct040000.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

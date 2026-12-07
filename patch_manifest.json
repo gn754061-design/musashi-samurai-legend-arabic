@@ -1,0 +1,80 @@
+{
+  "base_iso": {
+    "name": "MUSASHI_SLUS-20983.iso",
+    "size": 1829896192,
+    "sha1": "25a6962c146be6a10a5fe800cef0d4b930b21708",
+    "sha256": "529671ffe91be25e723edeb3fc3b36b9dd0be11a3ef6c446eb678a0dd0360411"
+  },
+  "patches": [
+    {
+      "patch_file": "00_MUSASHI_SLUS-20983_ARABIC_MASTER_ALL_IN_ONE.xdelta",
+      "label": "MASTER ALL-IN-ONE: Full Arabic Localization + Graphics + GAME-BOZZA + UI Fix V1/V2/V3 + Modern Camera + Jump Cancel V1 + Modern Sprint V1 + Modern Respawn V1 + Stability Fixes",
+      "patch_size": 6835989,
+      "patch_sha1": "12d6195b72052ea4d652df59efdd8d949d971983",
+      "patch_sha256": "6ee83a74a896ba6174d5a984debfee2c4c7e951439c3e7f9ce22fe1e38b2b0f5",
+      "target_sha1": "2b9a7cf4266c8d4d4d8d87d54e70248dfa1250f2",
+      "target_sha256": "ccd5e74d7d0889b9b057edc67f119570b18f699e8de55a99fea0b0147d890a51",
+      "verified_roundtrip": true
+    },
+    {
+      "patch_file": "01_Arabic_Localization_Only_Vanilla_Gameplay.xdelta",
+      "label": "Arabic Localization Only (4,829 strings, Arabic V2 Font, 159+ Graphics, GAME-BOZZA, UI Fix V1/V2/V3, Stability Fixes \u2014 Vanilla Gameplay)",
+      "patch_size": 6835365,
+      "patch_sha1": "69c0b4a8c6c4662473f47d07c750d7f35303883c",
+      "patch_sha256": "e6d8e3251d6d76d4afd3465f4245b1628313c96862d5061507c724b89f477b7e",
+      "target_sha1": "03a47b1c37692b301cb0b7474723f2772d425961",
+      "target_sha256": "41eb728116bf5830def6d57c7d3c129715a7dab2ca989a8b2942a789df0c6ff1",
+      "verified_roundtrip": true
+    },
+    {
+      "patch_file": "02_Modern_Camera_Standalone.xdelta",
+      "label": "Standalone Modern Camera Controls (right-stick axis modernization)",
+      "patch_size": 6402,
+      "patch_sha1": "c6e3408b2fdffa54f9dcffd2152f0c2c702cdd6a",
+      "patch_sha256": "8300d06015fcc2f5489b105fc83ca70b34bb581be52ecbef25d91e7df26748ad",
+      "target_sha1": "255bc5c1e6c21e339430c605e89ab06f96bd4c9c",
+      "target_sha256": "93db605b1ebee3f0b5811dfbf494b6b8392173fa8cc23a04382d765af94aa182",
+      "verified_roundtrip": true
+    },
+    {
+      "patch_file": "03_Jump_Cancel_V1_Standalone.xdelta",
+      "label": "Standalone Jump Cancel V1 (attack-to-jump cancel)",
+      "patch_size": 6573,
+      "patch_sha1": "a3311adfa96f0568d58a96ae0d1bc89c4cf16cb2",
+      "patch_sha256": "4225b48ca6e1d9c7791690e2c0cdcef60e22bd823a7d47310c59e375a2a52b39",
+      "target_sha1": "5ebd1e64afe1dde00c819fc72d46f0298bc3b8f4",
+      "target_sha256": "106501145d20632ccfc0abecf001dfda4d3653a2e1d45d082cb644928bc03c93",
+      "verified_roundtrip": true
+    },
+    {
+      "patch_file": "04_Modern_Sprint_V1_Standalone.xdelta",
+      "label": "Standalone Modern Sprint V1 (L3 toggle 1.5x sprint)",
+      "patch_size": 6816,
+      "patch_sha1": "8495654adcaa7ef0e7f2f745d40ff6bf0117e3c3",
+      "patch_sha256": "648a54323e2b348b5814ab019cd5d3b4920fbdc577062c9d83260c2be2d51333",
+      "target_sha1": "d5953871cc71f93777431de847bc3797f27c3d6e",
+      "target_sha256": "b6bc2d8af2f2696f06a3550837134164bbb5ddb3f16f75f0e0359e3f67c592e1",
+      "verified_roundtrip": true
+    },
+    {
+      "patch_file": "05_Modern_Respawn_V1_Standalone.xdelta",
+      "label": "Standalone Modern Respawn V1 (smart area-entry checkpoints)",
+      "patch_size": 6619,
+      "patch_sha1": "2a246b854c54f42e996aba46c5aef0d687a5d580",
+      "patch_sha256": "f87fc5f795a03e704bdf65906df1a20dcd9c9f8975fd0cb06a9b202f4dacda54",
+      "target_sha1": "5080f81bb0cb3cfd994608666be9fb8fde521d57",
+      "target_sha256": "62b7d69f446584c5acded288f33733874b96ad735314328a0475d340fab60eda",
+      "verified_roundtrip": true
+    },
+    {
+      "patch_file": "06_Stability_Fixes_Heap_And_Room_Camera_Standalone.xdelta",
+      "label": "Standalone Stability Fixes (CMemMan::reconstituteHeap + CCamera::lookAt Musashi's Room guard, original 0x01FC0000 heap limit)",
+      "patch_size": 6602,
+      "patch_sha1": "4f259291504972563f8bdcb641d2bf984707a5ac",
+      "patch_sha256": "947f0c979bd2d10cb7d1fa61b1792374a1c5d7d26b40e49f006e30a83a519e53",
+      "target_sha1": "5fbb80ab268edef2d4f013c035f5bae974ab29d9",
+      "target_sha256": "e3daafcb1cf3db54c66514837c52386e2ca592e50f3d70d20936944beb625cae",
+      "verified_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "archive_id": "G000_SY1611_CTD_7caac0e6",
+  "primary_name": "SY1611.CTD",
+  "raw_sha1": "7caac0e647050a5ec5102c74229b4844275a33bb",
+  "logical_size": 240,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1611,
+      "member_lba": 173914,
+      "record_index": 1,
+      "name": "SY1611.CTD",
+      "abs_lba": 173916,
+      "iso_offset": 356179968,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 240
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct060110.ctd",
+      "string_count": 2,
+      "entries": [
+        {
+          "id": "SY1611.CTD:ct060110.ctd:0000",
+          "index": 0,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1611/SY1611.CTD/ct060110.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1611.CTD:ct060110.ctd:0001",
+          "index": 1,
+          "original": "The door won't open.",
+          "arabic": "الباب لا يفتح.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1611/SY1611.CTD/ct060110.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "archive_id": "G000_SY1008_CTD_1a7cbc07",
+  "primary_name": "SY1008.CTD",
+  "raw_sha1": "1a7cbc0783f065c800faea4cdeea77f4f789b872",
+  "logical_size": 2928,
+  "is_compressed": 0,
+  "sector_count": 2,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1008,
+      "member_lba": 173679,
+      "record_index": 1,
+      "name": "SY1008.CTD",
+      "abs_lba": 173682,
+      "iso_offset": 355700736,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2928
+    },
+    {
+      "group": "G100",
+      "member_id": 107,
+      "member_lba": 575304,
+      "record_index": 17,
+      "name": "SY1008.CTD",
+      "abs_lba": 575572,
+      "iso_offset": 1178771456,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2928
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001070.ctd",
+      "string_count": 24,
+      "entries": [
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0000",
+          "index": 0,
+          "original": "Pepper:\nWe gotta feed you right, boy!",
+          "arabic": "بيبر:\nلا بد أن نطعمك جيداً يا فتى!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0001",
+          "index": 1,
+          "original": "Pepper:\nWhat can I do ya for?",
+          "arabic": "بيبر:\nماذا أجهّز لك؟",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0002",
+          "index": 2,
+          "original": "I'm ready to order.\nSo what's cookin'?\nNothing, thanks. I'm stuffed.",
+          "arabic": "أنا مستعد للطلب.\nما الذي تطبخه؟\nلا شيء شكراً، أنا شبعان.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0003",
+          "index": 3,
+          "original": "Pepper:\nDon't be a stranger!",
+          "arabic": "بيبر:\nلا تنقطع عن زيارتنا!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0004",
+          "index": 4,
+          "original": "Pepper:\nTry the special.\nIt'll curl yer toes!",
+          "arabic": "بيبر:\nجرّب الخاص!\nسيبهرك طعمه!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0005",
+          "index": 5,
+          "original": "Trixie:\nGood to see ya!",
+          "arabic": "تريكسي:\nسعيدة برؤيتك!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0006",
+          "index": 6,
+          "original": "Trixie:\nThanks for stopping by!",
+          "arabic": "تريكسي:\nشكراً على زيارتك!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0007",
+          "index": 7,
+          "original": "Trixie:\nWelcome to Pepper's Grill,\nhome of the hottest food\nthis side of the Anthedon!",
+          "arabic": "تريكسي:\nأهلاً بك في مشويات بيبر،\nموطن أحرّ الأطباق على\nوجه أنثيدون!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0008",
+          "index": 8,
+          "original": "Trixie:\nWe're hoping to offer\ndelivery service soon!",
+          "arabic": "تريكسي:\nنأمل أن نوفر خدمة\nالتوصيل قريباً!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0009",
+          "index": 9,
+          "original": "Trixie:\nPepper's specialty is Hellstew.\nIt looks nasty, but it's not so\nbad once you get used to it.",
+          "arabic": "تريكسي:\nطبق بيبر المميز هو حساء الجحيم.\nيبدو مخيفاً، لكنه ليس سيئاً\nبمجرد أن تعتاد عليه.",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0010",
+          "index": 10,
+          "original": "Trixie:\nAt first your tongue feels\nlike it's on fire, but once\nit goes numb, you're fine.",
+          "arabic": "تريكسي:\nفي البداية ستشعر بلسانك يشتعل،\nوحين يتخدر سيصبح كل شيء بخير!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0011",
+          "index": 11,
+          "original": "Trixie:\nHey, Musashi. Hope our grub's\nhelping you out there.",
+          "arabic": "تريكسي:\nمرحباً موساشي! آمل أن\nطعامنا يمدّك بالقوة.",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0012",
+          "index": 12,
+          "original": "Trixie:\nOur meals give ya both HP and MP back\nat the same time. Not too shabby, eh?",
+          "arabic": "تريكسي:\nوجباتنا تعيد لك HP وMP معاً.\nليس سيئاً، أليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0013",
+          "index": 13,
+          "original": "Trixie:\nHey, Musashi! The big showdown\nis finally here, right?",
+          "arabic": "تريكسي:\nموساشي! المواجهة الكبرى\nقد حانت أخيراً، أليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0014",
+          "index": 14,
+          "original": "Trixie:\nIt warms our hearts to know\nwe can help you out by fixin'\nyou a good, hot meal!",
+          "arabic": "تريكسي:\nيسعدنا كثيراً أن نساعدك\nبإعداد وجبة ساخنة وشهية\nلك!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0015",
+          "index": 15,
+          "original": "Pepper:\nI've been tryin' to come up with\na new recipe--a meal that'll make\nyer jaw drop. But, no luck yet.",
+          "arabic": "بيبر:\nأحاول ابتكار وصفة جديدة\nتذهلك من روعتها، لكني\nلم أوفق بعد.",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0016",
+          "index": 16,
+          "original": "Pepper:\nI need some way to draw out the\nfull flavor of my ingredients.",
+          "arabic": "بيبر:\nأحتاج طريقة لاستخلاص\nكامل نكهة المكونات.",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0017",
+          "index": 17,
+          "original": "Pepper:\nWhy, you've got a [0xF950]pressure cooker[0xF941]!\nThat's just what I've been needin'!\n",
+          "arabic": "بيبر:\nمهلاً! معك [0xF950]قدر ضغط[0xF941]!\nهذا بالضبط ما أحتاجه!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Pepper",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0018",
+          "index": 18,
+          "original": "Pepper:\nYou don't mind handin' that over,\ndo ya? Naw, of course you don't!",
+          "arabic": "بيبر:\nلن تمانع في إعطائي إياه،\nأليس كذلك؟ بالطبع لا!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0019",
+          "index": 19,
+          "original": "Musashi:\nHey, wait!",
+          "arabic": "موساشي:\nمهلاً، انتظر!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0020",
+          "index": 20,
+          "original": "Pepper swipes\n[0xF947]%s[0xF946][0xF959] the %s[0xF941].",
+          "arabic": "استولى بيبر على\n[0xF947]%s[0xF946] [0xF959]%s[0xF941]",
+          "control_codes": [
+            "[0xF947]",
+            "[0xF946]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0021",
+          "index": 21,
+          "original": "Pepper:\nAll righty! Time to get crackin'.\nNext time you come round, I'll have\na new dish to make your jaw pop!\n",
+          "arabic": "بيبر:\nممتاز! لنبدأ العمل فوراً.\nفي زيارتك القادمة ستتذوق\nطبقاً يفجّر الدهشة!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0022",
+          "index": 22,
+          "original": "Musashi:\nD-don't you mean \"jaw drop\"?",
+          "arabic": "موساشي:\nألا تقصد \"يُثير الدهشة\"؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1008.CTD:ct001070.ctd:0023",
+          "index": 23,
+          "original": "Pepper:\nDon't sweat the small stuff,\nboy. You'll live longer.",
+          "arabic": "بيبر:\nلا تدقق في التفاصيل الصغيرة\nيا فتى، هكذا تعيش أطول.",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1008/SY1008.CTD/ct001070.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "archive_id": "G000_SY1005_CTD_661f780f",
+  "primary_name": "SY1005.CTD",
+  "raw_sha1": "661f780fc010f211906abdd6839ce16e6227e780",
+  "logical_size": 2656,
+  "is_compressed": 0,
+  "sector_count": 2,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1005,
+      "member_lba": 173666,
+      "record_index": 1,
+      "name": "SY1005.CTD",
+      "abs_lba": 173669,
+      "iso_offset": 355674112,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2656
+    },
+    {
+      "group": "G100",
+      "member_id": 104,
+      "member_lba": 574496,
+      "record_index": 11,
+      "name": "SY1005.CTD",
+      "abs_lba": 574694,
+      "iso_offset": 1176973312,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2656
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001040.ctd",
+      "string_count": 19,
+      "entries": [
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0000",
+          "index": 0,
+          "original": "Banon:\nAh, Musashi!",
+          "arabic": "بانون:\nآه، موساشي!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0001",
+          "index": 1,
+          "original": "Show me the world map.\nTell me what you know.\nNever mind.",
+          "arabic": "أرني خريطة العالم.\nأخبرني بما تعرفه.\nلا بأس، لاحقاً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0002",
+          "index": 2,
+          "original": "Banon:\nIf you're ever uncertain about what to\ndo next, try visiting Madame All[0xF940][0xF943][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]g[0xF940][0xF943][0xF944][0xF945][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]e.\nPerhaps a key Mystic still awaits rescue.",
+          "arabic": "بانون:\nإن احترت في وجهتك التالية،\nزر مدام أليجي .\nربما لا يزال أحد الميستيك ينتظر الإنقاذ.",
+          "control_codes": [
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF944]",
+            "[0xF945]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]"
+          ],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0003",
+          "index": 3,
+          "original": "To Wellspring Woods!\nTell me what you know.\nSee you later.",
+          "arabic": "إلى غابة الينبوع!\nأخبرني بما تعرفه.\nأراك لاحقاً.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0004",
+          "index": 4,
+          "original": "Clochette:\nHow ya doing, hot stuff?",
+          "arabic": "كلوشيت:\nكيف حالك يا بطل؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0005",
+          "index": 5,
+          "original": "Banon:\nThe appraiser on the second floor\ncan help you identify unfamiliar\nitems you find on your travels.",
+          "arabic": "بانون:\nخبير التقييم في الطابق الثاني\nيساعدك في فحص الأغراض\nالغامضة التي تجدها.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0006",
+          "index": 6,
+          "original": "Banon:\nShiranzo is an eccentric fellow, but he's\ntraveled widely and seen many things.",
+          "arabic": "بانون:\nشيرانزو شخص غريب الأطوار،\nلكنه سافر كثيراً ورأى العجائب.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0007",
+          "index": 7,
+          "original": "Banon:\nOur blacksmith Mugwort may seem\nclumsy, but he is skilled in his craft.",
+          "arabic": "بانون:\nالحداد موغورت قد يبدو مرتبكاً،\nلكنه بارع جداً في حرفته.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0008",
+          "index": 8,
+          "original": "Banon:\nHe can temper your katana if\nyou bring him some magic alloy.",
+          "arabic": "بانون:\nيمكنه تقوية سيف الكاتانا لديك\nإن أحضرت له سبيكة سحرية.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0009",
+          "index": 9,
+          "original": "Banon:\nTaleggio runs the newspaper. He has\nalso been offering imagicards of late.",
+          "arabic": "بانون:\nتاليجيو يدير الصحيفة، كما بدأ\nمؤخراً ببيع بطاقات الصور.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0010",
+          "index": 10,
+          "original": "Banon:\nThese cards are all the rage\namong the children. Why, I hear\nthere is even a card of me!",
+          "arabic": "بانون:\nهذه البطاقات شائعة جداً بين\nالأطفال. سمعت أن هناك بطاقة\nتحمل صورتي أيضاً!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0011",
+          "index": 11,
+          "original": "Banon:\nHave you met our inventors? They are\nknown for fashioning extraordinary\ncreations out of ordinary spare parts.",
+          "arabic": "بانون:\nهل قابلت مخترعينا؟ إنهم يصنعون\nابتكارات مذهلة من مجرد\nقطع غيار عادية.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0012",
+          "index": 12,
+          "original": "Banon:\nI hope Geldbrenner and Sybella can\ncraft something useful for you.",
+          "arabic": "بانون:\nآمل أن يصنع لك غيلدبرينر\nوسايبيلا شيئاً مفيداً.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0013",
+          "index": 13,
+          "original": "Banon:\nOh, the Maiden of the\nVoid vexes me so!",
+          "arabic": "بانون:\nآه، كم تحيرني\nحارسة الفراغ!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0014",
+          "index": 14,
+          "original": "Banon:\nMy young champion, prepare yourself\nfor the final confrontation!",
+          "arabic": "بانون:\nيا بطلي الشاب، استعد\nللمواجهة الأخيرة!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0015",
+          "index": 15,
+          "original": "Banon:\nYou have fought long, but do not falter.\nWe shall soon celebrate your victory!",
+          "arabic": "بانون:\nلقد قاتلت طويلاً، فلا تتراجع.\nسنحتفل بنصرك قريباً!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0016",
+          "index": 16,
+          "original": "Clochette:\nGandrake is one tough cookie. Are\nyou sure you can take him out?",
+          "arabic": "كلوشيت:\nغاندريك خصم عنيد جداً.\nهل أنت واثق أنك ستتغلب عليه؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0017",
+          "index": 17,
+          "original": "Clochette:\nHe'll hack you to itty-bitty pieces if you're\nnot ready. Better keep up the training till\nyou're confident you can beat him.",
+          "arabic": "كلوشيت:\nسيقطعك إرباً إن لم تكن مستعداً.\nواصل التدريب حتى تثق\nبقدرتك على هزيمته.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1005.CTD:ct001040.ctd:0018",
+          "index": 18,
+          "original": "Banon:\nHave you gone to see Tunnbrod?\nI'm sure he's expecting you.",
+          "arabic": "بانون:\nهل ذهبت لرؤية تونبرود؟\nأنا متأكد أنه بانتظارك.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1005/SY1005.CTD/ct001040.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

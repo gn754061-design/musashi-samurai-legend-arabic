@@ -1,0 +1,73 @@
+{
+  "archive_id": "G000_SY1004_CTD_cdb029e7",
+  "primary_name": "SY1004.CTD",
+  "raw_sha1": "cdb029e7bcf2bfc72b13160f8e260be82ff0b559",
+  "logical_size": 464,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1004,
+      "member_lba": 173663,
+      "record_index": 1,
+      "name": "SY1004.CTD",
+      "abs_lba": 173665,
+      "iso_offset": 355665920,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 464
+    },
+    {
+      "group": "G100",
+      "member_id": 103,
+      "member_lba": 574345,
+      "record_index": 13,
+      "name": "SY1004.CTD",
+      "abs_lba": 574493,
+      "iso_offset": 1176561664,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 464
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001030.ctd",
+      "string_count": 3,
+      "entries": [
+        {
+          "id": "SY1004.CTD:ct001030.ctd:0000",
+          "index": 0,
+          "original": "Rest\nSave\nCancel",
+          "arabic": "استراحة\nحفظ\nإلغاء",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1004/SY1004.CTD/ct001030.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1004.CTD:ct001030.ctd:0001",
+          "index": 1,
+          "original": "Rest\nSave\nView Imagicards\nCancel",
+          "arabic": "استراحة\nحفظ\nعرض البطاقات\nإلغاء",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1004/SY1004.CTD/ct001030.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1004.CTD:ct001030.ctd:0002",
+          "index": 2,
+          "original": "\n  [0x8140][0x8140][0x8140][0x8140]   Musashi's Quarters\n\nWelcome to your new home in Antheum.\n\nReturn here to restore HP and MP, save\nyour progress, and view your card collection.",
+          "arabic": "\nغرفة موساشي\n\nأهلاً بك في منزلك الجديد في أنثيوم.\n\nعُد إلى هنا لاستعادة HP وMP،\nوحفظ تقدمك، وعرض مجموعة بطاقاتك.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1004/SY1004.CTD/ct001030.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

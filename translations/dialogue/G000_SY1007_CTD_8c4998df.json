@@ -1,0 +1,93 @@
+{
+  "archive_id": "G000_SY1007_CTD_8c4998df",
+  "primary_name": "SY1007.CTD",
+  "raw_sha1": "8c4998df965a064890e5255c323c9376ddbd50c2",
+  "logical_size": 592,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1007,
+      "member_lba": 173676,
+      "record_index": 1,
+      "name": "SY1007.CTD",
+      "abs_lba": 173678,
+      "iso_offset": 355692544,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 592
+    },
+    {
+      "group": "G100",
+      "member_id": 106,
+      "member_lba": 575085,
+      "record_index": 9,
+      "name": "SY1007.CTD",
+      "abs_lba": 575303,
+      "iso_offset": 1178220544,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 592
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001060.ctd",
+      "string_count": 5,
+      "entries": [
+        {
+          "id": "SY1007.CTD:ct001060.ctd:0000",
+          "index": 0,
+          "original": "Modena:\nYou want it? I've got it!",
+          "arabic": "مودينا:\nكل ما تريده تجده عندي!",
+          "control_codes": [],
+          "speaker": "Modena",
+          "context": "G000/m1007/SY1007.CTD/ct001060.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1007.CTD:ct001060.ctd:0001",
+          "index": 1,
+          "original": "Modena:\nHow can I help you?",
+          "arabic": "مودينا:\nكيف أساعدك؟",
+          "control_codes": [],
+          "speaker": "Modena",
+          "context": "G000/m1007/SY1007.CTD/ct001060.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1007.CTD:ct001060.ctd:0002",
+          "index": 2,
+          "original": "I'm here to shop.\nI'm here to chat.\nNot sure why I'm here.",
+          "arabic": "جئت للتسوق.\nجئت للدردشة.\nلست متأكداً لماذا جئت.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1007/SY1007.CTD/ct001060.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1007.CTD:ct001060.ctd:0003",
+          "index": 3,
+          "original": "Modena:\nIf I don't have it,\nyou don't need it!",
+          "arabic": "مودينا:\nإن لم يكن عندي،\nفأنت لا تحتاجه!",
+          "control_codes": [],
+          "speaker": "Modena",
+          "context": "G000/m1007/SY1007.CTD/ct001060.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1007.CTD:ct001060.ctd:0004",
+          "index": 4,
+          "original": "Modena:\nHave a productive day!",
+          "arabic": "مودينا:\nأتمنى لك يوماً مثمراً!",
+          "control_codes": [],
+          "speaker": "Modena",
+          "context": "G000/m1007/SY1007.CTD/ct001060.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

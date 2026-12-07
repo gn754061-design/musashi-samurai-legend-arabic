@@ -1,0 +1,412 @@
+[
+  {
+    "archive_id": "G000_SY0001_CTD_e2e560c7",
+    "category": "menus",
+    "file": "menus/G000_SY0001_CTD_e2e560c7.json",
+    "primary_name": "SY0001.CTD",
+    "raw_sha1": "e2e560c7b907b8a8db9f5b297b5624a979187ffb",
+    "disc_copies": 1,
+    "subfile_count": 4,
+    "string_count": 1370
+  },
+  {
+    "archive_id": "G000_SY0902_CTD_57cdf472",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY0902_CTD_57cdf472.json",
+    "primary_name": "SY0902.CTD",
+    "raw_sha1": "57cdf4723851c0adf9a13f65605b801f5f0c3a84",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 117
+  },
+  {
+    "archive_id": "G000_SY0900_CTD_01a6985c",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY0900_CTD_01a6985c.json",
+    "primary_name": "SY0900.CTD",
+    "raw_sha1": "01a6985ca0fda038c73ed66d504930f021c8ff86",
+    "disc_copies": 3,
+    "subfile_count": 2,
+    "string_count": 59
+  },
+  {
+    "archive_id": "G000_SY1000_CTD_4d39da63",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1000_CTD_4d39da63.json",
+    "primary_name": "SY1000.CTD",
+    "raw_sha1": "4d39da63e316e73d8f9d7cdd7f318048abfb084c",
+    "disc_copies": 37,
+    "subfile_count": 1,
+    "string_count": 85
+  },
+  {
+    "archive_id": "G000_SY1001_CTD_587c827e",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1001_CTD_587c827e.json",
+    "primary_name": "SY1001.CTD",
+    "raw_sha1": "587c827e56ca967919ff628da7435beee1823281",
+    "disc_copies": 3,
+    "subfile_count": 1,
+    "string_count": 111
+  },
+  {
+    "archive_id": "G000_SY1002_CTD_f0c1a3be",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1002_CTD_f0c1a3be.json",
+    "primary_name": "SY1002.CTD",
+    "raw_sha1": "f0c1a3bedd93f9ba0b755112cd56c10b5e61cdd6",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 18
+  },
+  {
+    "archive_id": "G000_SY1003_CTD_2e15a30c",
+    "category": "tutorials",
+    "file": "tutorials/G000_SY1003_CTD_2e15a30c.json",
+    "primary_name": "SY1003.CTD",
+    "raw_sha1": "2e15a30caabbd136e6f8ac1b281a6e7ba26ffed6",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 14
+  },
+  {
+    "archive_id": "G000_SY1004_CTD_cdb029e7",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1004_CTD_cdb029e7.json",
+    "primary_name": "SY1004.CTD",
+    "raw_sha1": "cdb029e7bcf2bfc72b13160f8e260be82ff0b559",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 3
+  },
+  {
+    "archive_id": "G000_SY1005_CTD_661f780f",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1005_CTD_661f780f.json",
+    "primary_name": "SY1005.CTD",
+    "raw_sha1": "661f780fc010f211906abdd6839ce16e6227e780",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 19
+  },
+  {
+    "archive_id": "G000_SY1006_CTD_2b6e8f41",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1006_CTD_2b6e8f41.json",
+    "primary_name": "SY1006.CTD",
+    "raw_sha1": "2b6e8f41db20f6827bd705b49a26f67d928d2d3b",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 23
+  },
+  {
+    "archive_id": "G000_SY1007_CTD_8c4998df",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1007_CTD_8c4998df.json",
+    "primary_name": "SY1007.CTD",
+    "raw_sha1": "8c4998df965a064890e5255c323c9376ddbd50c2",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 5
+  },
+  {
+    "archive_id": "G000_SY1008_CTD_1a7cbc07",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1008_CTD_1a7cbc07.json",
+    "primary_name": "SY1008.CTD",
+    "raw_sha1": "1a7cbc0783f065c800faea4cdeea77f4f789b872",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 24
+  },
+  {
+    "archive_id": "G000_SY1009_CTD_cfb49842",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1009_CTD_cfb49842.json",
+    "primary_name": "SY1009.CTD",
+    "raw_sha1": "cfb49842161c12ee1b8234fbca4f3a84b96d90f0",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 28
+  },
+  {
+    "archive_id": "G000_SY1010_CTD_935133c3",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1010_CTD_935133c3.json",
+    "primary_name": "SY1010.CTD",
+    "raw_sha1": "935133c3f2b94d4aa3bfe70ee25fdd032aab8077",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 5
+  },
+  {
+    "archive_id": "G000_SY1011_CTD_b1fec012",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1011_CTD_b1fec012.json",
+    "primary_name": "SY1011.CTD",
+    "raw_sha1": "b1fec012d3cab3e5c9a43eaabec71d362b8a8e87",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 19
+  },
+  {
+    "archive_id": "G000_SY1012_CTD_bb2c5cca",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1012_CTD_bb2c5cca.json",
+    "primary_name": "SY1012.CTD",
+    "raw_sha1": "bb2c5cca6b33854eafe09c3fa4e24491a9c5eaed",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 18
+  },
+  {
+    "archive_id": "G000_SY1013_CTD_6f47063c",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1013_CTD_6f47063c.json",
+    "primary_name": "SY1013.CTD",
+    "raw_sha1": "6f47063cad73c94ccaf11d92a4f6903c8a8aa3ce",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 10
+  },
+  {
+    "archive_id": "G000_SY1014_CTD_685c40ac",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1014_CTD_685c40ac.json",
+    "primary_name": "SY1014.CTD",
+    "raw_sha1": "685c40acc57bb3988bd32d2109b0e2a245633b2d",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 11
+  },
+  {
+    "archive_id": "G000_SY1015_CTD_ff268848",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1015_CTD_ff268848.json",
+    "primary_name": "SY1015.CTD",
+    "raw_sha1": "ff2688485fe63a9a04ffc4e331d1ba6eaf20d707",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 39
+  },
+  {
+    "archive_id": "G000_SY1016_CTD_6769cb78",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1016_CTD_6769cb78.json",
+    "primary_name": "SY1016.CTD",
+    "raw_sha1": "6769cb78402d8bb769e8358e497ce5754f193e09",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 44
+  },
+  {
+    "archive_id": "G000_SY1022_CTD_4e181af4",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1022_CTD_4e181af4.json",
+    "primary_name": "SY1022.CTD",
+    "raw_sha1": "4e181af4c7ffc7ca9a44a2f9f49680d959ebd02f",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 1
+  },
+  {
+    "archive_id": "G000_SY1028_CTD_432e34bf",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1028_CTD_432e34bf.json",
+    "primary_name": "SY1028.CTD",
+    "raw_sha1": "432e34bfc312d46bb812ce630512f12749d9c500",
+    "disc_copies": 3,
+    "subfile_count": 1,
+    "string_count": 58
+  },
+  {
+    "archive_id": "G000_SY1100_CTD_0282396f",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1100_CTD_0282396f.json",
+    "primary_name": "SY1100.CTD",
+    "raw_sha1": "0282396ffd7b0ea3a8fc5a3b9db3870e2e36193a",
+    "disc_copies": 18,
+    "subfile_count": 1,
+    "string_count": 162
+  },
+  {
+    "archive_id": "G000_SY1122_CTD_dd363cc8",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1122_CTD_dd363cc8.json",
+    "primary_name": "SY1122.CTD",
+    "raw_sha1": "dd363cc814f3cfb7b4ead9637d6489b37e5e1f80",
+    "disc_copies": 3,
+    "subfile_count": 1,
+    "string_count": 26
+  },
+  {
+    "archive_id": "G000_SY1200_CTD_1c583e84",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1200_CTD_1c583e84.json",
+    "primary_name": "SY1200.CTD",
+    "raw_sha1": "1c583e844783da0daa08b253c90ca19488edea71",
+    "disc_copies": 16,
+    "subfile_count": 1,
+    "string_count": 211
+  },
+  {
+    "archive_id": "G000_SY1201_CTD_c61c09f1",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1201_CTD_c61c09f1.json",
+    "primary_name": "SY1201.CTD",
+    "raw_sha1": "c61c09f19eec535d9d53a7e7fb64826acdd5b87e",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 2
+  },
+  {
+    "archive_id": "G000_SY1202_CTD_74c4ef4b",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1202_CTD_74c4ef4b.json",
+    "primary_name": "SY1202.CTD",
+    "raw_sha1": "74c4ef4bcf96387021585ca63ab6cedbd5d3080d",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 10
+  },
+  {
+    "archive_id": "G000_SY1210_CTD_6134cacd",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1210_CTD_6134cacd.json",
+    "primary_name": "SY1210.CTD",
+    "raw_sha1": "6134cacdd5afeea83fb1ebbdf5ca2eb24f9ec837",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 3
+  },
+  {
+    "archive_id": "G000_SY1300_CTD_c5ee0176",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1300_CTD_c5ee0176.json",
+    "primary_name": "SY1300.CTD",
+    "raw_sha1": "c5ee01761d6dd6da7a93ee20b0d30a18ca2e62ba",
+    "disc_copies": 9,
+    "subfile_count": 1,
+    "string_count": 251
+  },
+  {
+    "archive_id": "G000_SY1400_CTD_24cc5567",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1400_CTD_24cc5567.json",
+    "primary_name": "SY1400.CTD",
+    "raw_sha1": "24cc55677103ff6d237e788dc4910937f19caf12",
+    "disc_copies": 20,
+    "subfile_count": 1,
+    "string_count": 263
+  },
+  {
+    "archive_id": "G000_SY1401_CTD_1ec7ad45",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1401_CTD_1ec7ad45.json",
+    "primary_name": "SY1401.CTD",
+    "raw_sha1": "1ec7ad45b0aa6b317cd7cd3d6224bc047319da54",
+    "disc_copies": 4,
+    "subfile_count": 1,
+    "string_count": 32
+  },
+  {
+    "archive_id": "G000_SY1500_CTD_77c0d438",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1500_CTD_77c0d438.json",
+    "primary_name": "SY1500.CTD",
+    "raw_sha1": "77c0d4381541b8ce4aeb45a435441f630537408c",
+    "disc_copies": 20,
+    "subfile_count": 1,
+    "string_count": 195
+  },
+  {
+    "archive_id": "G000_SY1600_CTD_c1e9234d",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1600_CTD_c1e9234d.json",
+    "primary_name": "SY1600.CTD",
+    "raw_sha1": "c1e9234da300ca8a09d357fc99c2654bc3377307",
+    "disc_copies": 15,
+    "subfile_count": 1,
+    "string_count": 246
+  },
+  {
+    "archive_id": "G000_SY1611_CTD_7caac0e6",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1611_CTD_7caac0e6.json",
+    "primary_name": "SY1611.CTD",
+    "raw_sha1": "7caac0e647050a5ec5102c74229b4844275a33bb",
+    "disc_copies": 1,
+    "subfile_count": 1,
+    "string_count": 2
+  },
+  {
+    "archive_id": "G000_SY1616_CTD_b69bafa2",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1616_CTD_b69bafa2.json",
+    "primary_name": "SY1616.CTD",
+    "raw_sha1": "b69bafa27ff7072989ebcd40ab4473c909389f35",
+    "disc_copies": 2,
+    "subfile_count": 1,
+    "string_count": 5
+  },
+  {
+    "archive_id": "G000_SY1700_CTD_8748bcd7",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY1700_CTD_8748bcd7.json",
+    "primary_name": "SY1700.CTD",
+    "raw_sha1": "8748bcd7e92698c2a4580fca7e42052f9fb0c463",
+    "disc_copies": 10,
+    "subfile_count": 1,
+    "string_count": 3
+  },
+  {
+    "archive_id": "G000_SY2100_CTD_40b9b213",
+    "category": "tutorials",
+    "file": "tutorials/G000_SY2100_CTD_40b9b213.json",
+    "primary_name": "SY2100.CTD",
+    "raw_sha1": "40b9b21342d7d30eba06336750ff334107f39efa",
+    "disc_copies": 19,
+    "subfile_count": 1,
+    "string_count": 142
+  },
+  {
+    "archive_id": "G000_SY2102_CTD_c406cea4",
+    "category": "dialogue",
+    "file": "dialogue/G000_SY2102_CTD_c406cea4.json",
+    "primary_name": "SY2102.CTD",
+    "raw_sha1": "c406cea4ab6aa8e68d9c081decd6a6756db6dc37",
+    "disc_copies": 3,
+    "subfile_count": 1,
+    "string_count": 8
+  },
+  {
+    "archive_id": "G100_SL00117_CTD_11b9aae2",
+    "category": "dialogue",
+    "file": "dialogue/G100_SL00117_CTD_11b9aae2.json",
+    "primary_name": "SL00117.CTD",
+    "raw_sha1": "11b9aae2ab1501c946ce56a070d7c9f3f1349f6b",
+    "disc_copies": 1,
+    "subfile_count": 2,
+    "string_count": 281
+  },
+  {
+    "archive_id": "G100_SL00125_CTD_68147d8f",
+    "category": "dialogue",
+    "file": "dialogue/G100_SL00125_CTD_68147d8f.json",
+    "primary_name": "SL00125.CTD",
+    "raw_sha1": "68147d8f2ac4c0eda100b62153a6f5c8309eaec3",
+    "disc_copies": 1,
+    "subfile_count": 1,
+    "string_count": 19
+  },
+  {
+    "archive_id": "G106_SL60017_CTD_5c6033f0",
+    "category": "dialogue",
+    "file": "dialogue/G106_SL60017_CTD_5c6033f0.json",
+    "primary_name": "SL60017.CTD",
+    "raw_sha1": "5c6033f05b65ae09e9d5b14258b28e9865c13ac4",
+    "disc_copies": 1,
+    "subfile_count": 4,
+    "string_count": 887
+  }
+]

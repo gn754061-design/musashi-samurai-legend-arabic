@@ -1,0 +1,2668 @@
+{
+  "archive_id": "G000_SY1600_CTD_c1e9234d",
+  "primary_name": "SY1600.CTD",
+  "raw_sha1": "c1e9234da300ca8a09d357fc99c2654bc3377307",
+  "logical_size": 30064,
+  "is_compressed": 0,
+  "sector_count": 15,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1600,
+      "member_lba": 173883,
+      "record_index": 1,
+      "name": "SY1600.CTD",
+      "abs_lba": 173899,
+      "iso_offset": 356145152,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G100",
+      "member_id": 102,
+      "member_lba": 574120,
+      "record_index": 17,
+      "name": "SY1600.CTD",
+      "abs_lba": 574330,
+      "iso_offset": 1176227840,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G100",
+      "member_id": 104,
+      "member_lba": 574496,
+      "record_index": 15,
+      "name": "SY1600.CTD",
+      "abs_lba": 574737,
+      "iso_offset": 1177061376,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G100",
+      "member_id": 112,
+      "member_lba": 576578,
+      "record_index": 20,
+      "name": "SY1600.CTD",
+      "abs_lba": 576832,
+      "iso_offset": 1181351936,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G100",
+      "member_id": 120,
+      "member_lba": 580101,
+      "record_index": 29,
+      "name": "SY1600.CTD",
+      "abs_lba": 580888,
+      "iso_offset": 1189658624,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G100",
+      "member_id": 121,
+      "member_lba": 581126,
+      "record_index": 40,
+      "name": "SY1600.CTD",
+      "abs_lba": 582283,
+      "iso_offset": 1192515584,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G106",
+      "member_id": 2,
+      "member_lba": 775975,
+      "record_index": 46,
+      "name": "SY1600.CTD",
+      "abs_lba": 776863,
+      "iso_offset": 1591015424,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G106",
+      "member_id": 8,
+      "member_lba": 785019,
+      "record_index": 56,
+      "name": "SY1600.CTD",
+      "abs_lba": 785993,
+      "iso_offset": 1609713664,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G106",
+      "member_id": 11,
+      "member_lba": 789009,
+      "record_index": 34,
+      "name": "SY1600.CTD",
+      "abs_lba": 789645,
+      "iso_offset": 1617192960,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G106",
+      "member_id": 13,
+      "member_lba": 791077,
+      "record_index": 28,
+      "name": "SY1600.CTD",
+      "abs_lba": 791826,
+      "iso_offset": 1621659648,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G106",
+      "member_id": 14,
+      "member_lba": 791944,
+      "record_index": 30,
+      "name": "SY1600.CTD",
+      "abs_lba": 792769,
+      "iso_offset": 1623590912,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G106",
+      "member_id": 15,
+      "member_lba": 793178,
+      "record_index": 41,
+      "name": "SY1600.CTD",
+      "abs_lba": 794417,
+      "iso_offset": 1626966016,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G106",
+      "member_id": 16,
+      "member_lba": 794472,
+      "record_index": 72,
+      "name": "SY1600.CTD",
+      "abs_lba": 795667,
+      "iso_offset": 1629526016,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G106",
+      "member_id": 22,
+      "member_lba": 803711,
+      "record_index": 13,
+      "name": "SY1600.CTD",
+      "abs_lba": 804152,
+      "iso_offset": 1646903296,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    },
+    {
+      "group": "G106",
+      "member_id": 23,
+      "member_lba": 804346,
+      "record_index": 48,
+      "name": "SY1600.CTD",
+      "abs_lba": 805592,
+      "iso_offset": 1649852416,
+      "sector_count": 15,
+      "is_compressed": 0,
+      "logical_size": 30064
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct06000.ctd",
+      "string_count": 246,
+      "entries": [
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0000",
+          "index": 0,
+          "original": "Maybe that lever would fit here...\n  Let's give it a try.\n  Nah, that would be too easy.",
+          "arabic": "ربما تناسب تلك الرافعة هذا المكان...\n  لنجرب ذلك.\n  لا، سيكون هذا سهلاً أكثر من اللازم.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0001",
+          "index": 1,
+          "original": "\nThere is no lever.",
+          "arabic": "\nلا توجد رافعة.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0002",
+          "index": 2,
+          "original": "Banon:\nAh, Musashi, our valiant hero! At last\nyou have secured all of the swords!",
+          "arabic": "بانون:\nآه يا موساشي، بطلنا الشجاع! لقد\nجمعت جميع السيوف أخيراً!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0003",
+          "index": 3,
+          "original": "Musashi:\nYeah. Now if I can just get\nthe princess! It's time for\nme to saddle up and head\nfor Gandrake headquarters!",
+          "arabic": "موساشي:\nنعم! لم يبقَ إلا الأميرة!\nحان وقت الاستعداد\nوالتوجه نحو مقر\nغاندريك!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0004",
+          "index": 4,
+          "original": "Banon:\nYes, about that... It's located on an\nisland that is surrounded by a powerful\nbarrier which repels the Anthedon.",
+          "arabic": "بانون:\nنعم، بخصوص ذلك... المقر يقع على\nجزيرة يحيط بها حاجز قوي يصد\nأنثيدون ويمنع اقترابه.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0005",
+          "index": 5,
+          "original": "Musashi:\nSay what!?",
+          "arabic": "موساشي:\nماذا قلت؟!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0006",
+          "index": 6,
+          "original": "Banon:\nHmm, what to do... Surely there's\nsomeone in the village who knows\na way to get to Rampart Isle...",
+          "arabic": "بانون:\nهمم، ما العمل... لا بد أن هناك\nشخصاً في القرية يعرف طريقة\nللوصول إلى جزيرة الحصن...",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0007",
+          "index": 7,
+          "original": "Geldbrenner:\nGood day to you, Musashi! A little\nbirdie told me you have all the swords!\nBe sure to give each one of those\nGandrake goons a smack for me!",
+          "arabic": "غيلدبرينر:\nطاب يومك يا موساشي! سمعت أنك\nجمعت كل السيوف! لا تنسَ أن تلقن\nأتباع غاندريك صفعة نيابة عني!",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0008",
+          "index": 8,
+          "original": "Musashi:\nYou got it! But the problem is,\nthere's a barrier around Rampart\nIsle that keeps the Anthedon out.",
+          "arabic": "موساشي:\nاعتمد عليّ! لكن المشكلة هي وجود\nحاجز حول جزيرة الحصن يمنع\nأنثيدون من الاقتراب.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0009",
+          "index": 9,
+          "original": "Geldbrenner:\nNeed a way there then, hm?\nThat's a tall order... But I'm up to\nit! Leave it to me, the ingenious\ninventing mind of the Mystics!",
+          "arabic": "غيلدبرينر:\nتحتاج طريقة للوصول إذن، هاه؟\nمهمة صعبة... لكني قدّها! دع الأمر\nلي، العقل المبتكر العبقري\nللميستيك!",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0010",
+          "index": 10,
+          "original": "Geldbrenner:\nNeed a way there then, hm?\nThat's a tall order... But we're up\nto it! Leave it to us, the ingenious\ninventing minds of the Mystics!",
+          "arabic": "غيلدبرينر:\nتحتاج طريقة للوصول إذن، هاه؟\nمهمة صعبة... لكننا قدّها! دع الأمر\nلنا، العقول المبتكرة العبقرية\nللميستيك!",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0011",
+          "index": 11,
+          "original": "Sybella:\nProblems are merely\nsolutions in disguise.",
+          "arabic": "سايبيلا:\nالمشكلات ليست سوى\nحلول متنكرة.",
+          "control_codes": [],
+          "speaker": "Sybella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0012",
+          "index": 12,
+          "original": "Musashi:\nSweet! You figured\nout a way already!?",
+          "arabic": "موساشي:\nرائع! هل وجدتما حلاً\nبهذه السرعة؟!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0013",
+          "index": 13,
+          "original": "Geldbrenner:\nWhy, yes! And it didn't\neven strain the cranium!",
+          "arabic": "غيلدبرينر:\nبالطبع! ولم يُجهد ذلك\nعقلي حتى!",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0014",
+          "index": 14,
+          "original": "Geldbrenner:\nIf you'll assist us by gathering [0x819B]\nthings, we can build a suitable device.",
+          "arabic": "غيلدبرينر:\nإن ساعدتنا بجمع [0x819B] من المواد،\nفيمكننا صنع جهاز مناسب.",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0015",
+          "index": 15,
+          "original": "Geldbrenner:\nAh, Musashi! You've\nbrought materials!",
+          "arabic": "غيلدبرينر:\nآه يا موساشي! لقد\nأحضرت المواد!",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0016",
+          "index": 16,
+          "original": "Geldbrenner:\nHmm. We still need [0x819B] more.",
+          "arabic": "غيلدبرينر:\nهمم. ما زلنا نحتاج [0x819B] أخرى.",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0017",
+          "index": 17,
+          "original": "Geldbrenner:\nSplendiferous! This should do it.\nI can hardly wait to get started.",
+          "arabic": "غيلدبرينر:\nمذهل! هذا يكفي تماماً.\nأكاد لا أطيق صبراً للبدء.",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0018",
+          "index": 18,
+          "original": "Geldbrenner:\nOf course, Sybella and I have our\ntheoretical differences. But in times\nof crisis, we pull together and work like\na well-oiled machine. Don't we, Sybbie?",
+          "arabic": "غيلدبرينر:\nطبعاً أنا وسايبيلا نختلف نظرياً،\nلكن وقت الأزمات نتكاتف ونعمل\nبإتقان تام. أليس كذلك يا سايبي؟",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0019",
+          "index": 19,
+          "original": "Sybella:\nThe results are inconclusive.",
+          "arabic": "سايبيلا:\nالنتائج غير حاسمة.",
+          "control_codes": [],
+          "speaker": "Sybella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0020",
+          "index": 20,
+          "original": "Geldbrenner:\nAch, this may take a while. Musashi,\nyou'd better come back tomorrow.",
+          "arabic": "غيلدبرينر:\nآخ، قد يستغرق هذا بعض الوقت.\nالأفضل أن تعود غداً يا موساشي.",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0021",
+          "index": 21,
+          "original": "Geldbrenner:\nMusashi, we've done it! I now present\nour finest creation yet: the [0xF950]jetboard[0xF941]!",
+          "arabic": "غيلدبرينر:\nموساشي، لقد أنجزناه! أقدم لك\nأروع ابتكاراتنا: [0xF950]اللوح النفاث[0xF941]!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0022",
+          "index": 22,
+          "original": "Musashi obtains the [0xF950]jetboard[0xF941].",
+          "arabic": "حصلت على [0xF950]اللوح النفاث[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0023",
+          "index": 23,
+          "original": "Musashi:\nWhoa! This is awesome!",
+          "arabic": "موساشي:\nواو! هذا مدهش!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0024",
+          "index": 24,
+          "original": "Musashi:\nUm... What is it, exactly?\n",
+          "arabic": "موساشي:\nامم... ما هذا بالضبط؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0025",
+          "index": 25,
+          "original": "Sybella:\nIt's a jet-propelled vehicle designed\nto traverse large bodies of water,\nfeaturing the latest advancements\nin waterbug technology.\n",
+          "arabic": "سايبيلا:\nإنها مركبة نفاثة مصممة لعبور\nالمسطحات المائية الواسعة، وتضم\nأحدث ابتكارات تقنية بق الماء.",
+          "control_codes": [],
+          "speaker": "Sybella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0026",
+          "index": 26,
+          "original": "Geldbrenner:\nIt's a jet-propelled vehicle designed\nto traverse large bodies of water,\nfeaturing the latest advancements\nin waterbug technology.",
+          "arabic": "غيلدبرينر:\nإنها مركبة نفاثة مصممة لعبور\nالمسطحات المائية الواسعة، وتضم\nأحدث ابتكارات تقنية بق الماء.",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0027",
+          "index": 27,
+          "original": "Geldbrenner:\nWith integrated nose hair trimmer!",
+          "arabic": "غيلدبرينر:\nمع مشذّب مدمج لشعر الأنف!",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0028",
+          "index": 28,
+          "original": "Musashi:\nWow, I had you guys all wrong. I\ntook you for a couple of crackpots.\nBut this is pure genius! Thanks!",
+          "arabic": "موساشي:\nواو، أخطأت الحكم عليكما تماماً.\nظننتكما مجرد غريبَي أطوار.\nلكن هذا عبقرية خالصة! شكراً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0029",
+          "index": 29,
+          "original": "Musashi:\nWow, I had you all wrong. I took\nyou for a regular crackpot. But\nthis is pure genius! Thanks!",
+          "arabic": "موساشي:\nواو، أخطأت الحكم عليك تماماً.\nظننتك مجرد غريب أطوار.\nلكن هذا عبقرية خالصة! شكراً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0030",
+          "index": 30,
+          "original": "Geldbrenner:\nAll in a day's work. What matters\nis that the princess returns safely.",
+          "arabic": "غيلدبرينر:\nهذا واجبنا. المهم أن تعود\nالأميرة سالمة.",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0031",
+          "index": 31,
+          "original": "Sybella:\nWe anticipate positive results.",
+          "arabic": "سايبيلا:\nنتوقع نتائج إيجابية.",
+          "control_codes": [],
+          "speaker": "Sybella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0032",
+          "index": 32,
+          "original": "Musashi:\nAnd that's what you'll get from me!",
+          "arabic": "موساشي:\nوهذا بالضبط ما سأحققه!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0033",
+          "index": 33,
+          "original": "Banon:\nHello, Musashi! I see Geldbrenner\ncrafted something to assist you. A\nsplendid way to get to Rampart Isle!",
+          "arabic": "بانون:\nمرحباً يا موساشي! أرى أن غيلدبرينر\nصنع شيئاً لمساعدتك. وسيلة رائعة\nللوصول إلى جزيرة الحصن!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0034",
+          "index": 34,
+          "original": "Banon:\nAt long last, your moment of\ndestiny awaits! May victory\nbe yours, valiant one!\n",
+          "arabic": "بانون:\nأخيراً حانت لحظة مصيرك!\nفليكن النصر حليفك\nأيها الشجاع!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0035",
+          "index": 35,
+          "original": "Musashi:\nThanks for the warm welcome, Prez!",
+          "arabic": "موساشي:\nشكراً على الترحيب الحار يا رئيس!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0036",
+          "index": 36,
+          "original": "Gandrake:\nCongratulations on making it this far.",
+          "arabic": "غاندريك:\nتهانيّ على وصولك إلى هنا.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0037",
+          "index": 37,
+          "original": "Musashi:\nI've come for the princess.",
+          "arabic": "موساشي:\nجئت لأستعيد الأميرة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0038",
+          "index": 38,
+          "original": "Glogg:\nFat chance.",
+          "arabic": "غلوغ:\nفي أحلامك.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0039",
+          "index": 39,
+          "original": "Shiraz:\nHa.",
+          "arabic": "شيراز:\nها.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0040",
+          "index": 40,
+          "original": "Rothschild:\nYou have no idea what's going on,\ndo you? Your ignorance astounds.",
+          "arabic": "روتشيلد:\nلا تملك أدنى فكرة عما يجري،\nأليس كذلك؟ جهلك يثير الدهشة.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0041",
+          "index": 41,
+          "original": "Musashi:\nLaugh it up while you can.\nYou don't have long!",
+          "arabic": "موساشي:\nاضحكوا ما دمتم قادرين.\nفوقتكم قارب النفاد!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0042",
+          "index": 42,
+          "original": "Glogg:\nJingoes! The \"Swooping\nSwallow,\" that was!",
+          "arabic": "غلوغ:\nيا إلهي! كانت تلك تقنية\n\"السنونو المنقض\"!",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0043",
+          "index": 43,
+          "original": "Rothschild:\nA perfect display of form and style.",
+          "arabic": "روتشيلد:\nعرض مثالي للأسلوب والإتقان.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0044",
+          "index": 44,
+          "original": "Riesling:\nOooh! What's that?",
+          "arabic": "ريسلينغ:\nأوه! ما هذا؟",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0045",
+          "index": 45,
+          "original": "Malbec:\nThis is my prototype\nInstacarcerator AK4D7.",
+          "arabic": "مالبيك:\nهذا نموذجي الأولي:\nالسجن الفوري AK4D7.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0046",
+          "index": 46,
+          "original": "Malbec:\nIt works like their escape capsules,\nwith one key difference: anyone\nleft inside these capsules will die.",
+          "arabic": "مالبيك:\nيعمل مثل كبسولات الهروب لديهم،\nمع فرق جوهري واحد: كل من يُترك\nداخل هذه الكبسولات سيموت.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0047",
+          "index": 47,
+          "original": "Riesling:\nThe kid crumpled like\na cheap paper bag.",
+          "arabic": "ريسلينغ:\nتهاوى الفتى مثل\nكيس ورقي رخيص.",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0048",
+          "index": 48,
+          "original": "Shiraz:\nHe is no match for our president.",
+          "arabic": "شيراز:\nإنه لا يضاهي رئيسنا أبداً.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0049",
+          "index": 49,
+          "original": "Gandrake:\nTake Mycella to the Archnebulus. We\nwill release the fortress and finish this.\n",
+          "arabic": "غاندريك:\nخذوا ميسيلا إلى أركنيبولوس.\nسنطلق القلعة وننهي هذا الأمر.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0050",
+          "index": 50,
+          "original": "Glogg:\nRight!",
+          "arabic": "غلوغ:\nحاضر!",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0051",
+          "index": 51,
+          "original": "Malbec:\nYes, Mr. Gandrake. It may\ntake her some time to extract\nenough energy, though.\n",
+          "arabic": "مالبيك:\nنعم يا سيد غاندريك. لكن قد\nيستغرق الأمر بعض الوقت\nلتستخلص طاقة كافية.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0052",
+          "index": 52,
+          "original": "Gandrake:\nThat won't be a problem.\nPrepare your divisions.\nImmediately!",
+          "arabic": "غاندريك:\nلا مشكلة في ذلك.\nجهزوا فرقكم.\nفوراً!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0053",
+          "index": 53,
+          "original": "YES, SIR!!",
+          "arabic": "أمرك يا سيدي!!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0054",
+          "index": 54,
+          "original": "Gandrake:\nIt was a pleasure meeting you.\nCome after me if you like. Why,\nI'll be disappointed if you don't.\n",
+          "arabic": "غاندريك:\nسعدت بلقائك.\nالحق بي إن شئت.\nبل سيخيب ظني إن لم تفعل.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0055",
+          "index": 55,
+          "original": "Musashi:\nThat son of a... Hold on\ntill I get there, Mycella.\nMusashi's on the move!\n",
+          "arabic": "موساشي:\nأيها الوغد... تماسكي حتى\nأصل إليك يا ميسيلا. موساشي\nفي طريقه إليك!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0056",
+          "index": 56,
+          "original": "Shiraz:\nI thought it might come to this.\nAs head of intelligence, I deal\nwith those who defy Gandrake.\n",
+          "arabic": "شيراز:\nتوقعت أن يصل الأمر إلى هنا.\nبصفتي رئيس الاستخبارات، أتعامل\nمع كل من يتحدى غاندريك.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0057",
+          "index": 57,
+          "original": "Shiraz:\nI kill any and all who stand in his way...\neven colleagues when necessary.\n",
+          "arabic": "شيراز:\nأقتل كل من يقف في طريقه...\nحتى الزملاء عند الضرورة.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0058",
+          "index": 58,
+          "original": "Musashi:\nYou actually enjoy it, you\nsadistic, soulless, subhuman--\n",
+          "arabic": "موساشي:\nأنت تستمتع بهذا فعلاً، أيها\nالسادي عديم الرحمة والضمير--",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0059",
+          "index": 59,
+          "original": "Shiraz:\nThank you. You're too kind.\n",
+          "arabic": "شيراز:\nشكراً لك. هذا لطف كبير منك.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0060",
+          "index": 60,
+          "original": "Shiraz:\nYes, I've no qualms about\ndevouring you. The calcium is\ngood for my nails and tail.",
+          "arabic": "شيراز:\nنعم، لا مانع لدي من التهامك.\nفالكالسيوم مفيد لمخالبي وذيلي.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0061",
+          "index": 61,
+          "original": "Shiraz:\nAre you ready? I'm famished!\nI think you'll hit the spot.",
+          "arabic": "شيراز:\nهل أنت مستعد؟ أنا جائع جداً!\nأظنك ستكون وجبة شهية.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0062",
+          "index": 62,
+          "original": "Malbec:\nHonestly, I do wish you'd spare me\nthe trouble. I'm head of development\nand don't have time for babysitting.\n",
+          "arabic": "مالبيك:\nبصراحة، تمنيت لو أعفيتني من هذا\nالعناء. أنا رئيس التطوير وليس\nلدي وقت لمجالسة الأطفال.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0063",
+          "index": 63,
+          "original": "Musashi:\nWhy don't you just toddle home, then?",
+          "arabic": "موساشي:\nلمَ لا تعود إلى بيتك إذن؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0064",
+          "index": 64,
+          "original": "Malbec:\nI've been given very specific instructions.\nSo I suppose I must entertain you a bit.\n",
+          "arabic": "مالبيك:\nلدي تعليمات محددة جداً.\nلذا أظن أن عليّ تسليتك قليلاً.",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0065",
+          "index": 65,
+          "original": "Malbec:\nReady, girls? It's playtime!\n",
+          "arabic": "مالبيك:\nمستعدات؟ وقت اللعب!\n",
+          "control_codes": [],
+          "speaker": "Malbec",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0066",
+          "index": 66,
+          "original": "Glogg:\nWell, look what the cat dragged in.\n",
+          "arabic": "غلوغ:\nانظروا من جرّت قدماه إلى هنا.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0067",
+          "index": 67,
+          "original": "Riesling:\nWe have a cat?\n",
+          "arabic": "ريسلينغ:\nألدينا قطة؟",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0068",
+          "index": 68,
+          "original": "Musashi:\nNo way am I losing to you two!",
+          "arabic": "موساشي:\nمستحيل أن أخسر أمامكما!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0069",
+          "index": 69,
+          "original": "Glogg:\nYou're a feisty bloke, aren't ya?",
+          "arabic": "غلوغ:\nأنت فتى مشاكس، أليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0070",
+          "index": 70,
+          "original": "Riesling:\nYeah! You're a...what he said!",
+          "arabic": "ريسلينغ:\nنعم! أنت... تماماً كما قال!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0071",
+          "index": 71,
+          "original": "Glogg:\nListen, don't get the idea we're\npaired up because we like each other.",
+          "arabic": "غلوغ:\nاسمع، لا تظن أننا نعمل معاً\nلأننا نطيق بعضنا بعضاً.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0072",
+          "index": 72,
+          "original": "Glogg:\nHe's obviously denser\nthan a nugget of nebulite!",
+          "arabic": "غلوغ:\nفهو أغبى وأثقل فهماً\nمن قطعة نيبولايت!",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0073",
+          "index": 73,
+          "original": "Glogg:\nFrankly, I can't stand the sight of\nhim. Why, if I had my way, I'd wipe the\nidiot grin off his mug. Permanently. ",
+          "arabic": "غلوغ:\nبصراحة، لا أطيق حتى النظر إليه.\nولو كان الأمر بيدي، لمحوت تلك\nالابتسامة البلهاء عن وجهه للأبد.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0074",
+          "index": 74,
+          "original": "Glogg:\nBut as a team we've never\nlost, and I doubt we ever will.",
+          "arabic": "غلوغ:\nلكننا كفريق لم نخسر يوماً،\nوأشك أننا سنخسر أبداً.",
+          "control_codes": [],
+          "speaker": "Glogg",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0075",
+          "index": 75,
+          "original": "Riesling:\nHey, look who's talkin'! That's like\nthe pot callin' the kettle back!",
+          "arabic": "ريسلينغ:\nهاي، اسمع من يتكلم!\nالجمل لا يرى عوج رقبته!",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0076",
+          "index": 76,
+          "original": "Riesling:\nBut you're right about\nthe \"us not losing\" part.\n\n",
+          "arabic": "ريسلينغ:\nلكنك محق في جزء\n\"أننا لا نخسر أبداً\".",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0077",
+          "index": 77,
+          "original": "Riesling:\nOkay, Musashi! We're gonna\nkill you so dead, you'll wish\nyou were never born alive!\n",
+          "arabic": "ريسلينغ:\nحسناً موساشي! سنسحقك\nحتى تتمنى لو لم\nتولد أصلاً!\n",
+          "control_codes": [],
+          "speaker": "Riesling",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0078",
+          "index": 78,
+          "original": "Musashi:\nPrincess!",
+          "arabic": "موساشي:\nالأميرة!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0079",
+          "index": 79,
+          "original": "Musashi:\nHang on. I'll get you out!\n",
+          "arabic": "موساشي:\nتماسكي. سأخرجك من هنا!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0080",
+          "index": 80,
+          "original": "Rothschild:\nI see you made it past the buffoons.",
+          "arabic": "روتشيلد:\nأرى أنك تجاوزت أولئك الحمقى.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0081",
+          "index": 81,
+          "original": "Musashi:\nI'm warning you! Outta my way!",
+          "arabic": "موساشي:\nأحذرك! ابتعد عن طريقي!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0082",
+          "index": 82,
+          "original": "Rothschild:\nHoping to save the princess, are we?",
+          "arabic": "روتشيلد:\nتأمل في إنقاذ الأميرة، أليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0083",
+          "index": 83,
+          "original": "Rothschild:\nIf so, I believe we can arrange\nan equitable exchange.",
+          "arabic": "روتشيلد:\nإن كان الأمر كذلك، أعتقد أننا\nنستطيع عقد صفقة عادلة.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0084",
+          "index": 84,
+          "original": "Musashi:\nA what?",
+          "arabic": "موساشي:\nعقد ماذا؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0085",
+          "index": 85,
+          "original": "Rothschild:\nGive me the five swords and\nI will release the princess.",
+          "arabic": "روتشيلد:\nأعطني السيوف الخمسة\nوسأطلق سراح الأميرة.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0086",
+          "index": 86,
+          "original": "Rothschild:\nNow that sounds like a\nfair trade, doesn't it?\n",
+          "arabic": "روتشيلد:\nتبدو صفقة منصفة،\nأليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0087",
+          "index": 87,
+          "original": "Musashi:\nHmm.",
+          "arabic": "موساشي:\nهمم.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0088",
+          "index": 88,
+          "original": "Musashi:\nSo the deal is, you get the\nswords and I get the girl.",
+          "arabic": "موساشي:\nإذن الصفقة أن تأخذ أنت\nالسيوف وآخذ أنا الفتاة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0089",
+          "index": 89,
+          "original": "Rothschild:\nOr, better yet... We join forces.\nHow does that sound? ",
+          "arabic": "روتشيلد:\nأو الأفضل من ذلك... لنتحالف.\nما رأيك بهذا العرض؟",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0090",
+          "index": 90,
+          "original": "Rothschild:\nTogether, we could\noverthrow Gandrake.",
+          "arabic": "روتشيلد:\nمعاً يمكننا الإطاحة\nبغاندريك.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0091",
+          "index": 91,
+          "original": "Rothschild:\nYou stand no chance against\nhim alone. Neither do I.",
+          "arabic": "روتشيلد:\nلا فرصة لك ضده وحدك.\nولا لي أيضاً.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0092",
+          "index": 92,
+          "original": "Rothschild:\nBut with two of us--and the\nswords--victory is within reach.",
+          "arabic": "روتشيلد:\nلكن باثنينا - ومع السيوف -\nسيكون النصر في متناول اليد.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0093",
+          "index": 93,
+          "original": "Rothschild:\nYou can rescue the girl at your\nleisure when we're through.\n",
+          "arabic": "روتشيلد:\nويمكنك إنقاذ الفتاة على مهلك\nبعد أن ننتهي.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0094",
+          "index": 94,
+          "original": "Musashi:\nTwo against one? What a wuss.\n",
+          "arabic": "موساشي:\nاثنان ضد واحد؟ يا لك من جبان.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0095",
+          "index": 95,
+          "original": "Rothschild:\nI prefer the term \"strategist.\"",
+          "arabic": "روتشيلد:\nأفضل مصطلح \"خبير استراتيجي\".",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0096",
+          "index": 96,
+          "original": "Rothschild:\nRising through the ranks here requires\nan appreciation for certain...tactics.",
+          "arabic": "روتشيلد:\nالصعود في المناصب هنا يتطلب\nتقديراً لبعض... الأساليب الخاصة.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0097",
+          "index": 97,
+          "original": "Musashi:\nAnd makes backstabbing a breeze.",
+          "arabic": "موساشي:\nويجعل الطعن في الظهر سهلاً جداً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0098",
+          "index": 98,
+          "original": "Rothschild:\nBackstabbing? I'm\nalready next in line.",
+          "arabic": "روتشيلد:\nطعن في الظهر؟ أنا\nالتالي في القيادة.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0099",
+          "index": 99,
+          "original": "Rothschild:\nI'm simply expediting the\ninevitable. Perfectly reasonable.",
+          "arabic": "روتشيلد:\nأنا فقط أُعجّل بما هو حتمي.\nأمر منطقي تماماً.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0100",
+          "index": 100,
+          "original": "Rothschild:\nNow, I'll ask you once\nmore. Will you join me?",
+          "arabic": "روتشيلد:\nسأسألك مرة أخيرة.\nهل ستنضم إليّ؟",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0101",
+          "index": 101,
+          "original": "Musashi:\nNo, but I will kick your butt!",
+          "arabic": "موساشي:\nلا، لكني سألقنك علقة ساخنة!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0102",
+          "index": 102,
+          "original": "Musashi:\nCowards like you need\nto be taught a lesson!",
+          "arabic": "موساشي:\nالجبناء أمثالك يحتاجون\nإلى درس قاسٍ!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0103",
+          "index": 103,
+          "original": "Musashi:\nAnd I'm the guy to teach it!",
+          "arabic": "موساشي:\nوأنا من سيلقنك إياه!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0104",
+          "index": 104,
+          "original": "Rothschild:\nIt seems I overestimated\nyou. What a pity.",
+          "arabic": "روتشيلد:\nيبدو أنني بالغت في تقديرك.\nيا للأسف.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0105",
+          "index": 105,
+          "original": "Rothschild:\nClearly, you fail to recognize the\npotential of this opportunity. So be\nit! But, before you die, know this:",
+          "arabic": "روتشيلد:\nواضح أنك عاجز عن إدراك قيمة\nهذه الفرصة. فليكن! لكن قبل أن\nتموت، اعلم هذا:",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0106",
+          "index": 106,
+          "original": "Rothschild:\nMycella is infusing the Archnebulus\nwith her magic even as we speak!",
+          "arabic": "روتشيلد:\nميسيلا تضخ سحرها في أركنيبولوس\nفي هذه اللحظة بالذات!",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0107",
+          "index": 107,
+          "original": "Rothschild:\nGenerating enough energy to\nlaunch our fortress into the skies!\nHer powers are astonishing.",
+          "arabic": "روتشيلد:\nتولّد طاقة تكفي لإطلاق قلعتنا\nإلى السماء!\nقواها مذهلة بحق.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0108",
+          "index": 108,
+          "original": "Rothschild:\nYour little princess will serve\nus well after you're gone.",
+          "arabic": "روتشيلد:\nأميرتك الصغيرة ستخدمنا جيداً\nبعد رحيلك.",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0109",
+          "index": 109,
+          "original": "Musashi:\nThat's it! Break out your\nbooks. School's in session!",
+          "arabic": "موساشي:\nطفح الكيل! أخرج دفاترك.\nفقد بدأت الحصة!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0110",
+          "index": 110,
+          "original": "Rothschild:\nYou just don't understand. I will have\nthe swords, one way or the other!",
+          "arabic": "روتشيلد:\nأنت لا تفهم ببساطة. سأحصل على\nالسيوف، بطريقة أو بأخرى!",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0111",
+          "index": 111,
+          "original": "Mycella:\nOh, it's you!\n",
+          "arabic": "ميسيلا:\nأوه، هذا أنت!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0112",
+          "index": 112,
+          "original": "Musashi:\nSorry I took so long, Princess.\nLet's get you out of here.",
+          "arabic": "موساشي:\nآسف لتأخري أيتها الأميرة.\nلنخرجك من هنا.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0113",
+          "index": 113,
+          "original": "Musashi:\nAre you all right?\n",
+          "arabic": "موساشي:\nهل أنت بخير؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0114",
+          "index": 114,
+          "original": "Mycella:\nI'm fine. I guess this is the third\ntime you've had to carry me.",
+          "arabic": "ميسيلا:\nأنا بخير. أظنها المرة الثالثة\nالتي تضطر فيها إلى حملي.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0115",
+          "index": 115,
+          "original": "Musashi:\nYeah, I should start\ncharging by the pound.",
+          "arabic": "موساشي:\nنعم، عليّ تقاضي أجر\nعلى كل كيلوغرام.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0116",
+          "index": 116,
+          "original": "Mycella:\nYou're terrible.",
+          "arabic": "ميسيلا:\nأنت فظيع.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0117",
+          "index": 117,
+          "original": "Musashi:\nJust trying to make a living!\nSorry, couldn't resist.",
+          "arabic": "موساشي:\nأحاول كسب رزقي فحسب!\nآسف، لم أقاوم المزحة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0118",
+          "index": 118,
+          "original": "Musashi:\nThink you can stand?\n",
+          "arabic": "موساشي:\nأتستطيعين الوقوف؟\n",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0119",
+          "index": 119,
+          "original": "Mycella:\nI think so.",
+          "arabic": "ميسيلا:\nأظن ذلك.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0120",
+          "index": 120,
+          "original": "Mycella:\nI'm sorry. Would you mind\ncarrying me just a little longer?",
+          "arabic": "ميسيلا:\nآسفة. هل تمانع في حملي\nلوقت أطول قليلاً؟",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0121",
+          "index": 121,
+          "original": "Musashi:\nNaw, I love a good workout.",
+          "arabic": "موساشي:\nأبداً، أنا أعشق التمرين الجيد.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0122",
+          "index": 122,
+          "original": "Mycella:\nThanks.",
+          "arabic": "ميسيلا:\nشكراً.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0123",
+          "index": 123,
+          "original": "Mycella:\nTrapped in there, not knowing when\nhelp would arrive, I was so frightened!",
+          "arabic": "ميسيلا:\nكنت محتجزة هناك لا أعلم متى\nستصل النجدة، وكنت خائفة جداً!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0124",
+          "index": 124,
+          "original": "Mycella:\nBut I always believed\nyou'd come for me.",
+          "arabic": "ميسيلا:\nلكنني آمنت دائماً أنك\nستأتي من أجلي.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0125",
+          "index": 125,
+          "original": "Mycella:\nAnd here you are! I'm so happy!",
+          "arabic": "ميسيلا:\nوها أنت هنا! أنا سعيدة جداً!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0126",
+          "index": 126,
+          "original": "Mycella:\nUm, I have a favor to ask.\n",
+          "arabic": "ميسيلا:\nامم، لدي طلب صغير.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0127",
+          "index": 127,
+          "original": "Musashi:\nSure, name it.",
+          "arabic": "موساشي:\nبالطبع، تفضلي.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0128",
+          "index": 128,
+          "original": "Mycella:\nPromise me you'll make\nit. Gandrake's powers\nare truly terrifying.",
+          "arabic": "ميسيلا:\nعدني أنك ستنجو. قوى\nغاندريك مرعبة حقاً.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0129",
+          "index": 129,
+          "original": "Musashi:\nYeah, I know. Okay, no dying.\nI promise! We'll both get back\nto Antheum in one piece.",
+          "arabic": "موساشي:\nنعم، أعلم. حسناً، لن أموت.\nأعدك! سنعود كلانا إلى\nأنثيوم سالمَين.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0130",
+          "index": 130,
+          "original": "Mycella:\nGreat!",
+          "arabic": "ميسيلا:\nرائع!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0131",
+          "index": 131,
+          "original": "Mycella:\nI will now cast a spell to\nensure your victory! Um,\nyou'd better close your eyes.",
+          "arabic": "ميسيلا:\nسألقي الآن تعويذة تضمن\nانتصارك! امم، الأفضل أن\nتغمض عينيك.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0132",
+          "index": 132,
+          "original": "Musashi:\nSure. Let 'er rip!",
+          "arabic": "موساشي:\nحسناً. تفضلي!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0133",
+          "index": 133,
+          "original": "Musashi:\nHey! What was that!?",
+          "arabic": "موساشي:\nهاي! ما كان ذلك؟!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0134",
+          "index": 134,
+          "original": "Mycella:\nOh, that was the spell\nof certain victory.",
+          "arabic": "ميسيلا:\nأوه، كانت تلك تعويذة\nالنصر الأكيد.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0135",
+          "index": 135,
+          "original": "Musashi:\nYou sure?",
+          "arabic": "موساشي:\nهل أنت متأكدة؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0136",
+          "index": 136,
+          "original": "Mycella:\nAbsolutely.",
+          "arabic": "ميسيلا:\nبكل تأكيد.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0137",
+          "index": 137,
+          "original": "Rothschild:\nInsolent whelp! Think\nyou've outwitted me?",
+          "arabic": "روتشيلد:\nأيها الجرو الوقح! أتظن\nأنك تفوقت عليّ دهاءً؟",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0138",
+          "index": 138,
+          "original": "Rothschild:\nI think not!",
+          "arabic": "روتشيلد:\nلا أظن ذلك!",
+          "control_codes": [],
+          "speaker": "Rothschild",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0139",
+          "index": 139,
+          "original": "Gandrake:\nYou're late, Musashi.",
+          "arabic": "غاندريك:\nلقد تأخرت يا موساشي.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0140",
+          "index": 140,
+          "original": "Musashi:\nAw, you missed me.",
+          "arabic": "موساشي:\nآه، اشتقت إليّ إذن.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0141",
+          "index": 141,
+          "original": "Gandrake:\nNever in my wildest dreams did\nI think we'd ever repeat those\nwords. Fate is strange indeed.",
+          "arabic": "غاندريك:\nلم أتخيل في أعجب أحلامي أننا\nسنكرر هذه الكلمات مجدداً.\nالقدر غريب حقاً.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0142",
+          "index": 142,
+          "original": "Musashi:\nYou lost me.",
+          "arabic": "موساشي:\nلم أفهم قصدك.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0143",
+          "index": 143,
+          "original": "Gandrake:\nShall I spell it out for you? We are\nfrom the same world, you and I.",
+          "arabic": "غاندريك:\nأأشرحها لك بوضوح؟ نحن من\nالعالم نفسه، أنا وأنت.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0144",
+          "index": 144,
+          "original": "Gandrake:\nI was a samurai named Ganryu.",
+          "arabic": "غاندريك:\nكنت ساموراي يُدعى غانريو.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0145",
+          "index": 145,
+          "original": "Gandrake:\nOur destinies are bound together,\nthough you seem unaware of it.",
+          "arabic": "غاندريك:\nمصيرانا مرتبطان معاً،\nوإن كنت تبدو غافلاً عن ذلك.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0146",
+          "index": 146,
+          "original": "Musashi:\nWait, I remember that name!\nIt was once an honorable one.",
+          "arabic": "موساشي:\nمهلاً، أتذكر هذا الاسم!\nكان يوماً اسماً مشرفاً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0147",
+          "index": 147,
+          "original": "Gandrake:\nDo you wish to go\nhome again, Musashi?",
+          "arabic": "غاندريك:\nهل تود العودة لوطنك\nمجدداً يا موساشي؟",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0148",
+          "index": 148,
+          "original": "Musashi:\nWell, yeah...",
+          "arabic": "موساشي:\nحسناً، نعم...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0149",
+          "index": 149,
+          "original": "Gandrake:\nI once did too! But after a fateful\nencounter with the Archnebulus, all\nbecame clear. I knew what had to be done!",
+          "arabic": "غاندريك:\nأنا أيضاً رغبت بذلك يوماً! لكن\nبعد لقائي المصيري بأركنيبولوس،\nاتضح كل شيء وعلمت ما يجب فعله!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0150",
+          "index": 150,
+          "original": "Musashi:\nWhich was?",
+          "arabic": "موساشي:\nوما هو؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0151",
+          "index": 151,
+          "original": "Gandrake:\nNebulite makes this world go\nround, and every chunk of it\ntraces back to the Archnebulus.",
+          "arabic": "غاندريك:\nالنيبولايت هو ما يحرك هذا\nالعالم، وكل قطعة منه يعود\nأصلها إلى أركنيبولوس.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0152",
+          "index": 152,
+          "original": "Gandrake:\nWith my innovative nebulium engine,\nI built this company up from nothing!",
+          "arabic": "غاندريك:\nبمحرك النيبوليوم الذي ابتكرته،\nبنيت هذه الشركة من العدم!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0153",
+          "index": 153,
+          "original": "Gandrake:\nWe needed power, to make\nthis world a better place.",
+          "arabic": "غاندريك:\nكنا نحتاج القوة لنجعل هذا\nالعالم مكاناً أفضل.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0154",
+          "index": 154,
+          "original": "Musashi:\nOh, please. Spare me\nthe sales pitch!",
+          "arabic": "موساشي:\nأرجوك، وفّر عليّ\nخطابك الدعائي!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0155",
+          "index": 155,
+          "original": "Gandrake:\nIt was all thanks to him,\nthe Archnebulus.",
+          "arabic": "غاندريك:\nكان كل ذلك بفضله هو،\nأركنيبولوس.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0156",
+          "index": 156,
+          "original": "Musashi:\nExcuse me?",
+          "arabic": "موساشي:\nعفواً؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0157",
+          "index": 157,
+          "original": "Gandrake:\nYes. The Archnebulus has a mind of\nhis own. But you'd never understand.",
+          "arabic": "غاندريك:\nنعم. لأركنيبولوس عقل مستقل.\nلكنك لن تفهم ذلك أبداً.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0158",
+          "index": 158,
+          "original": "Musashi:\nI knew you were nuts, but...talking\nrocks!? Do they sing and dance too?",
+          "arabic": "موساشي:\nعلمت أنك مجنون، لكن... صخور\nمتكلمة؟! هل تغني وترقص أيضاً؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0159",
+          "index": 159,
+          "original": "Gandrake:\nPredictable. You see, the Archnebulus\nis a higher form of life, with an\nintellect vastly superior to our own.",
+          "arabic": "غاندريك:\nرد متوقع. أركنيبولوس شكل أرقى\nمن الحياة، يتمتع بذكاء يفوق\nذكاءنا بمراحل شاسعة.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0160",
+          "index": 160,
+          "original": "Gandrake:\nIn time, our wills merged. A\nunion of souls, as it were. And\nnow we think and act as one.",
+          "arabic": "غاندريك:\nمع الوقت اندمجت إرادتانا. اتحاد\nأرواح إن صح التعبير. والآن\nنفكر ونعمل ككيان واحد.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0161",
+          "index": 161,
+          "original": "Gandrake:\nWith Mycella and the swords in\nour grasp, we want for nothing.",
+          "arabic": "غاندريك:\nومع ميسيلا والسيوف في قبضتنا،\nلم يعد ينقصنا شيء.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0162",
+          "index": 162,
+          "original": "Gandrake:\nWe now form a single entity,\nevolving ever closer to omnipotence:\none life to rule all others!\n",
+          "arabic": "غاندريك:\nنحن الآن كيان واحد يرتقي نحو\nالقدرة المطلقة: حياة واحدة\nتحكم سائر الحيوات!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0163",
+          "index": 163,
+          "original": "Musashi:\nI'm sure you make a lovely couple,\nbut think of the children...",
+          "arabic": "موساشي:\nواثق أنكما ثنائي جميل،\nلكن فكر بالأطفال...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0164",
+          "index": 164,
+          "original": "Gandrake:\nWe will purge the\nworld of its impurity!",
+          "arabic": "غاندريك:\nسنطهر هذا العالم\nمن دنسه!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0165",
+          "index": 165,
+          "original": "Gandrake:\nIt shall be built anew through our newfound\npower! Of course, we may require\nfurther assistance from your Mystics...",
+          "arabic": "غاندريك:\nسيُبنى من جديد بقوتنا الجديدة!\nوبالطبع، قد نحتاج مزيداً من\nمساعدة شعبك الميستيك...",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0166",
+          "index": 166,
+          "original": "Musashi:\nHa! Who would even\nthink of helping you!?",
+          "arabic": "موساشي:\nها! ومن قد يفكر\nبمساعدتك أصلاً؟!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0167",
+          "index": 167,
+          "original": "Gandrake:\nWe will do the\nthinking for everyone!",
+          "arabic": "غاندريك:\nسنتولى نحن التفكير\nنيابة عن الجميع!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0168",
+          "index": 168,
+          "original": "Gandrake:\nWe shall liberate them from\nthe burden of autonomy!\nAnd the ungrateful will die.",
+          "arabic": "غاندريك:\nسنحررهم من عبء\nالاستقلالية! أما الجاحدون\nفسيموتون.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0169",
+          "index": 169,
+          "original": "Musashi:\nI'd be grateful just\nto be rid of you!",
+          "arabic": "موساشي:\nسأكون ممتناً فقط\nحين أتخلص منك!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0170",
+          "index": 170,
+          "original": "Gandrake:\nEnough! Your fate is sealed.",
+          "arabic": "غاندريك:\nكفى! لقد حُسم مصيرك.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0171",
+          "index": 171,
+          "original": "Gandrake:\nFeel the wrath of the Archnebulus!\n",
+          "arabic": "غاندريك:\nذُق غضب أركنيبولوس!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0172",
+          "index": 172,
+          "original": "Gandrake:\nThis may prove amusing!",
+          "arabic": "غاندريك:\nقد يكون هذا مسلياً!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0173",
+          "index": 173,
+          "original": "Musashi:\nNot good.",
+          "arabic": "موساشي:\nهذا ليس جيداً.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0174",
+          "index": 174,
+          "original": "Mycella:\nMusashi! I'll help you!",
+          "arabic": "ميسيلا:\nموساشي! سأساعدك!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0175",
+          "index": 175,
+          "original": "Mycella:\nI can heal you if you stay close.",
+          "arabic": "ميسيلا:\nيمكنني علاجك إن بقيت قريباً.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0176",
+          "index": 176,
+          "original": "Musashi:\nCool! How about I carry you?",
+          "arabic": "موساشي:\nرائع! ما رأيك أن أحملك؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0177",
+          "index": 177,
+          "original": "Mycella:\nThat should work! Just keep me in\nyour arms and I'll heal you as long as I\ncan. But I will need to rest eventually.",
+          "arabic": "ميسيلا:\nسينجح ذلك! أبقني بين ذراعيك\nوسأعالجك ما استطعت.\nلكنني سأحتاج للراحة لاحقاً.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0178",
+          "index": 178,
+          "original": "Mycella:\nHang in there, Musashi!\n",
+          "arabic": "ميسيلا:\nاصمد يا موساشي!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0179",
+          "index": 179,
+          "original": "Gandrake:\nMeddlesome wench!\n",
+          "arabic": "غاندريك:\nأيتها المتطفلة الحمقاء!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0180",
+          "index": 180,
+          "original": "Mycella:\nAaaa!!",
+          "arabic": "ميسيلا:\nآاااا!!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0181",
+          "index": 181,
+          "original": "Musashi:\nAaaaaah!!",
+          "arabic": "موساشي:\nآاااااااه!!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0182",
+          "index": 182,
+          "original": "Musashi:\nYou'll pay for that!\nYou'll pay with your life!",
+          "arabic": "موساشي:\nستدفع ثمن ذلك!\nستدفعه بحياتك!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0183",
+          "index": 183,
+          "original": "Musashi:\nEven if I go down with you!",
+          "arabic": "موساشي:\nحتى لو هلكت معك!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0184",
+          "index": 184,
+          "original": "Gandrake:\nSilence! No more games!",
+          "arabic": "غاندريك:\nاصمت! انتهت الألاعيب!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0185",
+          "index": 185,
+          "original": "Gandrake:\nPrepare yourself for the first\nstep toward a new world!",
+          "arabic": "غاندريك:\nاستعد للخطوة الأولى\nنحو عالم جديد!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0186",
+          "index": 186,
+          "original": "Gandrake:\nYes! What overwhelming energy!",
+          "arabic": "غاندريك:\nنعم! يا لها من طاقة طاغية!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0187",
+          "index": 187,
+          "original": "Gandrake:\nNow!\n",
+          "arabic": "غاندريك:\nالآن!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0188",
+          "index": 188,
+          "original": "Gandrake:\nAt last!\n",
+          "arabic": "غاندريك:\nأخيراً!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0189",
+          "index": 189,
+          "original": "Gandrake:\nI transcend humanity!\n",
+          "arabic": "غاندريك:\nلقد تجاوزت البشرية!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0190",
+          "index": 190,
+          "original": "Gandrake:\nBehold the ultimate form of life!",
+          "arabic": "غاندريك:\nاشهد أسمى أشكال الحياة!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0191",
+          "index": 191,
+          "original": "Mew:\nAiya...",
+          "arabic": "ميو:\nآيا...",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0192",
+          "index": 192,
+          "original": "Musashi:\nHow could I have let this\nhappen? Forgive me!",
+          "arabic": "موساشي:\nكيف سمحت بحدوث هذا؟\nسامحيني!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0193",
+          "index": 193,
+          "original": "Banon:\nPlease do not blame yourself.\nThere is nothing you could\nhave done. It was...fate.",
+          "arabic": "بانون:\nأرجوك لا تلم نفسك.\nلم يكن بوسعك فعل شيء.\nكان هذا... القدر.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0194",
+          "index": 194,
+          "original": "Musashi:\nB-but I... She's...",
+          "arabic": "موساشي:\nل-لكني... إنها...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0195",
+          "index": 195,
+          "original": "Musashi:\nNo!!",
+          "arabic": "موساشي:\nلا!!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0196",
+          "index": 196,
+          "original": "Mirabo and Maribo:\nYay!",
+          "arabic": "ميرابو وماريبو:\nياي!",
+          "control_codes": [],
+          "speaker": "Mirabo and Maribo",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0197",
+          "index": 197,
+          "original": "Fontina:\nMaybe not, Musashi! Give\nher to the Anthedon!",
+          "arabic": "فونتينا:\nربما ليس بعد يا موساشي!\nسلّمها إلى أنثيدون!",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0198",
+          "index": 198,
+          "original": "Musashi:\nYou mean--",
+          "arabic": "موساشي:\nتقصدين--",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0199",
+          "index": 199,
+          "original": "Banon:\nO merciful Anthedon!\nMycella lives once more!",
+          "arabic": "بانون:\nيا أنثيدون الرحيم!\nميسيلا عادت إلى الحياة!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0200",
+          "index": 200,
+          "original": "Mystics:\nHurray!",
+          "arabic": "الميستيك:\nمرحى!",
+          "control_codes": [],
+          "speaker": "Mystics",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0201",
+          "index": 201,
+          "original": "Mycella:\nOh, my... I'm back!",
+          "arabic": "ميسيلا:\nيا إلهي... عدت!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0202",
+          "index": 202,
+          "original": "Mycella:\nUh-oh.",
+          "arabic": "ميسيلا:\nأوه لا.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0203",
+          "index": 203,
+          "original": "Mycella:\nThanks.",
+          "arabic": "ميسيلا:\nشكراً.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0204",
+          "index": 204,
+          "original": "Musashi:\nWell...",
+          "arabic": "موساشي:\nحسناً...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0205",
+          "index": 205,
+          "original": "Musashi:\nWelcome back!\n",
+          "arabic": "موساشي:\nمرحباً بعودتك!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0206",
+          "index": 206,
+          "original": "Banon:\nCome! So much to prepare! We shall\nhave celebrations, victory parades,\nand assorted displays of pageantry!",
+          "arabic": "بانون:\nهيا! أمامنا الكثير لنجهزه!\nسنقيم احتفالات ومواكب نصر\nوعروضاً مهيبة شتى!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0207",
+          "index": 207,
+          "original": "Mew:\nAhaha! Not too\nshabby, little firefly!",
+          "arabic": "ميو:\nآهاها! ليس سيئاً\nيا يراعتي الصغيرة!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0208",
+          "index": 208,
+          "original": "Musashi:\nI'm so happy, Master!",
+          "arabic": "موساشي:\nسعيد جداً يا معلمي!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0209",
+          "index": 209,
+          "original": "Mew:\nOh! You call me Master?\nYou give fat promotion\nto whisker dude!",
+          "arabic": "ميو:\nأوه! تناديني بالمعلم؟\nترقية كبيرة لصاحب\nالشوارب!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0210",
+          "index": 210,
+          "original": "Musashi:\nFat cat deserve\nfat promotion.",
+          "arabic": "موساشي:\nالقط السمين\nيستحق ترقية.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0211",
+          "index": 211,
+          "original": "Mew:\nAhahahaha!",
+          "arabic": "ميو:\nآهاهاهاها!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0212",
+          "index": 212,
+          "original": "Mystics:\nHahaha!",
+          "arabic": "الميستيك:\nهاهاها!",
+          "control_codes": [],
+          "speaker": "Mystics",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0213",
+          "index": 213,
+          "original": "Mystics:\n!!!",
+          "arabic": "الميستيك:\n!!!",
+          "control_codes": [],
+          "speaker": "Mystics",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0214",
+          "index": 214,
+          "original": "Musashi:\nYou've got to be kidding me!",
+          "arabic": "موساشي:\nلا بد أنك تمزح معي!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0215",
+          "index": 215,
+          "original": "Gandrake:\nMusashi...\nWe settle this...now!",
+          "arabic": "غاندريك:\nموساشي...\nسنحسم هذا... الآن!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0216",
+          "index": 216,
+          "original": "Musashi:\nNot again!",
+          "arabic": "موساشي:\nليس مجدداً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0217",
+          "index": 217,
+          "original": "MusashI:\nEveryone, stand back!\n",
+          "arabic": "موساشي:\nتراجعوا جميعاً!",
+          "control_codes": [],
+          "speaker": "MusashI",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0218",
+          "index": 218,
+          "original": "Musashi:\nGet going! Move!",
+          "arabic": "موساشي:\nانطلقوا! تحركوا!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0219",
+          "index": 219,
+          "original": "Mycella:\nNo, we will see this\nthrough, come what may.",
+          "arabic": "ميسيلا:\nلا، سنشهد هذا حتى\nالنهاية مهما حدث.",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0220",
+          "index": 220,
+          "original": "Musashi:\nAll right... If you're sure.",
+          "arabic": "موساشي:\nحسناً... إن كنتِ واثقة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0221",
+          "index": 221,
+          "original": "Burrini:\nWe believe in you, Musashi!",
+          "arabic": "بوريني:\nنحن نؤمن بك يا موساشي!",
+          "control_codes": [],
+          "speaker": "Burrini",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0222",
+          "index": 222,
+          "original": "Fontina:\nI'm frightened, but I'm staying!",
+          "arabic": "فونتينا:\nأنا خائفة، لكني سأبقى!",
+          "control_codes": [],
+          "speaker": "Fontina",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0223",
+          "index": 223,
+          "original": "Mirabo:\nYou'll be all right.\nRight, Musashi?",
+          "arabic": "ميرابو:\nستكون بخير،\nأليس كذلك موساشي؟",
+          "control_codes": [],
+          "speaker": "Mirabo",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0224",
+          "index": 224,
+          "original": "Maribo:\nOf course. He's Musashi, after all.",
+          "arabic": "ماريبو:\nبالطبع. إنه موساشي في النهاية.",
+          "control_codes": [],
+          "speaker": "Maribo",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0225",
+          "index": 225,
+          "original": "Istara:\nI know you can do it! Focus!",
+          "arabic": "إستارا:\nأعلم أنك تستطيع! ركّز!",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0226",
+          "index": 226,
+          "original": "Clochette:\nDisembowel him, stud!",
+          "arabic": "كلوشيت:\nاقضِ عليه يا بطل!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0227",
+          "index": 227,
+          "original": "Mycella:\nPlease, Musashi, come out alive. Believe\nin yourself. If anyone can do it, you can!",
+          "arabic": "ميسيلا:\nأرجوك يا موساشي، عُد حياً. ثق بنفسك.\nإن كان أحد قادراً على ذلك، فهو أنت!",
+          "control_codes": [],
+          "speaker": "Mycella",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0228",
+          "index": 228,
+          "original": "Musashi:\nI know I can.",
+          "arabic": "موساشي:\nأعلم أنني قادر.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0229",
+          "index": 229,
+          "original": "Musashi:\nThanks, all of you! Don't\nworry. I won't let you down!",
+          "arabic": "موساشي:\nشكراً لكم جميعاً! لا تقلقوا.\nلن أخيب ظنكم!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0230",
+          "index": 230,
+          "original": "Gandrake:\nNow, we fight to the death!",
+          "arabic": "غاندريك:\nالآن، نقاتل حتى الموت!",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0231",
+          "index": 231,
+          "original": "Musashi:\nIs that a promise?",
+          "arabic": "موساشي:\nأهذا وعد؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0232",
+          "index": 232,
+          "original": "Gandrake:\nThis time, I mean it.",
+          "arabic": "غاندريك:\nهذه المرة، أعنيها فعلاً.",
+          "control_codes": [],
+          "speaker": "Gandrake",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0233",
+          "index": 233,
+          "original": "Mew:\nNeow for pinnacle\nof sword arts!",
+          "arabic": "ميو:\nوالآن إلى قمة\nفنون السيف!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0234",
+          "index": 234,
+          "original": "Mew:\nToday I teach you [0xF950]Decoy[0xF941]. I wonder,\nyou up to snuff? We find out!",
+          "arabic": "ميو:\nاليوم أعلمك [0xF950]التمويه[0xF941]. ترى،\nهل أنت على قدرها؟ سنعرف!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0235",
+          "index": 235,
+          "original": "Mew:\nReady? Fight!\n",
+          "arabic": "ميو:\nمستعد؟ قاتل!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0236",
+          "index": 236,
+          "original": "Mew:\nVery good, fledgling!",
+          "arabic": "ميو:\nممتاز أيها المبتدئ!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0237",
+          "index": 237,
+          "original": "Mew:\nThat technique let you take\nenemy's rear just like that!",
+          "arabic": "ميو:\nتلك التقنية تجعلك تلتف خلف\nعدوك في لمح البصر!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0238",
+          "index": 238,
+          "original": "Mew:\nIt is my final gift to you. Neow, go and\nshare this knowledge with your foes!",
+          "arabic": "ميو:\nإنها هديتي الأخيرة لك. والآن\nانطلق وشارك هذا العلم مع أعدائك!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0239",
+          "index": 239,
+          "original": "Musashi:\nI'll give them a lesson\nthey won't forget!",
+          "arabic": "موساشي:\nسألقنهم درساً\nلن ينسوه أبداً!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0240",
+          "index": 240,
+          "original": "Mew:\nYou make good master someday!",
+          "arabic": "ميو:\nستصبح معلماً عظيماً يوماً ما!",
+          "control_codes": [],
+          "speaker": "Mew",
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0241",
+          "index": 241,
+          "original": "One hour later...",
+          "arabic": "بعد ساعة واحدة...",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0242",
+          "index": 242,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0243",
+          "index": 243,
+          "original": "And so it came to pass that Musashi,\nthe samurai from another world,\nfulfilled his promise to save Antheum.\n\nLong will the legend be told, and\nforever will his name be remembered.",
+          "arabic": "وهكذا أوفى موساشي، الساموراي\nالقادم من عالم آخر، بوعده\nوأنقذ أنثيوم.\n\nستُروى أسطورته طويلاً، وسيبقى\nاسمه خالداً إلى الأبد.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0244",
+          "index": 244,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1600.CTD:ct06000.ctd:0245",
+          "index": 245,
+          "original": "Aren't you forgetting someone?\n",
+          "arabic": "ألا تنسى شخصاً ما؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1600/SY1600.CTD/ct06000.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "archive_id": "G000_SY1122_CTD_dd363cc8",
+  "primary_name": "SY1122.CTD",
+  "raw_sha1": "dd363cc814f3cfb7b4ead9637d6489b37e5e1f80",
+  "logical_size": 2896,
+  "is_compressed": 0,
+  "sector_count": 2,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1122,
+      "member_lba": 173755,
+      "record_index": 1,
+      "name": "SY1122.CTD",
+      "abs_lba": 173758,
+      "iso_offset": 355856384,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2896
+    },
+    {
+      "group": "G100",
+      "member_id": 1,
+      "member_lba": 569906,
+      "record_index": 74,
+      "name": "SY1122.CTD",
+      "abs_lba": 571197,
+      "iso_offset": 1169811456,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2896
+    },
+    {
+      "group": "G100",
+      "member_id": 122,
+      "member_lba": 582460,
+      "record_index": 59,
+      "name": "SY1122.CTD",
+      "abs_lba": 583421,
+      "iso_offset": 1194846208,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2896
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001220.ctd",
+      "string_count": 26,
+      "entries": [
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0000",
+          "index": 0,
+          "original": "Broccio:\nMusashi, part of my troupe is still missing.\nI can't put on a show without them!",
+          "arabic": "بروتشيو:\nموساشي، بعض أفراد فرقتي ما زالوا مفقودين.\nلا أستطيع تقديم عرض بدونهم!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0001",
+          "index": 1,
+          "original": "Broccio:\nPlease, rescue the rest of Troupe Broccio!\nWe'll be booed and ridiculed mercilessly if\nwe don't give our audience the full show!",
+          "arabic": "بروتشيو:\nأرجوك، أنقذ بقية فرقة بروتشيو!\nسيستهجننا الجمهور ويسخر منا\nبلا رحمة إن لم نقدم العرض الكامل!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0002",
+          "index": 2,
+          "original": "Broccio:\nTroupe Broccio is together again\nand ready to give the public the\nperformance they've been waiting for!",
+          "arabic": "بروتشيو:\nاجتمعت فرقة بروتشيو مجدداً،\nونحن مستعدون لنقدم للجمهور\nالعرض الذي طال انتظاره!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0003",
+          "index": 3,
+          "original": "Broccio:\nCare to join the act? I think you\ncould be a real showstopper!",
+          "arabic": "بروتشيو:\nما رأيك في الانضمام للعرض؟\nأظن أنك ستخطف الأضواء!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0004",
+          "index": 4,
+          "original": "Sure, if it's a leading role!\nNaw, I'd get stage fright.",
+          "arabic": "بالتأكيد، بشرط دور البطولة!\nلا، أخاف من المسرح.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0005",
+          "index": 5,
+          "original": "Broccio:\nMarvelous! Places, everyone! We\nmustn't keep our audience waiting!",
+          "arabic": "بروتشيو:\nرائع! إلى أماكنكم جميعاً!\nيجب ألا نجعل جمهورنا ينتظر!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0006",
+          "index": 6,
+          "original": "Broccio:\nWhat a pity. Well, we've got no\none else for the role, so come\nback if you change your mind.",
+          "arabic": "بروتشيو:\nيا للخسارة. حسناً، ليس لدينا\nغيرك للدور، لذا عُد إن\nغيّرت رأيك.",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0007",
+          "index": 7,
+          "original": "Mystic:\nI want my money back!",
+          "arabic": "أحد الميستيك:\nأريد استرداد نقودي!",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0008",
+          "index": 8,
+          "original": "Mystic:\nBoring!",
+          "arabic": "أحد الميستيك:\nممل!",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0009",
+          "index": 9,
+          "original": "Mystic:\nBooooo!",
+          "arabic": "أحد الميستيك:\nبووو!",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0010",
+          "index": 10,
+          "original": "Mystic:\nWow! Go, Musashi!",
+          "arabic": "الميستيك:\nواو! هيا يا موساشي!",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0011",
+          "index": 11,
+          "original": "Mystic:\nI want your autograph!",
+          "arabic": "أحد الميستيك:\nأريد توقيعك!",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0012",
+          "index": 12,
+          "original": "Mystic:\nMarry me, Musashi!\n",
+          "arabic": "أحد الميستيك:\nتزوجني يا موساشي!",
+          "control_codes": [],
+          "speaker": "Mystic",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0013",
+          "index": 13,
+          "original": "Broccio:\nBravo, Musashi! That was a thrilling\nperformance! You're a natural!\n",
+          "arabic": "بروتشيو:\nبرافو يا موساشي! كان عرضاً\nمذهلاً! لديك موهبة فطرية!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0014",
+          "index": 14,
+          "original": "Broccio:\nHere's your share\nof today's take!\n",
+          "arabic": "بروتشيو:\nتفضل حصتك من\nإيرادات اليوم!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0015",
+          "index": 15,
+          "original": "Broccio:\nDon't listen to them, kid. You've got\npotential! Just have fun with it!",
+          "arabic": "بروتشيو:\nلا تستمع إليهم يا فتى. لديك موهبة!\nفقط استمتع بالعرض!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0016",
+          "index": 16,
+          "original": "Broccio:\nLadies and gentlemen,\npresenting Troupe Broccio!",
+          "arabic": "بروتشيو:\nسيداتي وسادتي،\nنقدم لكم فرقة بروتشيو!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0017",
+          "index": 17,
+          "original": "[0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941]: End show",
+          "arabic": "[0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941]: إنهاء العرض",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF956]",
+            "[0xF1AE]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0018",
+          "index": 18,
+          "original": "[0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941]: End show",
+          "arabic": "[0xF953][0xF1AD][0xF940][0xF955][0xF1B1][0xF941]: إنهاء العرض",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF955]",
+            "[0xF1B1]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0019",
+          "index": 19,
+          "original": "    starring\n   Sonic Selfie\nand his Soaring V",
+          "arabic": "    بمشاركة النجم\n    سيلفي السريع\n    وحركته الطائرة",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0020",
+          "index": 20,
+          "original": "   also starring\n      Pecorino \nthe Prestidigitator\n",
+          "arabic": "    وبمشاركة أيضاً\n      بيكورينو\n    الساحر البارع",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0021",
+          "index": 21,
+          "original": "     and featuring\n  Balancing Broccio's\n    acrobatic antics\n",
+          "arabic": "    ويظهر معهما\n   بروتشيو المتوازن\n  وحركاته البهلوانية",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0022",
+          "index": 22,
+          "original": "with special guest\n     Musashi\n the Entertainer",
+          "arabic": "  مع ضيف الشرف\n     موساشي\n   نجم الاستعراض",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0023",
+          "index": 23,
+          "original": "End the performance?\n[0x8140][0x8140][0x8140][0x8140][0x8140]Yes\n[0x8140][0x8140][0x8140][0x8140][0x8140]No",
+          "arabic": "إنهاء العرض؟\nنعم\nلا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0024",
+          "index": 24,
+          "original": "%s:%s.%s",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1122.CTD:ct001220.ctd:0025",
+          "index": 25,
+          "original": "Musashi earns [0xF963][0xF959][0xF2F4]5000[0xF941][0xF948].",
+          "arabic": "ربح موساشي [0xF963][0xF959][0xF2F4]5000[0xF941][0xF948].",
+          "control_codes": [
+            "[0xF963]",
+            "[0xF959]",
+            "[0xF2F4]",
+            "[0xF941]",
+            "[0xF948]"
+          ],
+          "speaker": null,
+          "context": "G000/m1122/SY1122.CTD/ct001220.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

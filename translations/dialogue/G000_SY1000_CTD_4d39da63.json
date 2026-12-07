@@ -1,0 +1,1458 @@
+{
+  "archive_id": "G000_SY1000_CTD_4d39da63",
+  "primary_name": "SY1000.CTD",
+  "raw_sha1": "4d39da63e316e73d8f9d7cdd7f318048abfb084c",
+  "logical_size": 10384,
+  "is_compressed": 0,
+  "sector_count": 6,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1000,
+      "member_lba": 173627,
+      "record_index": 1,
+      "name": "SY1000.CTD",
+      "abs_lba": 173634,
+      "iso_offset": 355602432,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 1,
+      "member_lba": 589250,
+      "record_index": 47,
+      "name": "SY1000.CTD",
+      "abs_lba": 590274,
+      "iso_offset": 1208881152,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 2,
+      "member_lba": 590733,
+      "record_index": 62,
+      "name": "SY1000.CTD",
+      "abs_lba": 592476,
+      "iso_offset": 1213390848,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 5,
+      "member_lba": 596999,
+      "record_index": 70,
+      "name": "SY1000.CTD",
+      "abs_lba": 598536,
+      "iso_offset": 1225801728,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 8,
+      "member_lba": 601689,
+      "record_index": 47,
+      "name": "SY1000.CTD",
+      "abs_lba": 602901,
+      "iso_offset": 1234741248,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 11,
+      "member_lba": 604966,
+      "record_index": 46,
+      "name": "SY1000.CTD",
+      "abs_lba": 605976,
+      "iso_offset": 1241038848,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 12,
+      "member_lba": 606413,
+      "record_index": 37,
+      "name": "SY1000.CTD",
+      "abs_lba": 607946,
+      "iso_offset": 1245073408,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 13,
+      "member_lba": 608313,
+      "record_index": 71,
+      "name": "SY1000.CTD",
+      "abs_lba": 609830,
+      "iso_offset": 1248931840,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 14,
+      "member_lba": 610297,
+      "record_index": 51,
+      "name": "SY1000.CTD",
+      "abs_lba": 611894,
+      "iso_offset": 1253158912,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 16,
+      "member_lba": 613560,
+      "record_index": 42,
+      "name": "SY1000.CTD",
+      "abs_lba": 614368,
+      "iso_offset": 1258225664,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 19,
+      "member_lba": 619085,
+      "record_index": 41,
+      "name": "SY1000.CTD",
+      "abs_lba": 620077,
+      "iso_offset": 1269917696,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G101",
+      "member_id": 20,
+      "member_lba": 620474,
+      "record_index": 74,
+      "name": "SY1000.CTD",
+      "abs_lba": 622412,
+      "iso_offset": 1274699776,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G102",
+      "member_id": 1,
+      "member_lba": 623809,
+      "record_index": 106,
+      "name": "SY1000.CTD",
+      "abs_lba": 625618,
+      "iso_offset": 1281265664,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G102",
+      "member_id": 5,
+      "member_lba": 632073,
+      "record_index": 102,
+      "name": "SY1000.CTD",
+      "abs_lba": 634217,
+      "iso_offset": 1298876416,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G102",
+      "member_id": 8,
+      "member_lba": 636747,
+      "record_index": 95,
+      "name": "SY1000.CTD",
+      "abs_lba": 638172,
+      "iso_offset": 1306976256,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G102",
+      "member_id": 10,
+      "member_lba": 639955,
+      "record_index": 118,
+      "name": "SY1000.CTD",
+      "abs_lba": 642081,
+      "iso_offset": 1314981888,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G102",
+      "member_id": 11,
+      "member_lba": 642721,
+      "record_index": 99,
+      "name": "SY1000.CTD",
+      "abs_lba": 644481,
+      "iso_offset": 1319897088,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G102",
+      "member_id": 16,
+      "member_lba": 653828,
+      "record_index": 86,
+      "name": "SY1000.CTD",
+      "abs_lba": 655413,
+      "iso_offset": 1342285824,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G102",
+      "member_id": 17,
+      "member_lba": 655959,
+      "record_index": 101,
+      "name": "SY1000.CTD",
+      "abs_lba": 657580,
+      "iso_offset": 1346723840,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G103",
+      "member_id": 2,
+      "member_lba": 660333,
+      "record_index": 107,
+      "name": "SY1000.CTD",
+      "abs_lba": 662517,
+      "iso_offset": 1356834816,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G103",
+      "member_id": 4,
+      "member_lba": 665042,
+      "record_index": 98,
+      "name": "SY1000.CTD",
+      "abs_lba": 666893,
+      "iso_offset": 1365796864,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G103",
+      "member_id": 6,
+      "member_lba": 669384,
+      "record_index": 66,
+      "name": "SY1000.CTD",
+      "abs_lba": 670771,
+      "iso_offset": 1373739008,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G103",
+      "member_id": 7,
+      "member_lba": 671094,
+      "record_index": 106,
+      "name": "SY1000.CTD",
+      "abs_lba": 673339,
+      "iso_offset": 1378998272,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G103",
+      "member_id": 8,
+      "member_lba": 673652,
+      "record_index": 75,
+      "name": "SY1000.CTD",
+      "abs_lba": 675604,
+      "iso_offset": 1383636992,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G104",
+      "member_id": 1,
+      "member_lba": 682235,
+      "record_index": 90,
+      "name": "SY1000.CTD",
+      "abs_lba": 684331,
+      "iso_offset": 1401509888,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G104",
+      "member_id": 2,
+      "member_lba": 684747,
+      "record_index": 84,
+      "name": "SY1000.CTD",
+      "abs_lba": 686432,
+      "iso_offset": 1405812736,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G104",
+      "member_id": 10,
+      "member_lba": 702633,
+      "record_index": 96,
+      "name": "SY1000.CTD",
+      "abs_lba": 704715,
+      "iso_offset": 1443256320,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G104",
+      "member_id": 14,
+      "member_lba": 711573,
+      "record_index": 66,
+      "name": "SY1000.CTD",
+      "abs_lba": 712908,
+      "iso_offset": 1460035584,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G105",
+      "member_id": 2,
+      "member_lba": 724687,
+      "record_index": 59,
+      "name": "SY1000.CTD",
+      "abs_lba": 725826,
+      "iso_offset": 1486491648,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G105",
+      "member_id": 4,
+      "member_lba": 729219,
+      "record_index": 64,
+      "name": "SY1000.CTD",
+      "abs_lba": 730920,
+      "iso_offset": 1496924160,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G105",
+      "member_id": 10,
+      "member_lba": 741240,
+      "record_index": 83,
+      "name": "SY1000.CTD",
+      "abs_lba": 742621,
+      "iso_offset": 1520887808,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G105",
+      "member_id": 11,
+      "member_lba": 743720,
+      "record_index": 58,
+      "name": "SY1000.CTD",
+      "abs_lba": 744905,
+      "iso_offset": 1525565440,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G105",
+      "member_id": 15,
+      "member_lba": 750705,
+      "record_index": 50,
+      "name": "SY1000.CTD",
+      "abs_lba": 751843,
+      "iso_offset": 1539774464,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G105",
+      "member_id": 22,
+      "member_lba": 753488,
+      "record_index": 70,
+      "name": "SY1000.CTD",
+      "abs_lba": 754696,
+      "iso_offset": 1545617408,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G105",
+      "member_id": 24,
+      "member_lba": 756912,
+      "record_index": 102,
+      "name": "SY1000.CTD",
+      "abs_lba": 758924,
+      "iso_offset": 1554276352,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G105",
+      "member_id": 30,
+      "member_lba": 766799,
+      "record_index": 94,
+      "name": "SY1000.CTD",
+      "abs_lba": 768244,
+      "iso_offset": 1573363712,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    },
+    {
+      "group": "G105",
+      "member_id": 31,
+      "member_lba": 769072,
+      "record_index": 85,
+      "name": "SY1000.CTD",
+      "abs_lba": 770868,
+      "iso_offset": 1578737664,
+      "sector_count": 6,
+      "is_compressed": 0,
+      "logical_size": 10384
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct210010.ctd",
+      "string_count": 85,
+      "entries": [
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0000",
+          "index": 0,
+          "original": "Modena:\nThanks a million!",
+          "arabic": "مودينا:\nألف شكر لك!",
+          "control_codes": [],
+          "speaker": "Modena",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0001",
+          "index": 1,
+          "original": "Modena:\nSurprised? See, when Gandrake\ncame and attacked our village,\nwe fled in these capsules.",
+          "arabic": "مودينا:\nمندهش؟ عندما هاجم غاندريك\nقريتنا، هربنا داخل هذه\nالكبسولات.",
+          "control_codes": [],
+          "speaker": "Modena",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0002",
+          "index": 2,
+          "original": "Modena:\nNow we are scattered all over the world,\nawaiting rescue. If you can free everyone,\nour village will return to normal.",
+          "arabic": "مودينا:\nوالآن تفرقنا في أنحاء العالم\nننتظر الإنقاذ. إن حررت الجميع،\nستعود قريتنا إلى سابق عهدها.",
+          "control_codes": [],
+          "speaker": "Modena",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0003",
+          "index": 3,
+          "original": "Modena:\nOh, I'm Modena. I run a general\ngoods store. Stop by for a look\nwhen you're in town!",
+          "arabic": "مودينا:\nآه، أنا مودينا. أدير متجر\nالأدوات العامة. تفضل بزيارتي\nعندما تكون في البلدة!",
+          "control_codes": [],
+          "speaker": "Modena",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0004",
+          "index": 4,
+          "original": "Pepper:\nHot diggity!",
+          "arabic": "بيبر:\nيا سلام!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0005",
+          "index": 5,
+          "original": "Pepper:\nFolks call me \"Pepper\"\n'cause the only thing spicier\nthan me is my cookin'!",
+          "arabic": "بيبر:\nينادونني \"بيبر\" لأن الشيء\nالوحيد الأكثر حرارة مني\nهو طبخي!",
+          "control_codes": [],
+          "speaker": "Pepper",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0006",
+          "index": 6,
+          "original": "Pepper:\nCome on over to [0xF950]Pepper's\nGrill[0xF941] for dishes guaranteed\nto knock your socks off!",
+          "arabic": "بيبر:\nتفضل إلى [0xF950]مشواة\nبيبر[0xF941] لتذوق أطباق\nستذهلك من شدة لذتها!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Pepper",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0007",
+          "index": 7,
+          "original": "Trixie:\nYeehaa!",
+          "arabic": "تريكسي:\nياااهو!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0008",
+          "index": 8,
+          "original": "Trixie:\nI'm Trixie. I wait tables\nat [0xF950]Pepper's Grill[0xF941].",
+          "arabic": "تريكسي:\nأنا تريكسي. أعمل نادلة\nفي [0xF950]مشواة بيبر[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Trixie",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0009",
+          "index": 9,
+          "original": "Trixie:\nPepper's grub'll pump you up if you\ncan get it down. Locals love it!",
+          "arabic": "تريكسي:\nطعام بيبر سيمنحك القوة إن\nاستطعت تحمّله. السكان يعشقونه!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0010",
+          "index": 10,
+          "original": "Mugwort:\nYay. Mug free.",
+          "arabic": "موغورت:\nياي. موغ حر.",
+          "control_codes": [],
+          "speaker": "Mugwort",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0011",
+          "index": 11,
+          "original": "Mugwort:\nHello. Mug [0xF950]blacksmith[0xF941].",
+          "arabic": "موغورت:\nمرحباً. موغ [0xF950]حدّاد[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mugwort",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0012",
+          "index": 12,
+          "original": "Mugwort:\nBring Mug [0xF950]magic alloy[0xF941].\nMug make sword stronger!",
+          "arabic": "موغورت:\nأحضر لموغ [0xF950]السبيكة السحرية[0xF941].\nموغ يجعل السيف أقوى!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mugwort",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0013",
+          "index": 13,
+          "original": "Leyden:\nOh, my prince has come!",
+          "arabic": "ليدن:\nآه، لقد جاء أميري أخيراً!",
+          "control_codes": [],
+          "speaker": "Leyden",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0014",
+          "index": 14,
+          "original": "Leyden:\nIt's a fairy tale in the makin'. I MUST\nbe dreamin'! Go ahead, pinch me.",
+          "arabic": "ليدن:\nكأنني في حكاية خيالية! لا بد\nأنني أحلم! هيا، اقرصني.",
+          "control_codes": [],
+          "speaker": "Leyden",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0015",
+          "index": 15,
+          "original": "Leyden:\nWhere are my manners? I'm Leyden,\nowner of [0xF950]Leyden's Lounge[0xF941]. You\nsimply MUST stop by. It's a date!",
+          "arabic": "ليدن:\nأين لباقتي؟ أنا ليدن، مالكة\n[0xF950]استراحة ليدن[0xF941]. لا بد أن\nتزورني حتماً. إنه موعد!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Leyden",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0016",
+          "index": 16,
+          "original": "Golovnin:\nI am most grateful!",
+          "arabic": "غولوفنين:\nأنا ممتن لك جداً!",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0017",
+          "index": 17,
+          "original": "Golovnin:\nAllow me to introduce myself.\nI am Golovnin, master of\nceremonies at the [0xF950]arena[0xF941].",
+          "arabic": "غولوفنين:\nاسمح لي بتقديم نفسي.\nأنا غولوفنين، مشرف\nالمنافسات في [0xF950]الحلبة[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Golovnin",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0018",
+          "index": 18,
+          "original": "Golovnin:\nIf you think you've got what it takes,\ncome and join the fun! We have many\nchallengers for you to face!",
+          "arabic": "غولوفنين:\nإن كنت تظن نفسك أهلاً للتحدي،\nفتعال وشاركنا المتعة! لدينا\nالكثير من الخصوم بانتظارك!",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0019",
+          "index": 19,
+          "original": "All[0xF940][0xF943][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]g[0xF940][0xF943][0xF944][0xF945][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]e:\nAh, I had a feeling\nyou'd come...",
+          "arabic": "أليجي:\nآه، كان لدي شعور\nأنك ستأتي...",
+          "control_codes": [
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF944]",
+            "[0xF945]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]"
+          ],
+          "speaker": null,
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0020",
+          "index": 20,
+          "original": "All[0xF940][0xF943][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]g[0xF940][0xF943][0xF944][0xF945][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]e:\nI am [0xF950]Madame All[0xF940][0xF943][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]g[0xF940][0xF943][0xF944][0xF945][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]e[0xF941], and I\nknow what you need to know.",
+          "arabic": "أليجي:\nأنا [0xF950]مدام أليجي[0xF941]، وأعرف\nما تحتاج إلى معرفته.",
+          "control_codes": [
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF944]",
+            "[0xF945]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF950]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF944]",
+            "[0xF945]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0021",
+          "index": 21,
+          "original": "All[0xF940][0xF943][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]g[0xF940][0xF943][0xF944][0xF945][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]e:\nLet my psychic powers guide you\nto the rest of my people. Visit\nme in town to learn more. Adieu!\n",
+          "arabic": "أليجي:\nدع قواي الروحية ترشدك إلى\nبقية شعبي. زرني في البلدة\nلتعرف المزيد. إلى اللقاء!",
+          "control_codes": [
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF944]",
+            "[0xF945]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]"
+          ],
+          "speaker": null,
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0022",
+          "index": 22,
+          "original": "Geldbrenner:\nAch, how can I repay you!",
+          "arabic": "غيلدبرينر:\nآخ، كيف يمكنني رد جميلك!",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0023",
+          "index": 23,
+          "original": "Geldbrenner:\nI'm Geldbrenner. Through the\nwonders of science, I can turn\njunk into amazing gizmos!",
+          "arabic": "غيلدبرينر:\nأنا غيلدبرينر. بعجائب العلم،\nأحوّل الخردة إلى أجهزة\nمدهشة!",
+          "control_codes": [],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0024",
+          "index": 24,
+          "original": "Geldbrenner:\nIf you ever discover any [0xF950]parts[0xF941],\nbring them to me at [0xF950]Inventions[0xF941].",
+          "arabic": "غيلدبرينر:\nإن عثرت يوماً على أي [0xF950]قطع[0xF941]،\nأحضرها لي في [0xF950]الاختراعات[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Geldbrenner",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0025",
+          "index": 25,
+          "original": "Sybella:\nAn unexpected development.",
+          "arabic": "سايبيلا:\nتطور غير متوقع.",
+          "control_codes": [],
+          "speaker": "Sybella",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0026",
+          "index": 26,
+          "original": "Sybella:\nI'm Sybella, Geldbrenner's associate.",
+          "arabic": "سايبيلا:\nأنا سايبيلا، شريكة غيلدبرينر.",
+          "control_codes": [],
+          "speaker": "Sybella",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0027",
+          "index": 27,
+          "original": "Sybella:\nMany tests to run. Must get\nback to [0xF950]Inventions[0xF941]. Thanks!",
+          "arabic": "سايبيلا:\nلدي تجارب كثيرة. عليّ\nالعودة إلى [0xF950]الاختراعات[0xF941]. شكراً!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Sybella",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0028",
+          "index": 28,
+          "original": "Shiranzo:\nAh, much obliged!",
+          "arabic": "شيرانزو:\nآه، ممتن لك كثيراً!",
+          "control_codes": [],
+          "speaker": "Shiranzo",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0029",
+          "index": 29,
+          "original": "Shiranzo:\nI am Shiranzo, Antheum's\npremier [0xF950]appraiser[0xF941].",
+          "arabic": "شيرانزو:\nأنا شيرانزو، [0xF950]المقيّم[0xF941]\nالأول في أنثيوم.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Shiranzo",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0030",
+          "index": 30,
+          "original": "Shiranzo:\nIf you ever find anything with\na [0xF947][0xF955][0xF39D][0xF941][0xF946] mark, bring it to my shop\nand I'll appraise it on the spot!",
+          "arabic": "شيرانزو:\nإن وجدت شيئاً عليه علامة\n[0xF947][0xF955][0xF39D][0xF941][0xF946]، أحضره إلى متجري\nوسأقيّمه لك على الفور!",
+          "control_codes": [
+            "[0xF947]",
+            "[0xF955]",
+            "[0xF39D]",
+            "[0xF941]",
+            "[0xF946]"
+          ],
+          "speaker": "Shiranzo",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0031",
+          "index": 31,
+          "original": "Mrs. Tilsit:\nA textbook rescue!",
+          "arabic": "السيدة تيلسيت:\nيا له من إنقاذ مثالي!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0032",
+          "index": 32,
+          "original": "Mrs. Tilsit:\nThank you! I'm Mrs. Tilsit, and\nI teach magic at the [0xF950]academy[0xF941].",
+          "arabic": "السيدة تيلسيت:\nشكراً لك! أنا السيدة تيلسيت،\nأُدرّس السحر في [0xF950]الأكاديمية[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0033",
+          "index": 33,
+          "original": "Mrs. Tilsit:\nI do hope my pupils are all right.\nWell, I must be going. Ta-ta!",
+          "arabic": "السيدة تيلسيت:\nآمل أن يكون طلابي بخير.\nحسناً، عليّ الذهاب الآن. وداعاً!",
+          "control_codes": [],
+          "speaker": "Mrs. Tilsit",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0034",
+          "index": 34,
+          "original": "Lou:\nHey, thanks!",
+          "arabic": "لو:\nمهلاً، شكراً!",
+          "control_codes": [],
+          "speaker": "Lou",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0035",
+          "index": 35,
+          "original": "Lou:\nI'm Lou! You find\nPalou yet?",
+          "arabic": "لو:\nأنا لو! هل وجدت\nبالو بعد؟",
+          "control_codes": [],
+          "speaker": "Lou",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0036",
+          "index": 36,
+          "original": "Lou:\nI study magic at the [0xF950]academy[0xF941].\nCome and play sometime!",
+          "arabic": "لو:\nأدرس السحر في [0xF950]الأكاديمية[0xF941].\nتعال لنلعب يوماً ما!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Lou",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0037",
+          "index": 37,
+          "original": "Palou:\nWhoopsie-daisy!",
+          "arabic": "بالو:\nأوبس! يا للعجب!",
+          "control_codes": [],
+          "speaker": "Palou",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0038",
+          "index": 38,
+          "original": "Palou:\nHi, my name is Palou.\nThanks for saving me!",
+          "arabic": "بالو:\nمرحباً، اسمي بالو.\nشكراً لإنقاذي!",
+          "control_codes": [],
+          "speaker": "Palou",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0039",
+          "index": 39,
+          "original": "Palou:\nGotta get back to the [0xF950]academy[0xF941].\nBoy, am I gonna be late! Bye!",
+          "arabic": "بالو:\nعليّ العودة إلى [0xF950]الأكاديمية[0xF941].\nيا إلهي، سأتأخر كثيراً! وداعاً!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Palou",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0040",
+          "index": 40,
+          "original": "Asadero:\nI am in your debt.",
+          "arabic": "أساديرو:\nأنا مدين لك بشدة.",
+          "control_codes": [],
+          "speaker": "Asadero",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0041",
+          "index": 41,
+          "original": "Asadero:\nAhem. My name is Asadero.\nI am the keeper of the [0xF950]archives[0xF941].",
+          "arabic": "أساديرو:\nأحم. اسمي أساديرو.\nأنا أمين [0xF950]الأرشيف[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Asadero",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0042",
+          "index": 42,
+          "original": "Asadero:\nShould you ever want for knowledge,\nanswers await at the [0xF950]archives[0xF941].\nSorry, all tomes are reference only.",
+          "arabic": "أساديرو:\nإن احتجت للمعرفة يوماً،\nفالإجابات تنتظرك في [0xF950]الأرشيف[0xF941].\nعذراً، الكتب للمطالعة فقط.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Asadero",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0043",
+          "index": 43,
+          "original": "Kiri:\nFree at last! ",
+          "arabic": "كيري:\nحرة أخيراً!",
+          "control_codes": [],
+          "speaker": "Kiri",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0044",
+          "index": 44,
+          "original": "Kiri:\nThanks so much! I was\nwaiting forever! I'm Kiri,\nand I serve [0xF950]ice cream[0xF941].",
+          "arabic": "كيري:\nشكراً جزيلاً! لقد انتظرت\nطويلاً! أنا كيري، وأقدم\n[0xF950]المثلجات[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Kiri",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0045",
+          "index": 45,
+          "original": "Kiri:\nIf you're ever craving the\nlatest flavors, come on\ndown to [0xF950]Kiri's Creamery[0xF941]!",
+          "arabic": "كيري:\nإن اشتهيت أحدث النكهات\nيوماً، تفضل بزيارة\n[0xF950]مثلجات كيري[0xF941]!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Kiri",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0046",
+          "index": 46,
+          "original": "Broccio:\nThe show must go on!",
+          "arabic": "بروتشيو:\nلا بد أن يستمر العرض!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0047",
+          "index": 47,
+          "original": "Broccio:\nI am none other than Broccio,\nmanager of [0xF950]Troupe Broccio[0xF941].\nWhat, you've never heard of us?",
+          "arabic": "بروتشيو:\nأنا بروتشيو بشحمه ولحمه،\nمدير [0xF950]فرقة بروتشيو[0xF941].\nماذا، ألم تسمع بنا من قبل؟",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Broccio",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0048",
+          "index": 48,
+          "original": "Broccio:\nWe're a troupe of troubadours!\nOnce we're all together, we'll\nstage spectacular extravaganzas!",
+          "arabic": "بروتشيو:\nنحن فرقة من الفنانين الجوالين!\nوما إن نجتمع مجدداً، سنقدم\nعروضاً استثنائية مذهلة!",
+          "control_codes": [],
+          "speaker": "Broccio",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0049",
+          "index": 49,
+          "original": "Selfie:\nA star is born!",
+          "arabic": "سيلفي:\nوُلد نجم جديد!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0050",
+          "index": 50,
+          "original": "Selfie:\nI'm Selfie, [0xF950]minstrel[0xF941] for Troupe Broccio.\nTo commemorate my rescue, I'll treat\nyou to a song of my own composition!",
+          "arabic": "سيلفي:\nأنا سيلفي، [0xF950]المغني[0xF941] في فرقة بروتشيو.\nواحتفالاً بإنقاذي، سأهديك\nأغنية من تأليفي الخاص!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Selfie",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0051",
+          "index": 51,
+          "original": "Selfie:\nWhat, you're busy? Oh, \nwell. Your loss. See you!",
+          "arabic": "سيلفي:\nماذا، أنت مشغول؟ حسناً،\nأنت الخاسر. أراك لاحقاً!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0052",
+          "index": 52,
+          "original": "Pecorino:\nPresto!",
+          "arabic": "بيكورينو:\nها قد ظهرت!",
+          "control_codes": [],
+          "speaker": "Pecorino",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0053",
+          "index": 53,
+          "original": "Pecorino:\nI'm Pecorino, Troupe Broccio's\nmagician extraordinaire!",
+          "arabic": "بيكورينو:\nأنا بيكورينو، الساحر\nالبارع في فرقة بروتشيو!",
+          "control_codes": [],
+          "speaker": "Pecorino",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0054",
+          "index": 54,
+          "original": "Pecorino:\nI may not cast real spells,\nbut I've got some tricks up\nmy sleeve. See you around!",
+          "arabic": "بيكورينو:\nقد لا ألقي تعاويذ حقيقية،\nلكن في جعبتي الكثير من\nالخدع. أراك قريباً!",
+          "control_codes": [],
+          "speaker": "Pecorino",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0055",
+          "index": 55,
+          "original": "Taleggio:\nThanks! I can still\nmake my deadline!",
+          "arabic": "تاليجيو:\nشكراً! لا يزال بإمكاني\nاللحاق بموعد النشر!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0056",
+          "index": 56,
+          "original": "Taleggio:\nI'm Taleggio, [0xF950]reporter[0xF941] for\nthe Anthedon Times. You\nknow, the local paper.",
+          "arabic": "تاليجيو:\nأنا تاليجيو، [0xF950]مراسل[0xF941]\nصحيفة أنثيدون تايمز.\nالجريدة المحلية كما تعلم.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Taleggio",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0057",
+          "index": 57,
+          "original": "Taleggio:\nI'm so eager for a scoop, some\npeople think I'm pushy. But the\npublic's got a right to know!",
+          "arabic": "تاليجيو:\nأتحمس للسبق الصحفي لدرجة أن\nالبعض يراني ملحّاً. لكن للجمهور\nالحق في المعرفة!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0058",
+          "index": 58,
+          "original": "Molbo:\nOh, uh, thanks.",
+          "arabic": "مولبو:\nآه، ممم، شكراً.",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0059",
+          "index": 59,
+          "original": "Molbo:\nHello, I'm Molbo. Looks like I got\nthrown into a capsule back there. \nNot much of a guard, am I?",
+          "arabic": "مولبو:\nمرحباً، أنا مولبو. يبدو أنهم\nألقوا بي في كبسولة هناك.\nلست حارساً جيداً، أليس كذلك؟",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0060",
+          "index": 60,
+          "original": "Molbo:\nI must return to Antheum and\nresume my duties. Farewell!",
+          "arabic": "مولبو:\nعليّ العودة إلى أنثيوم\nومتابعة واجباتي. وداعاً!",
+          "control_codes": [],
+          "speaker": "Molbo",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0061",
+          "index": 61,
+          "original": "Bel:\nThank you kindly!",
+          "arabic": "بيل:\nشكراً جزيلاً لك!",
+          "control_codes": [],
+          "speaker": "Bel",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0062",
+          "index": 62,
+          "original": "Bel:\nHi, I'm Bel. I'm doing my\nindependent study on\nevocation and alteration.",
+          "arabic": "بيل:\nمرحباً، أنا بيل. أقوم\nبدراسة مستقلة حول\nسحر الاستحضار والتغيير.",
+          "control_codes": [],
+          "speaker": "Bel",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0063",
+          "index": 63,
+          "original": "Bel:\nHope we can talk more back\nat the village. Good luck!",
+          "arabic": "بيل:\nآمل أن نتحدث أكثر عند\nالعودة للقرية. حظاً موفقاً!",
+          "control_codes": [],
+          "speaker": "Bel",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0064",
+          "index": 64,
+          "original": "Nox:\nI owe ya one.",
+          "arabic": "نوكس:\nأدين لك بواحدة.",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0065",
+          "index": 65,
+          "original": "Nox:\nMan, am I hungry! Gotta go\nsee what Pepper's cookin'!",
+          "arabic": "نوكس:\nيا إلهي، أنا جائع جداً! سأذهب\nلأرى ما يطبخه بيبر!",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0066",
+          "index": 66,
+          "original": "Nox:\nBy the way, I'm\nNox. See ya later!",
+          "arabic": "نوكس:\nبالمناسبة، أنا\nنوكس. أراك لاحقاً!",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0067",
+          "index": 67,
+          "original": "Chimay:\nWhy, thank you, young man.\n",
+          "arabic": "شيماي:\nشكراً لك يا بني.",
+          "control_codes": [],
+          "speaker": "Chimay",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0068",
+          "index": 68,
+          "original": "Chimay:\nMy, it's good to be free.\nMy name is Chimay.",
+          "arabic": "شيماي:\nيا لروعة الحرية!\nاسمي شيماي.",
+          "control_codes": [],
+          "speaker": "Chimay",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0069",
+          "index": 69,
+          "original": "Chimay:\nI never thought I'd see the day I'd\nhave to hide away in a contraption\nlike that. Goodbye and good health!",
+          "arabic": "شيماي:\nلم أتخيل يوماً أن أضطر\nللاختباء في جهاز كهذا.\nوداعاً، وأتمنى لك الصحة!",
+          "control_codes": [],
+          "speaker": "Chimay",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0070",
+          "index": 70,
+          "original": "Raclette:\nThanks ever so much.",
+          "arabic": "راكليت:\nأشكرك جزيل الشكر.",
+          "control_codes": [],
+          "speaker": "Raclette",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0071",
+          "index": 71,
+          "original": "Raclette:\nImagine that, coming all\nthis way just to save me!",
+          "arabic": "راكليت:\nتخيل ذلك، جئت كل هذه\nالمسافة فقط لإنقاذي!",
+          "control_codes": [],
+          "speaker": "Raclette",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0072",
+          "index": 72,
+          "original": "Raclette:\nYou be careful out\nthere, young man!",
+          "arabic": "راكليت:\nانتبه لنفسك جيداً\nهناك يا بني!",
+          "control_codes": [],
+          "speaker": "Raclette",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0073",
+          "index": 73,
+          "original": "Fiore:\nWow! That was scary!",
+          "arabic": "فيوري:\nواو! كان ذلك مخيفاً!",
+          "control_codes": [],
+          "speaker": "Fiore",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0074",
+          "index": 74,
+          "original": "Fiore:\nThanks so much! My name's Fiore.",
+          "arabic": "فيوري:\nشكراً جزيلاً! اسمي فيوري.",
+          "control_codes": [],
+          "speaker": "Fiore",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0075",
+          "index": 75,
+          "original": "Fiore:\nYou're from another world, right?\nTell me about it sometime!",
+          "arabic": "فيوري:\nأنت من عالم آخر، صحيح؟\nأخبرني عنه يوماً ما!",
+          "control_codes": [],
+          "speaker": "Fiore",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0076",
+          "index": 76,
+          "original": "Colby:\nThanks, mister!",
+          "arabic": "كولبي:\nشكراً يا سيد!",
+          "control_codes": [],
+          "speaker": "Colby",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0077",
+          "index": 77,
+          "original": "Colby:\nI was cooped up in\nthat pod forever!",
+          "arabic": "كولبي:\nكنت محبوساً في تلك\nالكبسولة منذ الأزل!",
+          "control_codes": [],
+          "speaker": "Colby",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0078",
+          "index": 78,
+          "original": "Colby:\nI gotta get home or my folks\nwill have a fit. See you around!",
+          "arabic": "كولبي:\nعليّ العودة للمنزل وإلا سيغضب\nوالداي كثيراً. أراك لاحقاً!",
+          "control_codes": [],
+          "speaker": "Colby",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0079",
+          "index": 79,
+          "original": "Mimolette:\nThank you, sir!",
+          "arabic": "ميموليت:\nشكراً يا سيدي!",
+          "control_codes": [],
+          "speaker": "Mimolette",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0080",
+          "index": 80,
+          "original": "Mimolette:\nNice to meet you. My name's\nMimolette. I hope Colby's okay.\n",
+          "arabic": "ميموليت:\nسعدت بلقائك. اسمي ميموليت.\nأتمنى أن يكون كولبي بخير.",
+          "control_codes": [],
+          "speaker": "Mimolette",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0081",
+          "index": 81,
+          "original": "Mimolette:\nBeing a hero must be really hard,\nbut don't give up. I'm rooting for you!",
+          "arabic": "ميموليت:\nلا بد أن كونك بطلاً أمر صعب،\nلكن لا تستسلم. أنا أشجعك!",
+          "control_codes": [],
+          "speaker": "Mimolette",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0082",
+          "index": 82,
+          "original": "Hosomaki:\nThat was a tight squeeze!",
+          "arabic": "هوسوماكي:\nكان المكان ضيقاً جداً!",
+          "control_codes": [],
+          "speaker": "Hosomaki",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0083",
+          "index": 83,
+          "original": "Hosomaki:\nThanks for getting me out. I\ngotta get back to making [0xF950]onigiri[0xF941].\nYou know, stuffed rice balls.",
+          "arabic": "هوسوماكي:\nشكراً لإنقاذي! عليّ العودة\nلصنع [0xF950]كرات الأرز[0xF941] المحشوة.",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Hosomaki",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1000.CTD:ct210010.ctd:0084",
+          "index": 84,
+          "original": "Hosomaki:\nFresher and more filling than\nyour average sandwich! One\ntaste and you'll be hooked!",
+          "arabic": "هوسوماكي:\nأطزج وأكثر إشباعاً من أي\nشطيرة عادية! لقمة واحدة\nوستدمنها!",
+          "control_codes": [],
+          "speaker": "Hosomaki",
+          "context": "G000/m1000/SY1000.CTD/ct210010.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

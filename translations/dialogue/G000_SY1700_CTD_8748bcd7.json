@@ -1,0 +1,169 @@
+{
+  "archive_id": "G000_SY1700_CTD_8748bcd7",
+  "primary_name": "SY1700.CTD",
+  "raw_sha1": "8748bcd7e92698c2a4580fca7e42052f9fb0c463",
+  "logical_size": 288,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1700,
+      "member_lba": 173920,
+      "record_index": 1,
+      "name": "SY1700.CTD",
+      "abs_lba": 173922,
+      "iso_offset": 356192256,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 288
+    },
+    {
+      "group": "G107",
+      "member_id": 1,
+      "member_lba": 806687,
+      "record_index": 13,
+      "name": "SY1700.CTD",
+      "abs_lba": 807195,
+      "iso_offset": 1653135360,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 288
+    },
+    {
+      "group": "G107",
+      "member_id": 11,
+      "member_lba": 813655,
+      "record_index": 28,
+      "name": "SY1700.CTD",
+      "abs_lba": 814888,
+      "iso_offset": 1668890624,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 288
+    },
+    {
+      "group": "G107",
+      "member_id": 14,
+      "member_lba": 818120,
+      "record_index": 13,
+      "name": "SY1700.CTD",
+      "abs_lba": 818630,
+      "iso_offset": 1676554240,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 288
+    },
+    {
+      "group": "G107",
+      "member_id": 19,
+      "member_lba": 819701,
+      "record_index": 25,
+      "name": "SY1700.CTD",
+      "abs_lba": 820986,
+      "iso_offset": 1681379328,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 288
+    },
+    {
+      "group": "G107",
+      "member_id": 25,
+      "member_lba": 823614,
+      "record_index": 13,
+      "name": "SY1700.CTD",
+      "abs_lba": 824123,
+      "iso_offset": 1687803904,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 288
+    },
+    {
+      "group": "G107",
+      "member_id": 32,
+      "member_lba": 829131,
+      "record_index": 67,
+      "name": "SY1700.CTD",
+      "abs_lba": 831101,
+      "iso_offset": 1702094848,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 288
+    },
+    {
+      "group": "G107",
+      "member_id": 34,
+      "member_lba": 833169,
+      "record_index": 13,
+      "name": "SY1700.CTD",
+      "abs_lba": 833679,
+      "iso_offset": 1707374592,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 288
+    },
+    {
+      "group": "G107",
+      "member_id": 39,
+      "member_lba": 836267,
+      "record_index": 30,
+      "name": "SY1700.CTD",
+      "abs_lba": 837388,
+      "iso_offset": 1714970624,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 288
+    },
+    {
+      "group": "G107",
+      "member_id": 40,
+      "member_lba": 838497,
+      "record_index": 13,
+      "name": "SY1700.CTD",
+      "abs_lba": 839006,
+      "iso_offset": 1718284288,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 288
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct070000.ctd",
+      "string_count": 3,
+      "entries": [
+        {
+          "id": "SY1700.CTD:ct070000.ctd:0000",
+          "index": 0,
+          "original": "Istara:\nNgha!",
+          "arabic": "إستارا:\nنغاه!",
+          "control_codes": [],
+          "speaker": "Istara",
+          "context": "G000/m1700/SY1700.CTD/ct070000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1700.CTD:ct070000.ctd:0001",
+          "index": 1,
+          "original": "%s:%s.%s",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1700/SY1700.CTD/ct070000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1700.CTD:ct070000.ctd:0002",
+          "index": 2,
+          "original": "Body count: %s",
+          "arabic": "عدد المهزومين: %s",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1700/SY1700.CTD/ct070000.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

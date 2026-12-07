@@ -1,0 +1,56 @@
+{
+  "archive_id": "G000_SY1022_CTD_4e181af4",
+  "primary_name": "SY1022.CTD",
+  "raw_sha1": "4e181af4c7ffc7ca9a44a2f9f49680d959ebd02f",
+  "logical_size": 192,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1022,
+      "member_lba": 173724,
+      "record_index": 1,
+      "name": "SY1022.CTD",
+      "abs_lba": 173726,
+      "iso_offset": 355790848,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 192
+    },
+    {
+      "group": "G100",
+      "member_id": 121,
+      "member_lba": 581126,
+      "record_index": 42,
+      "name": "SY1022.CTD",
+      "abs_lba": 582299,
+      "iso_offset": 1192548352,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 192
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001210.ctd",
+      "string_count": 1,
+      "entries": [
+        {
+          "id": "SY1022.CTD:ct001210.ctd:0000",
+          "index": 0,
+          "original": "Focus on [0xF959]duplicating[0xF941]\nthe enemy's moves.",
+          "arabic": "ركّز على [0xF959]نسخ[0xF941]\nحركات العدو.",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1022/SY1022.CTD/ct001210.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

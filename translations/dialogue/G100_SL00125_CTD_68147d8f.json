@@ -1,0 +1,221 @@
+{
+  "archive_id": "G100_SL00125_CTD_68147d8f",
+  "primary_name": "SL00125.CTD",
+  "raw_sha1": "68147d8f2ac4c0eda100b62153a6f5c8309eaec3",
+  "logical_size": 7744,
+  "is_compressed": 0,
+  "sector_count": 4,
+  "disc_locations": [
+    {
+      "group": "G100",
+      "member_id": 125,
+      "member_lba": 583453,
+      "record_index": 4,
+      "name": "SL00125.CTD",
+      "abs_lba": 583472,
+      "iso_offset": 1194950656,
+      "sector_count": 4,
+      "is_compressed": 0,
+      "logical_size": 7744
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001260.ctd",
+      "string_count": 19,
+      "entries": [
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0000",
+          "index": 0,
+          "original": "[0x8358][0x835E][0x8362][0x8374][0x838D][0x815B][0x838B]([0x8DEC][0x90AC][0x9286]/Ver.1125)\n%s:%s.%s",
+          "arabic": "قائمة فريق العمل (Ver.1125)\n%s:%s.%s",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0001",
+          "index": 1,
+          "original": "SAMURAI LEGEND MUSASHI\n\n\nCast\n\nMusashi    Lenne Hardt\n\nPrincess Mycella   Jasmine Allen\n\nPresident Gandrake   Douglas Kirk\n\n\nBurrini   Vicki Glass\nFontina   Michele Stayner\nMirabo   Bianca Allen\nMaribo   Bianca Allen\nIstara    Gerri Sorrells\nClochette   Rumiko Varnes\n\n\nRothschild   Michael Rhys\nGlogg   Murray Johnson\nRiesling   Michael Naishtut\nMalbec   Yuko Yunokawa\nShiraz   Jack Merluzzi\n\nMaster Mew   Barry Gjerde\n",
+          "arabic": "موساشي: أسطورة الساموراي\n\n\nالأداء الصوتي\n\nموساشي - Lenne Hardt\n\nالأميرة ميسيلا - Jasmine Allen\n\nالرئيس غاندريك - Douglas Kirk\n\n\nبوريني - Vicki Glass\nفونتينا - Michele Stayner\nميرابو - Bianca Allen\nماريبو - Bianca Allen\nإستارا - Gerri Sorrells\nكلوشيت - Rumiko Varnes\n\n\nروتشيلد - Michael Rhys\nغلوغ - Murray Johnson\nريسلينغ - Michael Naishtut\nمالبيك - Yuko Yunokawa\nشيراز - Jack Merluzzi\n\nالمعلم ميو - Barry Gjerde\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0002",
+          "index": 2,
+          "original": "\nDirector   Yoichi Yoshimoto\n\n\nMain Character Designer   Tetsuya Nomura\n\n\nCharacter Designers\nTakuya Iwasaki\nGen Kobayashi\nTomoyuki Sato\nDaigo Tsukada\n\n\nCharacter & Publicity Art Designers\nMihoko Ishii\nFumi Nakashima\n\n\n\nPlanners\nYou Miyazaki\nTomokazu Shibata\nTai Yasue\nKunitaka Yoshioka\n\n",
+          "arabic": "\nالمخرج - Yoichi Yoshimoto\n\n\nمصمم الشخصيات الرئيسي - Tetsuya Nomura\n\n\nمصممو الشخصيات\nTakuya Iwasaki\nGen Kobayashi\nTomoyuki Sato\nDaigo Tsukada\n\n\nمصممو الشخصيات وفنون الدعاية\nMihoko Ishii\nFumi Nakashima\n\n\n\nالمخططون\nYou Miyazaki\nTomokazu Shibata\nTai Yasue\nKunitaka Yoshioka\n\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0003",
+          "index": 3,
+          "original": "\nLead Programmer   Satoshi Kishiwada\n\n\nSystem[0x8140]Programmers\nTamotsu Goto\nSumio Nasu\nKenro Tsujimoto\n\n\nCharacter Programmer   Naoto Uenaka\n\nBattle Programmers\nKeiji Kikuchi\nYoshihide Kou\nHideki Matsuoka\nMasashi Nakamichi\n\n\nScript Programmer   Toshimi Kahara\n\n\nLead Designer   Takeshi Fujimoto\n\n\nLead Character Modeling Designer   Kouzo Iwasaki\n\n",
+          "arabic": "\nالمبرمج الرئيسي - Satoshi Kishiwada\n\n\nمبرمجو النظام\nTamotsu Goto\nSumio Nasu\nKenro Tsujimoto\n\n\nمبرمج الشخصيات - Naoto Uenaka\n\nمبرمجو القتال\nKeiji Kikuchi\nYoshihide Kou\nHideki Matsuoka\nMasashi Nakamichi\n\n\nمبرمج النصوص - Toshimi Kahara\n\n\nالمصمم الرئيسي - Takeshi Fujimoto\n\n\nكبير مصممي نماذج الشخصيات\nKouzo Iwasaki\n\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0004",
+          "index": 4,
+          "original": "Character Modeling Designers\nTakashi Itai\nYasuhiko Onishi\nRumiko Sawada\nToru Yamasaki\n\nBackground  Art Designer   Eiji Yamashita\n\nBackground Texture Designers\nTakashi Hama\nToru Honda\nJyun Ogawa\nSyoji Otani\nMasato Wakimura\n\nBackground Modeling Designers\nKisyoshi Kondo\nYasuyuki Matsunami\nKeita Shinagawa\n\nLead Motion  Designer   Masahiko Miki\n\nMotion  Designers\nKouji Inoue\nAkihiro Iwata\nYoshiaki Teshima\nHiroshi Umemura\nTakashi Yokotani",
+          "arabic": "مصممو نماذج الشخصيات\nTakashi Itai\nYasuhiko Onishi\nRumiko Sawada\nToru Yamasaki\n\nمصمم فنون الخلفيات - Eiji Yamashita\n\nمصممو خامات الخلفيات\nTakashi Hama\nToru Honda\nJyun Ogawa\nSyoji Otani\nMasato Wakimura\n\nمصممو نماذج الخلفيات\nKisyoshi Kondo\nYasuyuki Matsunami\nKeita Shinagawa\n\nكبير مصممي الحركة - Masahiko Miki\n\nمصممو الحركة\nKouji Inoue\nAkihiro Iwata\nYoshiaki Teshima\nHiroshi Umemura\nTakashi Yokotani",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0005",
+          "index": 5,
+          "original": "Lead Visual Efect Designer   Hirotaka Sugiyama\nVisual Efect Designer   Masahiro Shinoda\n\n[0x8160]Sound [0x8160]\n[0x8140]\nComposers\nMasashi Hamauzu\nJunya Nakano\nTakayuki Iwai[0x8140]<Wavelink Zeal>\nYuki Iwai[0x8140]<Wavelink Zeal>\n\nSynthesizer Operator   Ryo Yamazaki\t\t\n\nSound  Programmer   Minoru Akao\n\nSound Tool Programmer   Satoshi Akamatsu\n\nMovie Sound Editor   Shojiro Nakaoka\n\nGame Sound & Dialogue Editors\n Ryo Inakura\n Asako Suga\nTakayuki Iwai[0x8140]<Wavelink Zeal>\nYuki Iwai[0x8140]<Wavelink Zeal>\n\nProduction Manager   Masayuki Tanaka\nProduction Assistants\nMasashi Kitagawa\nRie Tsukamoto\n",
+          "arabic": "كبير مصممي المؤثرات البصرية\nHirotaka Sugiyama\nمصمم المؤثرات البصرية - Masahiro Shinoda\n\n[0x8160]الصوت[0x8160]\n\nالملحنون\nMasashi Hamauzu\nJunya Nakano\nTakayuki Iwai <Wavelink Zeal>\nYuki Iwai <Wavelink Zeal>\n\nمشغّل المركّب الصوتي - Ryo Yamazaki\n\nمبرمج الصوت - Minoru Akao\n\nمبرمج أدوات الصوت - Satoshi Akamatsu\n\nمحرر صوت المشاهد - Shojiro Nakaoka\n\nمحررو صوت اللعبة والحوارات\nRyo Inakura\nAsako Suga\nTakayuki Iwai <Wavelink Zeal>\nYuki Iwai <Wavelink Zeal>\n\nمدير الإنتاج - Masayuki Tanaka\nمساعدو الإنتاج\nMasashi Kitagawa\nRie Tsukamoto\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0006",
+          "index": 6,
+          "original": "\n[0x8160]Voice Actor Coordination[0x8160]\n\nFulford Enterprises, Ltd.\nIst Co., LTD.\nPhoenix Productions, INC\n\nDialogue Director   Greg Dale\n\nVoice Reco[0x8292]ding Studio   Procen Studio Co., Ltd.\n\nMixer   Masanori Tsuchiya\nAssistant Mixer   Nobuhiro Negishi\n\nActors & Studio Booking   Half HP Studio Co., Ltd.\nCoordinators\nAkiko[0x8140]Fujita\nMichiko Kayasaki\nAkiko[0x8140]Nakamura\n\n\n\n[0x8160]Recording[0x8160]\n\nViolin[0x8140][0x8140][0x8140]Hijiri Kuwano\nCello[0x8140][0x8140][0x8140]Haruki Wakaba\n\nOboe[0x8140][0x8140][0x8140]Hiroshi Shibayama\nFlute [0x8195] Piccolo [0x8140][0x8140][0x8140]Takashi Asahi\n\n",
+          "arabic": "\n[0x8160]تنسيق الأداء الصوتي[0x8160]\n\nFulford Enterprises, Ltd.\nIst Co., LTD.\nPhoenix Productions, INC\n\nمخرج الحوارات - Greg Dale\n\nاستوديو التسجيل الصوتي\nProcen Studio Co., Ltd.\n\nمهندس المزج - Masanori Tsuchiya\nمساعد المزج - Nobuhiro Negishi\n\nحجز الممثلين والاستوديو\nHalf HP Studio Co., Ltd.\nالمنسقون\nAkiko Fujita\nMichiko Kayasaki\nAkiko Nakamura\n\n\n[0x8160]التسجيل الموسيقي[0x8160]\n\nالكمان - Hijiri Kuwano\nالتشيلو - Haruki Wakaba\n\nالأوبوا - Hiroshi Shibayama\nالفلوت [0x8195] البيكولو - Takashi Asahi\n\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0007",
+          "index": 7,
+          "original": "Drums[0x8140][0x8140][0x8140]Soul Toul\nAcoustic Guitar[0x8140][0x8140][0x8140]Toru Tabei\nGuitar & Bass[0x8140][0x8140][0x8140]Katsuyuki Nagano\n\nRecording & Mixing Engineer[0x8140][0x8140][0x8140]Hiroshi Goto\nAssistant Engineer[0x8140][0x8140][0x8140]Tatsuhiro Yoshida \nRecording & Mixing Studio[0x8140][0x8140][0x8140]Little Bach\nRecording Coordinator[0x8140][0x8140][0x8140]Fumio Takano\n\n\n\n[0x81A6][0x82B1][0x82B1][0x82C9] THX[0x838D][0x8353] [0x82C6] [0x8368][0x838B][0x8372][0x815B][0x838D][0x8353] [0x82F0][0x955C][0x8EA6][0x82B5][0x82C4][0x82AD][0x82BE][0x82B3][0x8160][0x82A2][0x8142]\n\n\n",
+          "arabic": "الطبول - Soul Toul\nالغيتار الصوتي - Toru Tabei\nالغيتار والباص - Katsuyuki Nagano\n\nمهندس التسجيل والمزج - Hiroshi Goto\nمساعد المهندس - Tatsuhiro Yoshida\nاستوديو التسجيل والمزج - Little Bach\nمنسق التسجيل - Fumio Takano\n\n\n\n[0x8160]شعارا THX و Dolby[0x8160]\n\n\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0008",
+          "index": 8,
+          "original": "[0x8160]Opening[0x8140]Animation[0x8160]\n\nStoryboards  Yoshinori Kanada\n\nDirector    Hiroyuki Imaishi\n\nAnimation Supervisor  Yasuto Murata\n\nAnimation   Gainax\nAnimators\nAkira Amemiya\nHitomi Hasegawa\nRyoji Masuyama\nKeisuke Sasaki\nSayaka Toda\nKeisuke Watanabe\nSatoshi Yamaguchi\n\nAdditional Animation\nDr. Movie\nFrontline\nMadhouse\nMiho Ayabe (Shaft)\n\nColoring & Quality Inspector   Tomoe Takaya\n\n",
+          "arabic": "[0x8160]الرسوم المتحركة الافتتاحية[0x8160]\n\nالقصة المصورة - Yoshinori Kanada\n\nالمخرج - Hiroyuki Imaishi\n\nمشرف التحريك - Yasuto Murata\n\nالتحريك - Gainax\nالمحركون\nAkira Amemiya\nHitomi Hasegawa\nRyoji Masuyama\nKeisuke Sasaki\nSayaka Toda\nKeisuke Watanabe\nSatoshi Yamaguchi\n\nتحريك إضافي\nDr. Movie\nFrontline\nMadhouse\nMiho Ayabe (Shaft)\n\nالتلوين وفحص الجودة - Tomoe Takaya\n\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0009",
+          "index": 9,
+          "original": "Painting\nDigital @ Shaft\nNatsuko Fukuhara\nKensuke Katsu\nHiroko Otsuka\nKanako Sato\nIzumi Takizawa\nYasuko Watanabe\n\nAdditional Painting    Frontline\n\nBackgrounds   Hiroshi Sasaki\n\nEffects & Composites\nTakeshi Ando\nYoshihisa Oyama\n\nEditing   Gonzo   Aya Hida\n\nProduction Manager   Shingo Kosuge\n\nProduction Coordinators\nShoichi Osada\nYutaka Uemura\n\nProduction Assistants\nHaruka Mita\nKyoko Muramatsu",
+          "arabic": "التلوين\nDigital @ Shaft\nNatsuko Fukuhara\nKensuke Katsu\nHiroko Otsuka\nKanako Sato\nIzumi Takizawa\nYasuko Watanabe\n\nتلوين إضافي - Frontline\n\nالخلفيات - Hiroshi Sasaki\n\nالمؤثرات والتركيب\nTakeshi Ando\nYoshihisa Oyama\n\nالمونتاج - Gonzo - Aya Hida\n\nمدير الإنتاج - Shingo Kosuge\n\nمنسقو الإنتاج\nShoichi Osada\nYutaka Uemura\n\nمساعدو الإنتاج\nHaruka Mita\nKyoko Muramatsu",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0010",
+          "index": 10,
+          "original": "Kumiko Sano\nChie Tamiya\nHiromi Wakabayashi\n\nProducer   Hiroki Sato\n\nMovie Production   Gainax\n\n[0x81A6][0x834B][0x8343][0x8369][0x8362][0x834E][0x8358] [0x838D][0x8353][0x955C][0x8EA6][0x82B5][0x82DC][0x8160][0x82B7][0x8142]\n\nOpening Theme \"Samurai Struck\"\t\t\n(C)2004 Solid Co., Ltd., Square Enix Co, Ltd., and Five Nine Factory Co., Ltd.\t\t\n\nPerformed by  The SurfCoasters\nGuitar   Shigeo Naka\nBass   Nobuhiro Kurita\nDrums   Naotaka Seki\n\nComposer   Shigeo Naka\nArrangement   The Surf Coasters\n\nRecording & Mixing Engineer  Katsuhiro Nagano\nAssistant Engineer   Toshio Ito\n\nRecording & Mixing Studio   Dutchmama Studio\n\nProducer   Five Nine Factory Co., Ltd.   Masa Sakuma\n",
+          "arabic": "Kumiko Sano\nChie Tamiya\nHiromi Wakabayashi\n\nالمنتج - Hiroki Sato\n\nإنتاج الفيلم - Gainax\n\n[0x8160]شعار Gainax[0x8160]\n\nأغنية البداية \"Samurai Struck\"\n(C)2004 Solid Co., Ltd., Square Enix Co., Ltd.,\nand Five Nine Factory Co., Ltd.\n\nأداء - The SurfCoasters\nالغيتار - Shigeo Naka\nالباص - Nobuhiro Kurita\nالطبول - Naotaka Seki\n\nالتلحين - Shigeo Naka\nالتوزيع - The Surf Coasters\n\nمهندس التسجيل والمزج - Katsuhiro Nagano\nمساعد المهندس - Toshio Ito\n\nاستوديو التسجيل والمزج - Dutchmama Studio\n\nالمنتج - Five Nine Factory Co., Ltd.\nMasa Sakuma\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0011",
+          "index": 11,
+          "original": "[0x8160]Square Enix Co., Ltd. Localization[0x8160]\n\nGeneral Manager   Akira Kashiwagi\n\nLocalization Coordinators\nShingo Hosokawa\nFumiko Kurokawa\n\n[0x8160]Square Enix Co., Ltd. Quality Assurance[0x8160]\n\nQA Coordinator   Naoyuki Hirayama\n\nQA Assistant Coordinators\nShinichi Kimura\nTomokazu Nagamori\n\nQA Technical Assistants\nHisato Iwatsuki\nYusuke Sadamasa\n\nQA Staff\nWakana Kato\nTomokazu Koyama\nNobuyuki Nishimura\nToru Saito\nHironori Sato\nTakahiro Shibuya\nKaori Sugawara\n",
+          "arabic": "[0x8160]التوطين - Square Enix Co., Ltd.[0x8160]\n\nالمدير العام - Akira Kashiwagi\n\nمنسقو التوطين\nShingo Hosokawa\nFumiko Kurokawa\n\n[0x8160]ضمان الجودة - Square Enix Co., Ltd.[0x8160]\n\nمنسق ضمان الجودة - Naoyuki Hirayama\n\nمساعدو تنسيق ضمان الجودة\nShinichi Kimura\nTomokazu Nagamori\n\nالمساعدون التقنيون لضمان الجودة\nHisato Iwatsuki\nYusuke Sadamasa\n\nفريق ضمان الجودة\nWakana Kato\nTomokazu Koyama\nNobuyuki Nishimura\nToru Saito\nHironori Sato\nTakahiro Shibuya\nKaori Sugawara\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0012",
+          "index": 12,
+          "original": "Masanori Tsuchiya\nYosuke Tsukamoto\nYasutaka Tuda\n\n...and many others\n\nQA Director   Yukihiro Shibuya\nGeneral Manager   Akihito Shoji\n\n\nRating Advisors\nHiroko Hamada\nSueko Kogai\nReiko Kondo\n\n\n[0x8160]Square Enix, Inc.[0x8160]\n\nQuality Assurance Manager     David \"Ribs\" Carrillo\n\nAssistant QA Manager     Mohammed A.C. Wright\n\nSenior Lead Product Analyst     Aaron J. Adams\n\nQA Associate     Jason Sanders\n\nLead Product Analyst     Matt Hilton\n",
+          "arabic": "Masanori Tsuchiya\nYosuke Tsukamoto\nYasutaka Tuda\n\n...وآخرون كثيرون\n\nمدير ضمان الجودة - Yukihiro Shibuya\nالمدير العام - Akihito Shoji\n\n\nمستشارو التصنيف\nHiroko Hamada\nSueko Kogai\nReiko Kondo\n\n\n[0x8160]Square Enix, Inc.[0x8160]\n\nمدير ضمان الجودة - David \"Ribs\" Carrillo\n\nمساعد مدير ضمان الجودة\nMohammed A.C. Wright\n\nكبير محللي المنتجات - Aaron J. Adams\n\nأخصائي ضمان الجودة - Jason Sanders\n\nمحلل المنتجات الرئيسي - Matt Hilton\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0013",
+          "index": 13,
+          "original": "Assistant Lead Product Analyst     Greg Melancon\n\nProduct Analysts\nCarmelo Cabezo\nDavid T. Doan\nJohnny Fournier \nGlenn Lee\nMatt L. Martinez\nHarley Meeks\n\nQA Translators\nArthur T. Kawamoto\nKazuo M. Tanaka\n\nLocalization Specialists\nBrody Phillips\nLaurie Spillane\n\nEditorial Specialist     Jennifer L. Mukai\n\nLocalization Manager     Yutaka Sano\n\nCustomer Support\nRyan Riley\nAnthony Montana\n\nMarketing Communications\nFelice Wu\n",
+          "arabic": "مساعد محلل المنتجات الرئيسي\nGreg Melancon\n\nمحللو المنتجات\nCarmelo Cabezo\nDavid T. Doan\nJohnny Fournier\nGlenn Lee\nMatt L. Martinez\nHarley Meeks\n\nمترجمو ضمان الجودة\nArthur T. Kawamoto\nKazuo M. Tanaka\n\nأخصائيو التوطين\nBrody Phillips\nLaurie Spillane\n\nأخصائية التحرير - Jennifer L. Mukai\n\nمدير التوطين - Yutaka Sano\n\nدعم العملاء\nRyan Riley\nAnthony Montana\n\nاتصالات التسويق\nFelice Wu\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0014",
+          "index": 14,
+          "original": "Kumiko Hakushi\nFreddie K. Hashi\n\nMarketing\t\nFernando Bustamante\nPatrick H. Cervantes\nJonathan Cooperson\nPhilip Ser\n\nSales\nAlaine C. Deleon\nTraci Jones\nKenneth Chung\n\nLegal   Neal Black\n\nPresident & COO      Ichiro Otobe\n",
+          "arabic": "Kumiko Hakushi\nFreddie K. Hashi\n\nالتسويق\nFernando Bustamante\nPatrick H. Cervantes\nJonathan Cooperson\nPhilip Ser\n\nالمبيعات\nAlaine C. Deleon\nTraci Jones\nKenneth Chung\n\nالشؤون القانونية - Neal Black\n\nالرئيس ومدير العمليات - Ichiro Otobe\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0015",
+          "index": 15,
+          "original": "Executive Publicity Producer  Kouji Taguchi\n\nPublicity Director   Ryutaro Sasaki\nPublicity Staff   Daisuke Yamamoto\nPublicity Assistant   Shiho Tsuyuki\n\n\nOverseas Sales & Marketing   Koji Suga\n\n\nProduction Manager   Rie Nishi\nProduction Assistant   Kosuke Miyamoto\n\n\nSpecial Thanks to\nMiki Akakura\nTakeshi Aramaki\nEmiko Funahashi\nHiroshi Harada\nTomohiro Hasegawa\nAyako Hino\nTakashi Idogawa\nMasami Ina[0x8286]uku\nKazuma Ito\nKosei Ito\nSaiko Ka[0x8286]uku\nYasuhiko Kyo\nMiwa Maki",
+          "arabic": "المنتج التنفيذي للدعاية - Kouji Taguchi\n\nمدير الدعاية - Ryutaro Sasaki\nفريق الدعاية - Daisuke Yamamoto\nمساعدة الدعاية - Shiho Tsuyuki\n\n\nالمبيعات والتسويق الخارجي - Koji Suga\n\n\nمديرة الإنتاج - Rie Nishi\nمساعد الإنتاج - Kosuke Miyamoto\n\n\nشكر خاص إلى\nMiki Akakura\nTakeshi Aramaki\nEmiko Funahashi\nHiroshi Harada\nTomohiro Hasegawa\nAyako Hino\nTakashi Idogawa\nMasami Inafuku\nKazuma Ito\nKosei Ito\nSaiko Kafuku\nYasuhiko Kyo\nMiwa Maki",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0016",
+          "index": 16,
+          "original": "Syun Moriya\nToshiaki Naito\nYoshie Nishimura\nYuki Nishimura \nAkihiro Notsu\nMika Okada\nTetsuya Okamoto\nShiho Sasaki\nToshinori Shimono\nTakuya Shiraiwa\nChiyo Sonoda\nKiyomi Tanikawa\nKazuyoshi Tashiro\nIzumi Tsukushi\nColin Williamson\nNobufumi Yamada\n...and everyone at Square Enix Co., Ltd.\n\n\nAssociate Producer   Hiroyuki Miura\n\nProducer   Takashi Tokita\n\nExecutive Producer\t\tYoichi Wada\n",
+          "arabic": "Syun Moriya\nToshiaki Naito\nYoshie Nishimura\nYuki Nishimura\nAkihiro Notsu\nMika Okada\nTetsuya Okamoto\nShiho Sasaki\nToshinori Shimono\nTakuya Shiraiwa\nChiyo Sonoda\nKiyomi Tanikawa\nKazuyoshi Tashiro\nIzumi Tsukushi\nColin Williamson\nNobufumi Yamada\n...والجميع في Square Enix Co., Ltd.\n\n\nالمنتج المشارك - Hiroyuki Miura\n\nالمنتج - Takashi Tokita\n\nالمنتج التنفيذي - Yoichi Wada\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0017",
+          "index": 17,
+          "original": "",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SL00125.CTD:ct001260.ctd:0018",
+          "index": 18,
+          "original": "",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G100/m125/SL00125.CTD/ct001260.ctd",
+          "validation": "untouched"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

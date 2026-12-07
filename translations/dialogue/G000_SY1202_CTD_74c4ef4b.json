@@ -1,0 +1,171 @@
+{
+  "archive_id": "G000_SY1202_CTD_74c4ef4b",
+  "primary_name": "SY1202.CTD",
+  "raw_sha1": "74c4ef4bcf96387021585ca63ab6cedbd5d3080d",
+  "logical_size": 1072,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1202,
+      "member_lba": 173790,
+      "record_index": 1,
+      "name": "SY1202.CTD",
+      "abs_lba": 173792,
+      "iso_offset": 355926016,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 1072
+    },
+    {
+      "group": "G102",
+      "member_id": 2,
+      "member_lba": 626263,
+      "record_index": 105,
+      "name": "SY1202.CTD",
+      "abs_lba": 628981,
+      "iso_offset": 1288153088,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 1072
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct020020.ctd",
+      "string_count": 10,
+      "entries": [
+        {
+          "id": "SY1202.CTD:ct020020.ctd:0000",
+          "index": 0,
+          "original": "[0x8140][0x8140][0x8140][0x8140][0x8140][0x8140][0x8140][0x8140]\n  [0x8140]FLYING MACHINE RAMPAGE\n\nObliterate enemy flyers by\nknocking them into tunnel walls!\n\nLeft analog stick+[0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF950]Side swing[0xF941]\n                      [0xF953][0xF1AD][0xF940][0xF956][0x81A2][0xF941]: [0xF950]Turbo boost[0xF941]\n",
+          "arabic": "\n  هياج الآلة الطائرة\n\nدمّر طائرات الأعداء بدفعها\nنحو جدران النفق!\n\nالعصا اليسرى+[0xF953][0xF1AD][0xF940][0xF957][0xF1B0][0xF941]: [0xF950]ضربة جانبية[0xF941]\n                      [0xF953][0xF1AD][0xF940][0xF956][0x81A2][0xF941]: [0xF950]دفع توربيني[0xF941]\n",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF957]",
+            "[0xF1B0]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF956]",
+            "[0xF941]",
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1202/SY1202.CTD/ct020020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1202.CTD:ct020020.ctd:0001",
+          "index": 1,
+          "original": "[0x8140]Destruction Score: %s\n[0x8140]%s Enemies Downed\n",
+          "arabic": "نقاط التدمير: %s\nإسقاط %s أعداء\n",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1202/SY1202.CTD/ct020020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1202.CTD:ct020020.ctd:0002",
+          "index": 2,
+          "original": "[0x8140]Evasion Score: %s\n[0x8140]%s HP Remaining",
+          "arabic": "نقاط التفادي: %s\nالصحة المتبقية: %s HP",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1202/SY1202.CTD/ct020020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1202.CTD:ct020020.ctd:0003",
+          "index": 3,
+          "original": "Overall Rating: %s\n%s",
+          "arabic": "التقييم العام: %s\n%s",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1202/SY1202.CTD/ct020020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1202.CTD:ct020020.ctd:0004",
+          "index": 4,
+          "original": "[0x8140]Cash: [0xF959][0xF2F4]%s[0xF941]\n\n[0x8140]Prize: [0xF947]%s[0xF946] [0xF959]%a[0xF941][0x8140]",
+          "arabic": "المال: [0xF959][0xF2F4]%s[0xF941]\n\nالجائزة: [0xF947]%s[0xF946] [0xF959]%a[0xF941]",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF2F4]",
+            "[0xF941]",
+            "[0xF947]",
+            "[0xF946]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1202/SY1202.CTD/ct020020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1202.CTD:ct020020.ctd:0005",
+          "index": 5,
+          "original": "Suicidal Maniac",
+          "arabic": "مجنون انتحاري",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1202/SY1202.CTD/ct020020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1202.CTD:ct020020.ctd:0006",
+          "index": 6,
+          "original": "Daredevil",
+          "arabic": "متهور",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1202/SY1202.CTD/ct020020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1202.CTD:ct020020.ctd:0007",
+          "index": 7,
+          "original": "Hotshot",
+          "arabic": "طيار بارع",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1202/SY1202.CTD/ct020020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1202.CTD:ct020020.ctd:0008",
+          "index": 8,
+          "original": "Flying Ace",
+          "arabic": "بطل الجو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1202/SY1202.CTD/ct020020.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1202.CTD:ct020020.ctd:0009",
+          "index": 9,
+          "original": "[0x8140]Cash: [0xF959][0xF2F4]%s[0xF941]\n\n[0x8140]Prize: Nothing[0x8140]",
+          "arabic": "المال: [0xF959][0xF2F4]%s[0xF941]\n\nالجائزة: لا شيء",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF2F4]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1202/SY1202.CTD/ct020020.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

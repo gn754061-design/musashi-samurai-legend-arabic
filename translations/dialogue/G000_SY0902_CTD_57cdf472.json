@@ -1,0 +1,1241 @@
+{
+  "archive_id": "G000_SY0902_CTD_57cdf472",
+  "primary_name": "SY0902.CTD",
+  "raw_sha1": "57cdf4723851c0adf9a13f65605b801f5f0c3a84",
+  "logical_size": 1984,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1,
+      "member_lba": 171256,
+      "record_index": 9,
+      "name": "SY0902.CTD",
+      "abs_lba": 171700,
+      "iso_offset": 351641600,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 1984
+    },
+    {
+      "group": "G000",
+      "member_id": 902,
+      "member_lba": 173623,
+      "record_index": 1,
+      "name": "SY0902.CTD",
+      "abs_lba": 173626,
+      "iso_offset": 355586048,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 1984
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct100010.ctd",
+      "string_count": 117,
+      "entries": [
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0000",
+          "index": 0,
+          "original": "Fermi[0xF940][0xF943][0xF2F7][0xF940][0xF943][0xF945][0xF945][0xF945]re",
+          "arabic": "فيرميير",
+          "control_codes": [
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF2F7]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0001",
+          "index": 1,
+          "original": "Mew",
+          "arabic": "ميو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0002",
+          "index": 2,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0003",
+          "index": 3,
+          "original": "Banon",
+          "arabic": "بانون",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0004",
+          "index": 4,
+          "original": "Tunnbrod",
+          "arabic": "تونبرود",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0005",
+          "index": 5,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0006",
+          "index": 6,
+          "original": "Modena",
+          "arabic": "مودينا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0007",
+          "index": 7,
+          "original": "Pepper",
+          "arabic": "بيبر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0008",
+          "index": 8,
+          "original": "Trixie",
+          "arabic": "تريكسي",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0009",
+          "index": 9,
+          "original": "Mugwort",
+          "arabic": "موغورت",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0010",
+          "index": 10,
+          "original": "Leyden",
+          "arabic": "ليدن",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0011",
+          "index": 11,
+          "original": "Golovnin",
+          "arabic": "غولوفنين",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0012",
+          "index": 12,
+          "original": "All[0xF940][0xF943][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]g[0xF940][0xF943][0xF944][0xF945][0xF1F9][0xF940][0xF943][0xF945][0xF945][0xF945]e",
+          "arabic": "أليجي",
+          "control_codes": [
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF944]",
+            "[0xF945]",
+            "[0xF1F9]",
+            "[0xF940]",
+            "[0xF943]",
+            "[0xF945]",
+            "[0xF945]",
+            "[0xF945]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0013",
+          "index": 13,
+          "original": "Geldbrenner",
+          "arabic": "غيلدبرينر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0014",
+          "index": 14,
+          "original": "Sybella",
+          "arabic": "سايبيلا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0015",
+          "index": 15,
+          "original": "Shiranzo",
+          "arabic": "شيرانزو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0016",
+          "index": 16,
+          "original": "Mrs. Tilsit",
+          "arabic": "السيدة تيلسيت",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0017",
+          "index": 17,
+          "original": "Lou",
+          "arabic": "لو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0018",
+          "index": 18,
+          "original": "Palou",
+          "arabic": "بالو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0019",
+          "index": 19,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0020",
+          "index": 20,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0021",
+          "index": 21,
+          "original": "Asadero",
+          "arabic": "أساديرو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0022",
+          "index": 22,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0023",
+          "index": 23,
+          "original": "Kiri",
+          "arabic": "كيري",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0024",
+          "index": 24,
+          "original": "Broccio",
+          "arabic": "بروتشيو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0025",
+          "index": 25,
+          "original": "Selfie",
+          "arabic": "سيلفي",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0026",
+          "index": 26,
+          "original": "Pecorino",
+          "arabic": "بيكورينو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0027",
+          "index": 27,
+          "original": "Taleggio",
+          "arabic": "تاليجيو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0028",
+          "index": 28,
+          "original": "Molbo",
+          "arabic": "مولبو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0029",
+          "index": 29,
+          "original": "Bel",
+          "arabic": "بيل",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0030",
+          "index": 30,
+          "original": "Asiago",
+          "arabic": "أسياغو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0031",
+          "index": 31,
+          "original": "Nox",
+          "arabic": "نوكس",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0032",
+          "index": 32,
+          "original": "Chimay",
+          "arabic": "شيماي",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0033",
+          "index": 33,
+          "original": "Raclette",
+          "arabic": "راكليت",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0034",
+          "index": 34,
+          "original": "Fiore",
+          "arabic": "فيوري",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0035",
+          "index": 35,
+          "original": "Tomme",
+          "arabic": "توم",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0036",
+          "index": 36,
+          "original": "Colby",
+          "arabic": "كولبي",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0037",
+          "index": 37,
+          "original": "Mimolette",
+          "arabic": "ميموليت",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0038",
+          "index": 38,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0039",
+          "index": 39,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0040",
+          "index": 40,
+          "original": "Hosomaki",
+          "arabic": "هوسوماكي",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0041",
+          "index": 41,
+          "original": "Mycella",
+          "arabic": "ميسيلا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0042",
+          "index": 42,
+          "original": "Burrini",
+          "arabic": "بوريني",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0043",
+          "index": 43,
+          "original": "Fontina",
+          "arabic": "فونتينا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0044",
+          "index": 44,
+          "original": "Maribo",
+          "arabic": "ماريبو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0045",
+          "index": 45,
+          "original": "Mirabo",
+          "arabic": "ميرابو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0046",
+          "index": 46,
+          "original": "Istara",
+          "arabic": "إستارا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0047",
+          "index": 47,
+          "original": "Clochette",
+          "arabic": "كلوشيت",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0048",
+          "index": 48,
+          "original": "Pecorino?",
+          "arabic": "بيكورينو؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0049",
+          "index": 49,
+          "original": "Trixie?",
+          "arabic": "تريكسي؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0050",
+          "index": 50,
+          "original": "Galvabot",
+          "arabic": "غالفابوت",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0051",
+          "index": 51,
+          "original": "Ninjaroid",
+          "arabic": "نينجارويد",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0052",
+          "index": 52,
+          "original": "Ninjaroid?",
+          "arabic": "نينجارويد؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0053",
+          "index": 53,
+          "original": "Ninja Rider",
+          "arabic": "فارس النينجا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0054",
+          "index": 54,
+          "original": "Red Ninja Rider",
+          "arabic": "فارس النينجا الأحمر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0055",
+          "index": 55,
+          "original": "Blasterbot",
+          "arabic": "الآلي المتفجر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0056",
+          "index": 56,
+          "original": "Ripper Bat",
+          "arabic": "الخفاش الممزق",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0057",
+          "index": 57,
+          "original": "Gorpus",
+          "arabic": "غوربوس",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0058",
+          "index": 58,
+          "original": "White Ninjaroid",
+          "arabic": "نينجارويد أبيض",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0059",
+          "index": 59,
+          "original": "Green Ninjaroid",
+          "arabic": "نينجارويد أخضر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0060",
+          "index": 60,
+          "original": "Vaporbot",
+          "arabic": "آلي البخار",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0061",
+          "index": 61,
+          "original": "Petrivore",
+          "arabic": "بيتريفور",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0062",
+          "index": 62,
+          "original": "Ninja Driller",
+          "arabic": "نينجا الحفار",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0063",
+          "index": 63,
+          "original": "Ninja Miner",
+          "arabic": "نينجا المنجم",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0064",
+          "index": 64,
+          "original": "Sumoroid",
+          "arabic": "سومورويد",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0065",
+          "index": 65,
+          "original": "Voltrabot",
+          "arabic": "فولترابوت",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0066",
+          "index": 66,
+          "original": "Drill Golem",
+          "arabic": "غولم الحفر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0067",
+          "index": 67,
+          "original": "Drill Golem II",
+          "arabic": "غولم الحفر 2",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0068",
+          "index": 68,
+          "original": "Scarlet Kraken",
+          "arabic": "الكراكن القرمزي",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0069",
+          "index": 69,
+          "original": "Ninja Ace",
+          "arabic": "نينجا النخبة",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0070",
+          "index": 70,
+          "original": "Salamander",
+          "arabic": "السلمندر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0071",
+          "index": 71,
+          "original": "Magma Drone",
+          "arabic": "طائرة الحمم",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0072",
+          "index": 72,
+          "original": "Oddball",
+          "arabic": "غريب الأطوار",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0073",
+          "index": 73,
+          "original": "Red Galvabot",
+          "arabic": "غالفابوت أحمر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0074",
+          "index": 74,
+          "original": "Yellow Ninjaroid",
+          "arabic": "نينجارويد أصفر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0075",
+          "index": 75,
+          "original": "Moltan",
+          "arabic": "مولتان",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0076",
+          "index": 76,
+          "original": "Arachnuke",
+          "arabic": "أراكنوك",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0077",
+          "index": 77,
+          "original": "Great Arachnuke",
+          "arabic": "أراكنوك العظيم",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0078",
+          "index": 78,
+          "original": "Ninja Trooper",
+          "arabic": "جندي النينجا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0079",
+          "index": 79,
+          "original": "Shadowbean",
+          "arabic": "فاصوليا الظل",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0080",
+          "index": 80,
+          "original": "Juggleranium",
+          "arabic": "جاغليرانيوم",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0081",
+          "index": 81,
+          "original": "Crimson Gorger",
+          "arabic": "غورجر القرمزي",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0082",
+          "index": 82,
+          "original": "Great Crimson Gorger",
+          "arabic": "غورجر القرمزي\nالعظيم",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0083",
+          "index": 83,
+          "original": "Arachnolia",
+          "arabic": "أراكنوليا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0084",
+          "index": 84,
+          "original": "Angry Angler",
+          "arabic": "السمكة الغاضبة",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0085",
+          "index": 85,
+          "original": "Yellow Angry Angler",
+          "arabic": "السمكة الغاضبة\nالصفراء",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0086",
+          "index": 86,
+          "original": "Picobean Man",
+          "arabic": "رجل بيكوبين",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0087",
+          "index": 87,
+          "original": "Picobean Woman",
+          "arabic": "امرأة بيكوبين",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0088",
+          "index": 88,
+          "original": "Picobean Chief",
+          "arabic": "زعيم بيكوبين",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0089",
+          "index": 89,
+          "original": "Male Lab Tech",
+          "arabic": "فني مختبر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0090",
+          "index": 90,
+          "original": "Vault Keeper",
+          "arabic": "حارس الخزنة",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0091",
+          "index": 91,
+          "original": "Vault Guardian",
+          "arabic": "حامي الخزنة",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0092",
+          "index": 92,
+          "original": "Vapor Knight",
+          "arabic": "فارس البخار",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0093",
+          "index": 93,
+          "original": "Blorb",
+          "arabic": "بلورب",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0094",
+          "index": 94,
+          "original": "Ninja Digitator",
+          "arabic": "نينجا الأرقام",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0095",
+          "index": 95,
+          "original": "Red Ninjaroid",
+          "arabic": "نينجارويد أحمر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0096",
+          "index": 96,
+          "original": "Ashura",
+          "arabic": "أشورا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0097",
+          "index": 97,
+          "original": "Musashi",
+          "arabic": "موساشي",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0098",
+          "index": 98,
+          "original": "Shadow Musashi",
+          "arabic": "ظل موساشي",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0099",
+          "index": 99,
+          "original": "Mycella",
+          "arabic": "ميسيلا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0100",
+          "index": 100,
+          "original": "Burrini",
+          "arabic": "بوريني",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0101",
+          "index": 101,
+          "original": "Fontina",
+          "arabic": "فونتينا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0102",
+          "index": 102,
+          "original": "Maribo",
+          "arabic": "ماريبو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0103",
+          "index": 103,
+          "original": "Mirabo",
+          "arabic": "ميرابو",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0104",
+          "index": 104,
+          "original": "Istara",
+          "arabic": "إستارا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0105",
+          "index": 105,
+          "original": "Clochette",
+          "arabic": "كلوشيت",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0106",
+          "index": 106,
+          "original": "Mystic Anthedon",
+          "arabic": "أنثيدون الميستيك",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0107",
+          "index": 107,
+          "original": "Gandrake's Anthedon",
+          "arabic": "أنثيدون غاندريك",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0108",
+          "index": 108,
+          "original": "Ninjaroid 2.0",
+          "arabic": "نينجارويد 2.0",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0109",
+          "index": 109,
+          "original": "Female Lab Tech",
+          "arabic": "فنية مختبر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0110",
+          "index": 110,
+          "original": "Gandrake",
+          "arabic": "غاندريك",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0111",
+          "index": 111,
+          "original": "Rothschild",
+          "arabic": "روتشيلد",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0112",
+          "index": 112,
+          "original": "Glogg",
+          "arabic": "غلوغ",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0113",
+          "index": 113,
+          "original": "Riesling",
+          "arabic": "ريسلينغ",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0114",
+          "index": 114,
+          "original": "Malbec",
+          "arabic": "مالبيك",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0115",
+          "index": 115,
+          "original": "Shiraz",
+          "arabic": "شيراز",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0902.CTD:ct100010.ctd:0116",
+          "index": 116,
+          "original": "Gandrake Nebulized",
+          "arabic": "غاندريك السديمي",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0902.CTD/ct100010.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

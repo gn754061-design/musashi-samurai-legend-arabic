@@ -1,0 +1,245 @@
+{
+  "archive_id": "G000_SY1011_CTD_b1fec012",
+  "primary_name": "SY1011.CTD",
+  "raw_sha1": "b1fec012d3cab3e5c9a43eaabec71d362b8a8e87",
+  "logical_size": 2864,
+  "is_compressed": 0,
+  "sector_count": 2,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1011,
+      "member_lba": 173692,
+      "record_index": 1,
+      "name": "SY1011.CTD",
+      "abs_lba": 173695,
+      "iso_offset": 355727360,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2864
+    },
+    {
+      "group": "G100",
+      "member_id": 110,
+      "member_lba": 576150,
+      "record_index": 12,
+      "name": "SY1011.CTD",
+      "abs_lba": 576331,
+      "iso_offset": 1180325888,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 2864
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct001100.ctd",
+      "string_count": 19,
+      "entries": [
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0000",
+          "index": 0,
+          "original": "Golovnin:\nAh, glad you stopped by.",
+          "arabic": "غولوفنين:\nآه، يسعدني مرورك هنا.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0001",
+          "index": 1,
+          "original": "Golovnin:\nWhy, if it isn't Musashi!\nHere to test your skills?",
+          "arabic": "غولوفنين:\nأهذا أنت يا موساشي!\nهل جئت لتختبر مهاراتك؟",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0002",
+          "index": 2,
+          "original": "Golovnin:\nBe sure to come\nback, my friend.",
+          "arabic": "غولوفنين:\nلا تتردد في العودة\nمجدداً يا صديقي.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0003",
+          "index": 3,
+          "original": "Let me into the ring!\nTell me what you know.\nEh, I'm busy.",
+          "arabic": "أدخلني إلى الحلبة!\nأخبرني بما تعرفه.\nأنا مشغول الآن.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0004",
+          "index": 4,
+          "original": "Golovnin:\nSo you're itching for a fight, eh?",
+          "arabic": "غولوفنين:\nإذن تتوق إلى القتال، هاه؟",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0005",
+          "index": 5,
+          "original": "Golovnin:\nAn impressive victory! Bravo! You\nhave shown your mettle here today.",
+          "arabic": "غولوفنين:\nنصر مبهر! أحسنت! لقد\nأثبتّ شجاعتك هنا اليوم.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0006",
+          "index": 6,
+          "original": "Golovnin:\nAh, too bad! But don't let it get\nyou down. The gods of gladiatorial\ncombat may smile upon you again.",
+          "arabic": "غولوفنين:\nآه، يا للخسارة! لا تيأس،\nربما يبتسم لك حظ الحلبة\nفي المرة القادمة.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0007",
+          "index": 7,
+          "original": "Golovnin:\nBah, you're pathetic! Forget Gandrake.\nMy own grandmother could thrash you!\nI'd get back to training if I were you.",
+          "arabic": "غولوفنين:\nباه، أداء ضعيف! انسَ غاندريك،\nحتى جدتي تستطيع هزيمتك!\nعُد إلى التدريب فوراً.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0008",
+          "index": 8,
+          "original": "Golovnin:\nMusashi, please go to Picodon Jungle!\nI hear Istara's living there among some\nodd little creatures called \"picobeans.\"",
+          "arabic": "غولوفنين:\nموساشي، اذهب لأدغال بيكودون!\nسمعت أن إستارا تعيش هناك مع\nمخلوقات غريبة تدعى \"بيكوبين\".",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0009",
+          "index": 9,
+          "original": "Golovnin:\nThere's talk in the village that Gandrake\nEnterprises has developed a do-it-yourself\nkit for making robotic warriors.",
+          "arabic": "غولوفنين:\nيُشاع في القرية أن شركة غاندريك\nطوّرت طقماً جاهزاً لصناعة\nمحاربين آليين.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0010",
+          "index": 10,
+          "original": "Golovnin:\nWith one of those kits, even an old goat\nlike me could build fighting robots! I could\nput on the bout of the century!",
+          "arabic": "غولوفنين:\nبأحد هذه الأطقم، حتى عجوز\nمثلي يمكنه صنع آليين للقتال\nوإقامة أعظم نزال في القرن!",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0011",
+          "index": 11,
+          "original": "Golovnin:\nOh, you've brought me one of Gandrake's\nrevolutionary [0xF950]galvabot kits[0xF941][0xF948]! Now I can\nput together the battle of my dreams.",
+          "arabic": "غولوفنين:\nأوه! أحضرت لي [0xF950]طقم غالفابوت[0xF941][0xF948]\nمن غاندريك! الآن سأقيم\nنزال أحلامي!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]",
+            "[0xF948]"
+          ],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0012",
+          "index": 12,
+          "original": "Golovnin:\nI'm going to arrange a very special\nchallenge for your next visit!",
+          "arabic": "غولوفنين:\nسأجهز لك تحدياً خاصاً جداً\nفي زيارتك القادمة!",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0013",
+          "index": 13,
+          "original": "Golovnin:\nThanks to the [0xF950]galvabot kit[0xF941][0xF948] you\ngave me, Musashi, you can have\na crack at some new opponents!",
+          "arabic": "غولوفنين:\nبفضل [0xF950]طقم غالفابوت[0xF941][0xF948] الذي\nأحضرته يا موساشي، يمكنك\nمواجهة خصوم جدد الآن!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]",
+            "[0xF948]"
+          ],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0014",
+          "index": 14,
+          "original": "Musashi wins [0xF959][0xF2F4]%x[0xF941].",
+          "arabic": "ربح موساشي [0xF959][0xF2F4]%x[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF2F4]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0015",
+          "index": 15,
+          "original": "Golovnin:\nWhat? You beat Istara? I'll clobber\nyou! Ah...but then again, maybe she\nlearned a thing or two from you.",
+          "arabic": "غولوفنين:\nماذا؟ هزمت إستارا؟ سألقنك\nدرساً! لكن... لعلها تعلّمت\nشيئاً جديداً منك.",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0016",
+          "index": 16,
+          "original": "Golovnin:\nYou can come back anytime for\na rematch. I've never seen Istara\nso alive. She loves a challenge!",
+          "arabic": "غولوفنين:\nيمكنك العودة بأي وقت لنزال جديد.\nلم أرَ إستارا بهذا الحماس من قبل،\nفهي تعشق التحدي!",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0017",
+          "index": 17,
+          "original": "Golovnin:\nDon't tell me you won the Leaders\nCup! You're only the second fighter\nto ever earn the title \"Deadly.\"",
+          "arabic": "غولوفنين:\nهل فزت حقاً بكأس القادة؟\nأنت ثاني مقاتل فقط ينال\nلقب \"الفتّاك\"!",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1011.CTD:ct001100.ctd:0018",
+          "index": 18,
+          "original": "Golovnin:\nI, Golovnin the Deadly, am pleased\nto witness the birth of a new hero\nright here in our very own arena!",
+          "arabic": "غولوفنين:\nأنا غولوفنين الفتّاك، يسعدني\nأن أشهد ولادة بطل جديد هنا\nفي حلبتنا!",
+          "control_codes": [],
+          "speaker": "Golovnin",
+          "context": "G000/m1011/SY1011.CTD/ct001100.ctd",
+          "validation": "approved"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "archive_id": "G000_SY1210_CTD_6134cacd",
+  "primary_name": "SY1210.CTD",
+  "raw_sha1": "6134cacdd5afeea83fb1ebbdf5ca2eb24f9ec837",
+  "logical_size": 352,
+  "is_compressed": 0,
+  "sector_count": 1,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1210,
+      "member_lba": 173793,
+      "record_index": 1,
+      "name": "SY1210.CTD",
+      "abs_lba": 173795,
+      "iso_offset": 355932160,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 352
+    },
+    {
+      "group": "G102",
+      "member_id": 10,
+      "member_lba": 639955,
+      "record_index": 114,
+      "name": "SY1210.CTD",
+      "abs_lba": 642069,
+      "iso_offset": 1314957312,
+      "sector_count": 1,
+      "is_compressed": 0,
+      "logical_size": 352
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct020100.ctd",
+      "string_count": 3,
+      "entries": [
+        {
+          "id": "SY1210.CTD:ct020100.ctd:0000",
+          "index": 0,
+          "original": "Return to Antheum?\n          Yes\n          No",
+          "arabic": "العودة إلى أنثيوم؟\n          نعم\n          لا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1210/SY1210.CTD/ct020100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1210.CTD:ct020100.ctd:0001",
+          "index": 1,
+          "original": "Ride the elevator?\n        Yes\n        No",
+          "arabic": "هل تركب المصعد؟\n        نعم\n        لا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1210/SY1210.CTD/ct020100.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1210.CTD:ct020100.ctd:0002",
+          "index": 2,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1210/SY1210.CTD/ct020100.ctd",
+          "validation": "untouched"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

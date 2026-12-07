@@ -1,0 +1,747 @@
+{
+  "archive_id": "G000_SY0900_CTD_01a6985c",
+  "primary_name": "SY0900.CTD",
+  "raw_sha1": "01a6985ca0fda038c73ed66d504930f021c8ff86",
+  "logical_size": 3104,
+  "is_compressed": 0,
+  "sector_count": 2,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1,
+      "member_lba": 171256,
+      "record_index": 12,
+      "name": "SY0900.CTD",
+      "abs_lba": 171707,
+      "iso_offset": 351655936,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 3104
+    },
+    {
+      "group": "G000",
+      "member_id": 900,
+      "member_lba": 173469,
+      "record_index": 2,
+      "name": "SY0900.CTD",
+      "abs_lba": 173476,
+      "iso_offset": 355278848,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 3104
+    },
+    {
+      "group": "G100",
+      "member_id": 1,
+      "member_lba": 569906,
+      "record_index": 72,
+      "name": "SY0900.CTD",
+      "abs_lba": 571193,
+      "iso_offset": 1169803264,
+      "sector_count": 2,
+      "is_compressed": 0,
+      "logical_size": 3104
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct100011.ctd",
+      "string_count": 43,
+      "entries": [
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0000",
+          "index": 0,
+          "original": "???",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0001",
+          "index": 1,
+          "original": "Mystic Series",
+          "arabic": "سلسلة الميستيك",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0002",
+          "index": 2,
+          "original": "Wellspring Series",
+          "arabic": "سلسلة الينبوع",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0003",
+          "index": 3,
+          "original": "Roquefort Series",
+          "arabic": "سلسلة روكفور",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0004",
+          "index": 4,
+          "original": "Terroir Series",
+          "arabic": "سلسلة تيروار",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0005",
+          "index": 5,
+          "original": "Picodon Series",
+          "arabic": "سلسلة بيكودون",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0006",
+          "index": 6,
+          "original": "Mouna Series",
+          "arabic": "سلسلة مونا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0007",
+          "index": 7,
+          "original": "Special Series",
+          "arabic": "السلسلة الخاصة",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0008",
+          "index": 8,
+          "original": "",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0009",
+          "index": 9,
+          "original": "Imagicard",
+          "arabic": "بطاقة صور",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0010",
+          "index": 10,
+          "original": "[0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9][0xF2F9]",
+          "arabic": "",
+          "control_codes": [
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]",
+            "[0xF2F9]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0011",
+          "index": 11,
+          "original": "%s",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0012",
+          "index": 12,
+          "original": "New![0x8140]",
+          "arabic": "جديد!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0013",
+          "index": 13,
+          "original": "Sold out",
+          "arabic": "نفد المخزون",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0014",
+          "index": 14,
+          "original": "               Musashi has %x.",
+          "arabic": "لديك: %x",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0015",
+          "index": 15,
+          "original": "???",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0016",
+          "index": 16,
+          "original": "Price",
+          "arabic": "السعر",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0017",
+          "index": 17,
+          "original": "%x",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0018",
+          "index": 18,
+          "original": "Change",
+          "arabic": "التغيير",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0019",
+          "index": 19,
+          "original": "[0xF963][0xF957][0x81A3]%2d%%[0xF941][0xF948]",
+          "arabic": "",
+          "control_codes": [
+            "[0xF963]",
+            "[0xF957]",
+            "[0xF941]",
+            "[0xF948]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0020",
+          "index": 20,
+          "original": "0%",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0021",
+          "index": 21,
+          "original": "[0xF963][0xF955][0x81A5]%2d%%[0xF941][0xF948]",
+          "arabic": "",
+          "control_codes": [
+            "[0xF963]",
+            "[0xF955]",
+            "[0xF941]",
+            "[0xF948]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0022",
+          "index": 22,
+          "original": "[0xF953][0x81A3]%2d%%[0xF941]",
+          "arabic": "",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0023",
+          "index": 23,
+          "original": "[0xF953]0%[0xF941]",
+          "arabic": "",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0024",
+          "index": 24,
+          "original": "[0xF953][0x81A5]%2d%%[0xF941]",
+          "arabic": "",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0025",
+          "index": 25,
+          "original": "Taleggio:\nWhich series you interested in?",
+          "arabic": "تاليجيو:\nأي سلسلة تهمك؟",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0026",
+          "index": 26,
+          "original": "Taleggio:\nThat card's so popular\nI'm all sold out.",
+          "arabic": "تاليجيو:\nتلك البطاقة شائعة جداً\nوقد نفدت بالكامل.",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0027",
+          "index": 27,
+          "original": "Taleggio:\nEveryone's snatching that card up!",
+          "arabic": "تاليجيو:\nالجميع يتهافتون على تلك البطاقة!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0028",
+          "index": 28,
+          "original": "Taleggio:\nThat card's a real bargain.\nNow's your chance!",
+          "arabic": "تاليجيو:\nهذه البطاقة صفقة رابحة.\nاغتنم فرصتك الآن!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0029",
+          "index": 29,
+          "original": "Taleggio:\nOh, that's a hot card. Let me have\nit. I'll make it worth your while!",
+          "arabic": "تاليجيو:\nأوه، بطاقة مطلوبة جداً!\nدعني أشتريها بسعر مجزٍ!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0030",
+          "index": 30,
+          "original": "Taleggio:\nThat's not a bad card you\ngot there. I'll give you fair\nmarket value for that one.",
+          "arabic": "تاليجيو:\nبطاقة جيدة بالفعل.\nسأعطيك سعر السوق\nالعادل لها.",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0031",
+          "index": 31,
+          "original": "Taleggio:\nThat one's not exactly in\nhigh demand right now, but\nI'll do you a favor and take it.",
+          "arabic": "تاليجيو:\nالطلب عليها ليس مرتفعاً الآن،\nلكني سأشتريها منك.",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0032",
+          "index": 32,
+          "original": "\nThe %s imagicard\nis valued at [0xF2F4]%x.",
+          "arabic": "\nبطاقة %s\nتُقدّر ب [0xF2F4]%x.",
+          "control_codes": [
+            "[0xF2F4]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0033",
+          "index": 33,
+          "original": "\n\n\n\nBuy\n\nCancel",
+          "arabic": "\n\n\n\nشراء\n\nإلغاء",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0034",
+          "index": 34,
+          "original": "\n\n\n\nSell\n\nCancel",
+          "arabic": "\n\n\n\nبيع\n\nإلغاء",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0035",
+          "index": 35,
+          "original": "\n\nCancel this purchase?",
+          "arabic": "\n\nإلغاء عملية الشراء؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0036",
+          "index": 36,
+          "original": "\nCancel this sale?",
+          "arabic": "\nإلغاء عملية البيع؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0037",
+          "index": 37,
+          "original": "\n\n\n\nYes\n\nNo",
+          "arabic": "\n\n\n\nنعم\n\nلا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0038",
+          "index": 38,
+          "original": "\n\n\nYou have no cards to sell.",
+          "arabic": "\n\n\nليس لديك بطاقات للبيع.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0039",
+          "index": 39,
+          "original": "Taleggio:\nHi, Musashi! If imagicards are what you're\nlooking for, you've come to the right guy.\nCare to check out my current selection?",
+          "arabic": "تاليجيو:\nمرحباً موساشي! إن كنت تبحث عن\nبطاقات الصور فأنت في المكان الصحيح.\nهل تود تصفح مجموعتي؟",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0040",
+          "index": 40,
+          "original": "Buy\nSell\nCancel",
+          "arabic": "شراء\nبيع\nإلغاء",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0041",
+          "index": 41,
+          "original": "Taleggio:\nI'm always churning out cards\nthat'll blow you away. Stop\nby when you're ready to deal!",
+          "arabic": "تاليجيو:\nأصنع دائماً بطاقات مذهلة.\nعد إليّ عندما تكون مستعداً!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100011.ctd:0042",
+          "index": 42,
+          "original": "[0xF2F4]%d",
+          "arabic": "",
+          "control_codes": [
+            "[0xF2F4]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100011.ctd",
+          "validation": "untouched"
+        }
+      ],
+      "category": "dialogue"
+    },
+    {
+      "subfile": "ct100012.ctd",
+      "string_count": 16,
+      "entries": [
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0000",
+          "index": 0,
+          "original": "Select card to view.",
+          "arabic": "اختر بطاقة لعرضها.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0001",
+          "index": 1,
+          "original": "",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0002",
+          "index": 2,
+          "original": "[0xF947][0xF959][0xF2FA][0xF946][0xF941]",
+          "arabic": "",
+          "control_codes": [
+            "[0xF947]",
+            "[0xF959]",
+            "[0xF2FA]",
+            "[0xF946]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0003",
+          "index": 3,
+          "original": "[0xF953]???[0xF941]",
+          "arabic": "",
+          "control_codes": [
+            "[0xF953]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0004",
+          "index": 4,
+          "original": "x%x",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0005",
+          "index": 5,
+          "original": "Are you sure you wish to exit?",
+          "arabic": "هل أنت متأكد من رغبتك في\nالخروج؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0006",
+          "index": 6,
+          "original": "\nYes\nNo",
+          "arabic": "\nنعم\nلا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0007",
+          "index": 7,
+          "original": "Right analog stick: [0xF959]Rotate camera[0xF941]\n Left analog stick: [0xF959]Move up and down[0xF941]\n       [0xF953][0xF1AD][0xF940]%s[0xF941] button: [0xF959]Perform action[0xF941]\n        [0xF953][0xF1D3][0xF940][0xF941][0xF1B3][0xF942][0xF953][0xF1D4][0xF940][0xF941][0xF1B5] button: [0xF959]Zoom in[0xF941]\n        [0xF953][0xF1D3][0xF940][0xF941][0xF1B4][0xF942][0xF953][0xF1D4][0xF940][0xF941][0xF1B5] button: [0xF959]Zoom out[0xF941]\n    SELECT button: [0xF959]Toggle help[0xF941]",
+          "arabic": "العصا اليمنى: [0xF959]تدوير الكاميرا[0xF941]\nالعصا اليسرى: [0xF959]تحريك لأعلى وأسفل[0xF941]\nزر [0xF953][0xF1AD][0xF940]%s[0xF941]: [0xF959]تنفيذ حركة[0xF941]\nزر [0xF953][0xF1D3][0xF940][0xF941][0xF1B3][0xF942][0xF953][0xF1D4][0xF940][0xF941][0xF1B5]: [0xF959]تكبير[0xF941]\nزر [0xF953][0xF1D3][0xF940][0xF941][0xF1B4][0xF942][0xF953][0xF1D4][0xF940][0xF941][0xF1B5]: [0xF959]تصغير[0xF941]\nزر SELECT: [0xF959]إظهار/إخفاء المساعدة[0xF941]",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF941]",
+            "[0xF1B3]",
+            "[0xF942]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF941]",
+            "[0xF1B5]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF941]",
+            "[0xF1B4]",
+            "[0xF942]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF941]",
+            "[0xF1B5]",
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0008",
+          "index": 8,
+          "original": "Collector's Rank\nCards Collected",
+          "arabic": "رتبة الجامع\nالبطاقات المجموعة",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0009",
+          "index": 9,
+          "original": "%s",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0010",
+          "index": 10,
+          "original": "%x/%x",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0011",
+          "index": 11,
+          "original": "[0x8272]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0012",
+          "index": 12,
+          "original": "[0x8260]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0013",
+          "index": 13,
+          "original": "[0x8261]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0014",
+          "index": 14,
+          "original": "[0x8262]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY0900.CTD:ct100012.ctd:0015",
+          "index": 15,
+          "original": "[0x8263]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1/SY0900.CTD/ct100012.ctd",
+          "validation": "untouched"
+        }
+      ],
+      "category": "tutorials"
+    }
+  ]
+}

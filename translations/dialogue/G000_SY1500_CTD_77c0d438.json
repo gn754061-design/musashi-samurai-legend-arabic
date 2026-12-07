@@ -1,0 +1,2243 @@
+{
+  "archive_id": "G000_SY1500_CTD_77c0d438",
+  "primary_name": "SY1500.CTD",
+  "raw_sha1": "77c0d4381541b8ce4aeb45a435441f630537408c",
+  "logical_size": 22864,
+  "is_compressed": 0,
+  "sector_count": 12,
+  "disc_locations": [
+    {
+      "group": "G000",
+      "member_id": 1500,
+      "member_lba": 173858,
+      "record_index": 1,
+      "name": "SY1500.CTD",
+      "abs_lba": 173871,
+      "iso_offset": 356087808,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G100",
+      "member_id": 1,
+      "member_lba": 569906,
+      "record_index": 68,
+      "name": "SY1500.CTD",
+      "abs_lba": 571153,
+      "iso_offset": 1169721344,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G100",
+      "member_id": 2,
+      "member_lba": 571260,
+      "record_index": 24,
+      "name": "SY1500.CTD",
+      "abs_lba": 572526,
+      "iso_offset": 1172533248,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G100",
+      "member_id": 104,
+      "member_lba": 574496,
+      "record_index": 21,
+      "name": "SY1500.CTD",
+      "abs_lba": 574811,
+      "iso_offset": 1177212928,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G100",
+      "member_id": 107,
+      "member_lba": 575304,
+      "record_index": 21,
+      "name": "SY1500.CTD",
+      "abs_lba": 575611,
+      "iso_offset": 1178851328,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G100",
+      "member_id": 119,
+      "member_lba": 578919,
+      "record_index": 32,
+      "name": "SY1500.CTD",
+      "abs_lba": 579902,
+      "iso_offset": 1187639296,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 2,
+      "member_lba": 724687,
+      "record_index": 61,
+      "name": "SY1500.CTD",
+      "abs_lba": 725844,
+      "iso_offset": 1486528512,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 3,
+      "member_lba": 726892,
+      "record_index": 57,
+      "name": "SY1500.CTD",
+      "abs_lba": 728169,
+      "iso_offset": 1491290112,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 4,
+      "member_lba": 729219,
+      "record_index": 62,
+      "name": "SY1500.CTD",
+      "abs_lba": 730902,
+      "iso_offset": 1496887296,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 5,
+      "member_lba": 731751,
+      "record_index": 53,
+      "name": "SY1500.CTD",
+      "abs_lba": 732842,
+      "iso_offset": 1500860416,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 6,
+      "member_lba": 733907,
+      "record_index": 46,
+      "name": "SY1500.CTD",
+      "abs_lba": 734847,
+      "iso_offset": 1504966656,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 7,
+      "member_lba": 735895,
+      "record_index": 45,
+      "name": "SY1500.CTD",
+      "abs_lba": 736692,
+      "iso_offset": 1508745216,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 8,
+      "member_lba": 737572,
+      "record_index": 46,
+      "name": "SY1500.CTD",
+      "abs_lba": 738596,
+      "iso_offset": 1512644608,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 9,
+      "member_lba": 739644,
+      "record_index": 37,
+      "name": "SY1500.CTD",
+      "abs_lba": 740377,
+      "iso_offset": 1516292096,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 10,
+      "member_lba": 741240,
+      "record_index": 81,
+      "name": "SY1500.CTD",
+      "abs_lba": 742603,
+      "iso_offset": 1520850944,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 11,
+      "member_lba": 743720,
+      "record_index": 56,
+      "name": "SY1500.CTD",
+      "abs_lba": 744887,
+      "iso_offset": 1525528576,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 12,
+      "member_lba": 745780,
+      "record_index": 60,
+      "name": "SY1500.CTD",
+      "abs_lba": 747383,
+      "iso_offset": 1530640384,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 14,
+      "member_lba": 748134,
+      "record_index": 46,
+      "name": "SY1500.CTD",
+      "abs_lba": 749599,
+      "iso_offset": 1535178752,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 15,
+      "member_lba": 750705,
+      "record_index": 48,
+      "name": "SY1500.CTD",
+      "abs_lba": 751825,
+      "iso_offset": 1539737600,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    },
+    {
+      "group": "G105",
+      "member_id": 21,
+      "member_lba": 752660,
+      "record_index": 31,
+      "name": "SY1500.CTD",
+      "abs_lba": 753418,
+      "iso_offset": 1543000064,
+      "sector_count": 12,
+      "is_compressed": 0,
+      "logical_size": 22864
+    }
+  ],
+  "subfiles": [
+    {
+      "subfile": "ct050000.ctd",
+      "string_count": 195,
+      "entries": [
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0000",
+          "index": 0,
+          "original": "Banon:\nHow can this be!",
+          "arabic": "بانون:\nكيف يُعقل هذا!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0001",
+          "index": 1,
+          "original": "Musashi:\nWhat's up now, Pops?\n",
+          "arabic": "موساشي:\nما الأمر الآن يا عم؟\n",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0002",
+          "index": 2,
+          "original": "Banon:\nI just heard from Taleggio that\nPrincess Mycella's kidnapper was none\nother than our very own [0xF950]Clochette[0xF941]!",
+          "arabic": "بانون:\nسمعت للتو من تاليجيو أن خاطفة\nالأميرة ميسيلا لم تكن سوى\nابنة قريتنا [0xF950]كلوشيت[0xF941]!",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0003",
+          "index": 3,
+          "original": "Musashi:\nClochette?",
+          "arabic": "موساشي:\nكلوشيت؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0004",
+          "index": 4,
+          "original": "Banon:\nYes, the Maiden of the Void.",
+          "arabic": "بانون:\nنعم، حارسة الفراغ.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0005",
+          "index": 5,
+          "original": "Musashi:\nYou mean...?",
+          "arabic": "موساشي:\nأتعني...؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0006",
+          "index": 6,
+          "original": "Banon:\nYou see, Clochette was always\na little, er... Well, let's just say\nthat she never really fit in here.",
+          "arabic": "بانون:\nكما ترى، كانت كلوشيت دائماً\nغريبة الأطوار قليلاً... لنقل\nإنها لم تنسجم يوماً مع القرية.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0007",
+          "index": 7,
+          "original": "Banon:\nOne day she left the\nvillage and never returned.",
+          "arabic": "بانون:\nوذات يوم غادرت القرية\nولم تعد أبداً.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0008",
+          "index": 8,
+          "original": "Banon:\nWe just learned that she works for\nGandrake now. But who would have\nthought she'd stoop to kidnapping!",
+          "arabic": "بانون:\nعلمنا للتو أنها تعمل الآن لدى\nغاندريك. لكن من كان يتوقع\nأن تنحدر إلى حد الاختطاف!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0009",
+          "index": 9,
+          "original": "Musashi:\nSo she betrayed her own people...\nI'm gonna teach her a lesson!",
+          "arabic": "موساشي:\nإذن فقد خانت شعبها...\nسألقّنها درساً لن تنساه!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0010",
+          "index": 10,
+          "original": "Banon:\nBefore you do, remember: she\nguards the [0xF950]Sword of the Void[0xF941].",
+          "arabic": "بانون:\nقبل أن تفعل، تذكّر أنها\nتحرس [0xF950]سيف الفراغ[0xF941].",
+          "control_codes": [
+            "[0xF950]",
+            "[0xF941]"
+          ],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0011",
+          "index": 11,
+          "original": "Musashi:\nOh, right. Okay. First I snag the\nSword of the Void, then I school her!\n",
+          "arabic": "موساشي:\nآه، صحيح. حسناً، أولاً آخذ\nسيف الفراغ، ثم أؤدّبها!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0012",
+          "index": 12,
+          "original": "Banon:\nTaleggio has the greatest investigative\nmind of our age, though he may seem\nscatter-brained.",
+          "arabic": "بانون:\nيملك تاليجيو أعظم عقل تحقيقي\nفي عصرنا، رغم أنه قد يبدو\nمشتّت الذهن أحياناً.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0013",
+          "index": 13,
+          "original": "Banon:\nPerhaps he has learned\nsomething of her whereabouts.\n",
+          "arabic": "بانون:\nربما توصّل إلى معلومة\nعن مكان وجودها.",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0014",
+          "index": 14,
+          "original": "Taleggio:\nI was just looking for you, Musashi!",
+          "arabic": "تاليجيو:\nكنت أبحث عنك للتو يا موساشي!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0015",
+          "index": 15,
+          "original": "Taleggio:\nI'm writing an article on the\nMaiden of the Void and wanted\nyour opinion on the headline.\n",
+          "arabic": "تاليجيو:\nأكتب مقالاً عن حارسة الفراغ،\nوأردت رأيك في العنوان الرئيسي.",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0016",
+          "index": 16,
+          "original": "Taleggio:\nHow does this sound?\n",
+          "arabic": "تاليجيو:\nما رأيك بهذا؟",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0017",
+          "index": 17,
+          "original": "Taleggio:\n\"Hired Assassin, Circus Dancer, or\nCorporate Spy? The Inside Story\non Clochette, Maiden of Mystery!\"",
+          "arabic": "تاليجيو:\n\"قاتلة مأجورة، راقصة سيرك، أم\nجاسوسة شركات؟ القصة الكاملة\nعن كلوشيت، حارسة الغموض!\"",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0018",
+          "index": 18,
+          "original": "Taleggio:\nPretty catchy, don't ya think?",
+          "arabic": "تاليجيو:\nعنوان جذّاب جداً، ألا توافقني؟",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0019",
+          "index": 19,
+          "original": "Needs some work.\nFront page material!",
+          "arabic": "يحتاج إلى بعض التعديل.\nيستحق الصفحة الأولى!",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0020",
+          "index": 20,
+          "original": "Taleggio:\nAw, crud! I thought I'd nailed it.",
+          "arabic": "تاليجيو:\nتباً! ظننت أنني أصبت الهدف.",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0021",
+          "index": 21,
+          "original": "Taleggio:\nReally? I'm glad you like it!\nI knew you'd recognize talent.",
+          "arabic": "تاليجيو:\nحقاً؟ يسعدني أنه أعجبك!\nكنت أعلم أنك تقدّر الموهبة.",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0022",
+          "index": 22,
+          "original": "Musashi:\nAs a matter of fact, I'm looking\nfor the Maiden of the Void\nmyself. So, gimme the scoop!",
+          "arabic": "موساشي:\nفي الواقع، أنا أبحث عن\nحارسة الفراغ أيضاً.\nهاتِ ما لديك من أخبار!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0023",
+          "index": 23,
+          "original": "Taleggio:\nThat's just it. I\ndon't know a thing!\n",
+          "arabic": "تاليجيو:\nتلك هي المشكلة.\nأنا لا أعرف شيئاً!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0024",
+          "index": 24,
+          "original": "Taleggio:\nEverybody's got a different story. Some\nsay she's a secretary, while others claim she's\na dancer, an assassin, or even a vampire!",
+          "arabic": "تاليجيو:\nلكل شخص رواية مختلفة. بعضهم يقول\nإنها سكرتيرة، وآخرون يزعمون أنها\nراقصة أو قاتلة أو حتى مصاصة دماء!",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0025",
+          "index": 25,
+          "original": "Taleggio:\nOne of my contacts tells me she's at\nMouna Temple with Gandrake's people.\nThat's the only reliable lead I've got.\n",
+          "arabic": "تاليجيو:\nأخبرني أحد مصادري أنها في\nمعبد مونا مع رجال غاندريك.\nهذا الخيط الموثوق الوحيد لدي.",
+          "control_codes": [],
+          "speaker": "Taleggio",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0026",
+          "index": 26,
+          "original": "Musashi:\nGood! That's all I need to know!\nMouna Temple, here I come!\n",
+          "arabic": "موساشي:\nممتاز! هذا كل ما أحتاجه!\nمعبد مونا، ها أنا قادم!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0027",
+          "index": 27,
+          "original": "Clochette:\nHelp me, please!",
+          "arabic": "كلوشيت:\nساعدني، أرجوك!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0028",
+          "index": 28,
+          "original": "Musashi:\nAh, so you're Gandrake's pawn,\na.k.a. the Maiden of the Void?",
+          "arabic": "موساشي:\nآه، إذن أنتِ بيدق غاندريك،\nالمعروفة بحارسة الفراغ؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0029",
+          "index": 29,
+          "original": "Clochette:\nWhy, you're the legendary Musashi!",
+          "arabic": "كلوشيت:\nيا إلهي، أنت موساشي الأسطوري!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0030",
+          "index": 30,
+          "original": "Musashi:\nAnd you're Mycella's kidnapper!",
+          "arabic": "موساشي:\nوأنتِ من خطفت ميسيلا!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0031",
+          "index": 31,
+          "original": "Clochette:\nOh, about that...\n",
+          "arabic": "كلوشيت:\nآه، بشأن ذلك...\n",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0032",
+          "index": 32,
+          "original": "Clochette:\nI am so very sorry!",
+          "arabic": "كلوشيت:\nأنا آسفة جداً جداً!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0033",
+          "index": 33,
+          "original": "Clochette:\nYou see, I was a poor circus dancer\nwith a baby to feed, so I had no\nchoice but to work for Gandrake.",
+          "arabic": "كلوشيت:\nانظر، كنت راقصة سيرك فقيرة\nلدي طفل أعيله، فلم يكن أمامي\nخيار سوى العمل لدى غاندريك.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0034",
+          "index": 34,
+          "original": "Clochette:\nHe ordered me to kidnap Mycella.\n",
+          "arabic": "كلوشيت:\nوقد أمرني بخطف ميسيلا.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0035",
+          "index": 35,
+          "original": "Musashi:\nOh, is that right? Let's\nsee you dance, then.\n",
+          "arabic": "موساشي:\nأوه، حقاً؟ أريني\nرقصك إذن.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0036",
+          "index": 36,
+          "original": "Clochette:\nWhat? In these shoes?\nI couldn't possibly...",
+          "arabic": "كلوشيت:\nماذا؟ بهذا الحذاء؟\nمستحيل تماماً...",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0037",
+          "index": 37,
+          "original": "Clochette:\nOh, all right. If you must\nknow, I was a saloon singer\nwith a sick brother who--",
+          "arabic": "كلوشيت:\nحسناً، حسناً! إن أصررت على\nالمعرفة، كنت مغنية حانة\nولدي أخ مريض كان...",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0038",
+          "index": 38,
+          "original": "Musashi:\nEnough already! Can't you\ncrooks ever tell the truth?\n",
+          "arabic": "موساشي:\nكفى! ألا يستطيع المحتالون\nأمثالك قول الحقيقة أبداً؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0039",
+          "index": 39,
+          "original": "Musashi:\nWait a sec. Why did they lock\nyou up if you're working for them?",
+          "arabic": "موساشي:\nمهلاً لحظة. لماذا حبسوكِ\nإن كنتِ تعملين معهم؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0040",
+          "index": 40,
+          "original": "Clochette:\nThat's just it. I'm not technically\non their side anymore.",
+          "arabic": "كلوشيت:\nتلك هي القصة. من الناحية\nالعملية لم أعد في صفهم الآن.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0041",
+          "index": 41,
+          "original": "Clochette:\nThey're planning to use me to\nrevive the temple or something.\n",
+          "arabic": "كلوشيت:\nإنهم يخططون لاستغلالي من أجل\nإحياء المعبد أو شيء من هذا القبيل.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0042",
+          "index": 42,
+          "original": "Clochette:\nBut I have no idea what's going on.\nWhatever! Just get me out of here!",
+          "arabic": "كلوشيت:\nلا أعرف ما الذي يجري بالضبط.\nمهما يكن، أخرجني من هنا وحسب!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0043",
+          "index": 43,
+          "original": "Musashi:\nTell you what. I'll rescue you if you\napologize to the Mystics for every\nrotten thing you've ever done.",
+          "arabic": "موساشي:\nما رأيك بهذا: سأنقذكِ إن\nاعتذرتِ لشعب الميستيك عن كل\nفعل سيئ ارتكبتِه.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0044",
+          "index": 44,
+          "original": "Clochette:\nNot a chance!",
+          "arabic": "كلوشيت:\nلا تحلم بذلك!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0045",
+          "index": 45,
+          "original": "Musashi:\nIf you can't do it, I understand.\nI'll just be on my way...",
+          "arabic": "موساشي:\nإن لم تقدري، فأنا أتفهم.\nسأمضي في طريقي إذن...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0046",
+          "index": 46,
+          "original": "Clochette:\nWhoa, whoa, whoa!",
+          "arabic": "كلوشيت:\nمهلاً، مهلاً، توقف!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0047",
+          "index": 47,
+          "original": "Clochette:\nAll right! If it's an apology they want, they'll\nget it. Now unlock this cage this instant!",
+          "arabic": "كلوشيت:\nحسناً! إن كانوا يريدون اعتذاراً\nفسينالونه. افتح هذا القفص فوراً!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0048",
+          "index": 48,
+          "original": "Musashi:\nYes, Your Heinous.",
+          "arabic": "موساشي:\nأمركِ جلالتكِ الشريرة.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0049",
+          "index": 49,
+          "original": "Musashi:\nLet me see here... Erm...\nHow do I open this thing?",
+          "arabic": "موساشي:\nدعيني أرى... همم...\nكيف أفتح هذا الشيء؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0050",
+          "index": 50,
+          "original": "Clochette:\nAll you have to do is defeat\nthe three monsters nearby.",
+          "arabic": "كلوشيت:\nكل ما عليك فعله هو هزيمة\nالوحوش الثلاثة القريبة.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0051",
+          "index": 51,
+          "original": "Clochette:\nI overheard some peons say that helping\nthem blow off steam is all it takes.",
+          "arabic": "كلوشيت:\nسمعت بعض الأتباع يقولون إن مساعدتهم\nعلى التنفيس عن غضبهم تكفي لحل الأمر.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0052",
+          "index": 52,
+          "original": "Clochette:\nOwww! Great! Now look what\nyou've done! I think I sprained my\nankle. I may never walk again...\n",
+          "arabic": "كلوشيت:\nآخ! رائع! انظر ماذا فعلت!\nأظن أن كاحلي التوى.\nقد لا أمشي مجدداً أبداً...",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0053",
+          "index": 53,
+          "original": "Clochette:\nAhem. Oh, Musashi? I've got a\nlittle something for you if you'll\nget me out of this icky temple.\n",
+          "arabic": "كلوشيت:\nأحم. أوه يا موساشي، لدي\nشيء لطيف لك إن أخرجتني\nمن هذا المعبد المقزز.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0054",
+          "index": 54,
+          "original": "Clochette:\nWatch it, you oaf! You'll\nhear from my lawyer!\n",
+          "arabic": "كلوشيت:\nانتبه يا أخرق!\nستسمع من محاميّ قريباً!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0055",
+          "index": 55,
+          "original": "Clochette:\nSo nice to see you again, honey.\nNow get me out of here!!\n",
+          "arabic": "كلوشيت:\nسعدت برؤيتك مجدداً يا عزيزي.\nوالآن أخرجني من هنا!!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0056",
+          "index": 56,
+          "original": "Ninja Digitator:\nHeh heh heh.\nLeaving so soon? ",
+          "arabic": "نينجا النقل:\nهيه هيه هيه.\nتغادران بهذه السرعة؟",
+          "control_codes": [],
+          "speaker": "Ninja Digitator",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0057",
+          "index": 57,
+          "original": "Ninja Digitator:\nAfter them!",
+          "arabic": "نينجا النقل:\nالحقوا بهما!",
+          "control_codes": [],
+          "speaker": "Ninja Digitator",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0058",
+          "index": 58,
+          "original": "Clochette:\nCareful!",
+          "arabic": "كلوشيت:\nاحترس!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0059",
+          "index": 59,
+          "original": "Clochette:\nIf a searchlight catches\nus, alarms will go off.\n",
+          "arabic": "كلوشيت:\nإن رصدنا الكشاف،\nستدوي صفارات الإنذار.\n",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0060",
+          "index": 60,
+          "original": "Clochette:\nThen the doors won't open unless\nwe can knock the alarms out.",
+          "arabic": "كلوشيت:\nوعندها لن تفتح الأبواب إلا\nإذا عطّلنا أجهزة الإنذار.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0061",
+          "index": 61,
+          "original": "Go after Clochette?\n         Yes\n         No\n",
+          "arabic": "هل تلحق بكلوشيت؟\nنعم\nلا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0062",
+          "index": 62,
+          "original": "Go back?\n    Yes\n    No\n",
+          "arabic": "هل تعود؟\nنعم\nلا",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0063",
+          "index": 63,
+          "original": "Aren't you forgetting someone?\n",
+          "arabic": "ألا تنسى شخصاً ما؟",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0064",
+          "index": 64,
+          "original": "Clochette's been abducted!\nUse the ninja digitator's\ntransporter to go get her.",
+          "arabic": "لقد اختُطفت كلوشيت!\nاستخدم ناقل نينجا النقل\nللحاق بها واستعادتها.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0065",
+          "index": 65,
+          "original": "Musashi:\nUh-oh!",
+          "arabic": "موساشي:\nيا إلهي!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0066",
+          "index": 66,
+          "original": "Shiraz:\nWelcome to the Chamber of\nRebirth! Glad you could come, Ms.\nVoid. We've been waiting for you.",
+          "arabic": "شيراز:\nأهلاً بكِ في قاعة البعث!\nيسعدنا حضوركِ يا آنسة الفراغ.\nكنا بانتظاركِ.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0067",
+          "index": 67,
+          "original": "Shiraz:\nYou are integral to restoring\nthis temple to glory, you see.",
+          "arabic": "شيراز:\nكما ترين، أنتِ عنصر أساسي\nلاستعادة مجد هذا المعبد.",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0068",
+          "index": 68,
+          "original": "Shiraz:\nEscort our guest to the Mystery\nGate. The time of rebirth is at hand!",
+          "arabic": "شيراز:\nرافقوا ضيفتنا إلى بوابة\nالغموض. لقد حان وقت البعث!",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0069",
+          "index": 69,
+          "original": "Ninjaroid:\nWith pleasure!",
+          "arabic": "نينجارويد:\nبكل سرور!",
+          "control_codes": [],
+          "speaker": "Ninjaroid",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0070",
+          "index": 70,
+          "original": "Clochette:\nHow dare you! I'm the\nemployee of the month!\n",
+          "arabic": "كلوشيت:\nكيف تجرؤ! أنا\nموظفة الشهر!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0071",
+          "index": 71,
+          "original": "Shiraz:\nOh, please. To you our company was nothing\nmore than one big piggy bank. You really\nthink we trusted a gold digger like you?\n",
+          "arabic": "شيراز:\nأوه، أرجوكِ. لم تكن شركتنا\nبالنسبة لكِ سوى حصّالة مال.\nأتظنين حقاً أننا وثقنا بطماعة مثلكِ؟",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0072",
+          "index": 72,
+          "original": "Clochette:\nRight. On to Plan B.",
+          "arabic": "كلوشيت:\nحسناً. للخطة البديلة.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0073",
+          "index": 73,
+          "original": "Clochette:\nMusashi, get up! This\nis no time for a nap!\n",
+          "arabic": "كلوشيت:\nموساشي، انهض!\nهذا ليس وقت القيلولة!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0074",
+          "index": 74,
+          "original": "Ninja Lab Tech:\nLet's see. The ancient scroll\nsays, \"First go 94 right...\"",
+          "arabic": "فني النينجا:\nتقول المخطوطة القديمة:\n\"أولاً 94 إلى اليمين...\"",
+          "control_codes": [],
+          "speaker": "Ninja Lab Tech",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0075",
+          "index": 75,
+          "original": "Clochette:\nWhat's going on!? I\ndon't like this one bit!",
+          "arabic": "كلوشيت:\nما الذي يحدث هنا!؟\nهذا لا يعجبني أبداً!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0076",
+          "index": 76,
+          "original": "Ninja Lab Tech:\n\"Then 58 left...\"\n",
+          "arabic": "فني النينجا:\n\"ثم 58 يساراً...\"\n",
+          "control_codes": [],
+          "speaker": "Ninja Lab Tech",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0077",
+          "index": 77,
+          "original": "Clochette:\nWhat do you think you're\nlooking at? That's going\nto cost you!",
+          "arabic": "كلوشيت:\nإلى ماذا تحدّق؟\nستدفع ثمن ذلك غالياً!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0078",
+          "index": 78,
+          "original": "Ninja Lab Tech:\nAnd finally, \"88 right!\"",
+          "arabic": "فني النينجا:\nوأخيراً، \"88 يميناً!\"",
+          "control_codes": [],
+          "speaker": "Ninja Lab Tech",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0079",
+          "index": 79,
+          "original": "Clochette:\nI'm getting dizzy...",
+          "arabic": "كلوشيت:\nأشعر بالدوار...",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0080",
+          "index": 80,
+          "original": "Shiraz:\nWithdraw immediately!",
+          "arabic": "شيراز:\nانسحبوا فوراً!",
+          "control_codes": [],
+          "speaker": "Shiraz",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0081",
+          "index": 81,
+          "original": "Ninjaroid 2:\nYes, sir!",
+          "arabic": "نينجارويد 2:\nحاضر سيدي!",
+          "control_codes": [],
+          "speaker": "Ninjaroid 2",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0082",
+          "index": 82,
+          "original": "Clochette:\nWhere am I?\nWho am I?",
+          "arabic": "كلوشيت:\nأين أنا؟\nمن أنا؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0083",
+          "index": 83,
+          "original": "Musashi:\nDon't tell me--",
+          "arabic": "موساشي:\nلا تقولي لي...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0084",
+          "index": 84,
+          "original": "Clochette:\nJust kidding.",
+          "arabic": "كلوشيت:\nأمزح فقط.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0085",
+          "index": 85,
+          "original": "Clochette:\nMy head feels fine, but I've been\ncooped up in that tiny cage for\nso long, my legs won't move.",
+          "arabic": "كلوشيت:\nرأسي بخير تماماً، لكنني حُبست\nفي ذلك القفص الضيق طويلاً\nحتى لم تعد ساقاي تتحركان.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0086",
+          "index": 86,
+          "original": "Clochette:\nWhat are you waiting\nfor? Take me outside!\n",
+          "arabic": "كلوشيت:\nماذا تنتظر؟\nأخرجني إلى الخارج!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0087",
+          "index": 87,
+          "original": "Musashi:\nOh, I'll take you out, all right...",
+          "arabic": "موساشي:\nأوه، سأخرجكِ فعلاً، لا تقلقي...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0088",
+          "index": 88,
+          "original": "Clochette:\nDid you say something?",
+          "arabic": "كلوشيت:\nهل قلتَ شيئاً؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0089",
+          "index": 89,
+          "original": "Clochette:\nSee 5_9_001_ and 5_9_001_2.",
+          "arabic": "كلوشيت:\nراجع 5_9_001_ و 5_9_001_2.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0090",
+          "index": 90,
+          "original": "Clochette:\nI'm so grateful. I'd like to\nexpress my...appreciation.",
+          "arabic": "كلوشيت:\nأنا ممتنة جداً.\nأود أن أعبّر عن... تقديري.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0091",
+          "index": 91,
+          "original": "Musashi:\nWell, how about releasing the\npower of the Sword of the Void?",
+          "arabic": "موساشي:\nحسناً، ما رأيكِ بإطلاق\nقوة سيف الفراغ؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0092",
+          "index": 92,
+          "original": "Clochette:\nSuch a child. You miss\nmy point entirely! Oh, all\nright. Have it your way.",
+          "arabic": "كلوشيت:\nيا لك من طفل. لم تفهم\nقصدي إطلاقاً! حسناً،\nفليكن كما تريد.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0093",
+          "index": 93,
+          "original": "Musashi:\nAnd you'll apologize to the whole\nvillage as soon as we get back.",
+          "arabic": "موساشي:\nوستعتذرين للقرية كلها\nفور عودتنا.",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0094",
+          "index": 94,
+          "original": "Clochette:\nI know, I know. So off\nto the village we go!",
+          "arabic": "كلوشيت:\nأعلم، أعلم.\nهيا بنا إلى القرية إذن!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0095",
+          "index": 95,
+          "original": "Musashi:\nHer legs won't move, huh?\nCould've fooled me...",
+          "arabic": "موساشي:\nساقاها لا تتحركان، هاه؟\nكدت أصدّقها...",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0096",
+          "index": 96,
+          "original": "Clochette:\nYou know, thievery is my true\ncalling. But I only take from\nthe filthy rich, like Gandrake.",
+          "arabic": "كلوشيت:\nتعلم، السرقة هي موهبتي\nالحقيقية. لكنني لا أسرق إلا من\nفاحشي الثراء، مثل غاندريك.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0097",
+          "index": 97,
+          "original": "Clochette:\nSee 5_9_009_1 and 5_9_009_2.",
+          "arabic": "كلوشيت:\nراجع 5_9_009_1 و 5_9_009_2.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0098",
+          "index": 98,
+          "original": "Clochette:\nOh, and by the way,\nI'll be needing this back.",
+          "arabic": "كلوشيت:\nأوه، وبالمناسبة،\nسأحتاج إلى استعادة هذا.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0099",
+          "index": 99,
+          "original": "Musashi loses\n[0xF947]%s[0xF946] [0xF959]the %s[0xF941].",
+          "arabic": "فقد موساشي\n[0xF947]%s[0xF946] [0xF959]%s[0xF941]",
+          "control_codes": [
+            "[0xF947]",
+            "[0xF946]",
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0100",
+          "index": 100,
+          "original": "Banon:\nInsufferable! You, the Maiden\nof the Void, kidnapping Mycella!",
+          "arabic": "بانون:\nأمر لا يُطاق! أنتِ، حارسة\nالفراغ، تختطفين ميسيلا!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0101",
+          "index": 101,
+          "original": "Clochette:\nLook, I am really sorry!\nI feel just terrible about it.\n",
+          "arabic": "كلوشيت:\nاسمع، أنا آسفة حقاً!\nأشعر بسوء شديد حيال ذلك.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0102",
+          "index": 102,
+          "original": "Clochette:\nNow calm down before\nyou have a heart attack!\n",
+          "arabic": "كلوشيت:\nوالآن اهدأ قبل أن\nتصاب بنوبة قلبية!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0103",
+          "index": 103,
+          "original": "Banon:\nWhat have you done\nwith my daughter!?",
+          "arabic": "بانون:\nماذا فعلتِ بابنتي!؟",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0104",
+          "index": 104,
+          "original": "Clochette:\nI took her to headquarters. I doubt they'll\nmove her any time soon. Not until they\nfigure out their next move, at least.",
+          "arabic": "كلوشيت:\nأخذتها إلى المقر الرئيسي. أشك\nأن ينقلوها قريباً، على الأقل\nقبل أن يقرروا خطوتهم التالية.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0105",
+          "index": 105,
+          "original": "Clochette:\nBut first, let me change into my\nmaiden costume for the ceremony.\nI'll be out in a flash, Musashi.",
+          "arabic": "كلوشيت:\nلكن أولاً، دعني أرتدي زي\nالحارسة للطقوس. سأخرج\nفي لمح البصر يا موساشي.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0106",
+          "index": 106,
+          "original": "Clochette:\nWell...maybe not a flash. Beauty\nlike this takes time, you know.\n",
+          "arabic": "كلوشيت:\nحسناً... ليس في لمح البصر.\nجمال كهذا يحتاج وقتاً كما تعلم.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0107",
+          "index": 107,
+          "original": "Banon:\nHmm... Musashi, how should we punish\nher? With something swift and severe,\nor slow and painful? Which do you prefer?",
+          "arabic": "بانون:\nهمم... موساشي، كيف نعاقبها؟\nبعقاب سريع وقاسٍ، أم بطيء\nومؤلم؟ أيهما تفضل؟",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0108",
+          "index": 108,
+          "original": "Musashi:\nI think she's learned her lesson.\nWhat do you say we pardon the\nprisoner, O Banon the Benevolent?",
+          "arabic": "موساشي:\nأظن أنها تعلمت درسها.\nما رأيك أن نعفو عن السجينة،\nيا بانون الرحيم؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0109",
+          "index": 109,
+          "original": "Banon:\nOh, you mean, no humiliation at all? \nBut I was so relishing the thought...\n",
+          "arabic": "بانون:\nأوه، تقصد بلا أي إذلال؟\nمع أنني كنت أتوق إلى ذلك...",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0110",
+          "index": 110,
+          "original": "Musashi:\nI'd be more concerned about the\nfact that she considers herself a\nthief. Who knows what she might\nbe swiping in there right now?",
+          "arabic": "موساشي:\nما يقلقني أكثر أنها تعتبر\nنفسها لصة. من يدري ماذا\nتسرق في الداخل الآن؟",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0111",
+          "index": 111,
+          "original": "Banon:\nA thief, you say!?",
+          "arabic": "بانون:\nلصة، قلتَ!؟",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0112",
+          "index": 112,
+          "original": "Clochette:\nEeeek!! Get out\nof here, you lech!",
+          "arabic": "كلوشيت:\nإيييك!! اخرج من\nهنا أيها الوقح!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0113",
+          "index": 113,
+          "original": "Banon:\nI b-beg your pardon!",
+          "arabic": "بانون:\nأ-أعتذر بشدة!",
+          "control_codes": [],
+          "speaker": "Banon",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0114",
+          "index": 114,
+          "original": "Trixie:\n[0x81F4]\"He took what was mine\nAnd then gave me the shaft.\"[0x81F4]",
+          "arabic": "تريكسي:\n[0x81F4]\"أخذ ما كان ملكي\nثم تخلّى عني بلا رحمة.\"[0x81F4]",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0115",
+          "index": 115,
+          "original": "Trixie:\nWhy, if it isn't Musashi! Pepper's\nfeeling under the weather today,\nso I'm pinch-hitting! She knows I\ncan swing a pretty mean ladle.",
+          "arabic": "تريكسي:\nأهلاً بموساشي! بيبر متعبة\nقليلاً اليوم، لذا أنوب عنها!\nهي تعلم أنني بارعة بالمغرفة.",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0116",
+          "index": 116,
+          "original": "Trixie:\nHey, want to see a nifty trick? I'm\nmore than just a pretty face, you know!",
+          "arabic": "تريكسي:\nمهلاً، أتريد رؤية خدعة رائعة؟\nأنا أكثر من مجرد وجه جميل كما تعلم!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0117",
+          "index": 117,
+          "original": "Ladle it on me!\nSorry, my plate's full.\n",
+          "arabic": "أريني ما لديكِ!\nآسف، أنا مشغول الآن.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0118",
+          "index": 118,
+          "original": "Trixie:\nAll right, check this out!",
+          "arabic": "تريكسي:\nحسناً، شاهد هذا!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0119",
+          "index": 119,
+          "original": "Trixie:\nThat's okay. Stop by whenever.",
+          "arabic": "تريكسي:\nلا بأس. مرّ عليّ في أي وقت.",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0120",
+          "index": 120,
+          "original": "Trixie:\nYou're a natural!",
+          "arabic": "تريكسي:\nموهبة فطرية!",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0121",
+          "index": 121,
+          "original": "Trixie:\nI'd like to make Pepper something\nto help her feel better...",
+          "arabic": "تريكسي:\nأود أن أعدّ لبيبر شيئاً\nيساعدها على التحسن...",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0122",
+          "index": 122,
+          "original": "Trixie:\nI know what she needs! A\nbig serving of my Five-Star\nSuper Smooth Swellstew.\n",
+          "arabic": "تريكسي:\nأعرف ما تحتاجه! طبق كبير\nمن حسائي الفاخر الناعم\nذي الخمس نجوم.",
+          "control_codes": [],
+          "speaker": "Trixie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0123",
+          "index": 123,
+          "original": "Nox:\nYowzer! What's the deal\nwith that awful racket!?\nHe'll wake the dead!",
+          "arabic": "نوكس:\nيا إلهي! ما قصة هذا\nالضجيج الفظيع!؟\nسيوقظ الموتى!",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0124",
+          "index": 124,
+          "original": "Nox:\nMusashi, help me out\nhere and make him stop!\n",
+          "arabic": "نوكس:\nموساشي، ساعدني هنا\nواجعله يتوقف!",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0125",
+          "index": 125,
+          "original": "Nox:\nI can't hear myself think!\nMy skull is splitting!\n",
+          "arabic": "نوكس:\nلا أسمع حتى أفكاري!\nرأسي يكاد ينفجر!",
+          "control_codes": [],
+          "speaker": "Nox",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0126",
+          "index": 126,
+          "original": "Selfie:\nYour head hurts, huh? Well, let\nme put you out of your misery!\n",
+          "arabic": "سيلفي:\nرأسك يؤلمك، هاه؟ حسناً،\nدعني أريحك من عذابك!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0127",
+          "index": 127,
+          "original": "Selfie:\nSweet dreams, obnoxious!",
+          "arabic": "سيلفي:\nأحلاماً سعيدة أيها المزعج!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0128",
+          "index": 128,
+          "original": "Selfie:\nNo! Angelica, my baby! This\none goes out to you, my love...",
+          "arabic": "سيلفي:\nلا! أنجليكا، يا حبيبتي! هذه\nالأغنية مهداة لكِ يا غاليتي...",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0129",
+          "index": 129,
+          "original": "Selfie:\n\"She who kindled my heart's first fire\n  Is bereft of life and beyond repair.\n     No more am I to hold my lyre,\"\n",
+          "arabic": "سيلفي:\n\"التي أشعلت أول نار في قلبي\nفارقت الحياة وتعذّر إصلاحها.\nلن أحمل قيثارتي بعد اليوم،\"",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0130",
+          "index": 130,
+          "original": "Selfie:\n\"With her voice so sweet and her face so fair.\n        Seraphs sing and angels admire\n  As she softly ascends heaven's long stair.\"\n",
+          "arabic": "سيلفي:\n\"بصوتها العذب ووجهها البهي.\nالملائكة تشدو وتُعجب بها\nوهي تصعد درج السماء برفق.\"",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0131",
+          "index": 131,
+          "original": "Selfie:\nI'll never forget you, babe.\nMy one and only... Angelica!",
+          "arabic": "سيلفي:\nلن أنساكِ أبداً يا عزيزتي.\nيا وحيدتي... أنجليكا!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0132",
+          "index": 132,
+          "original": "Musashi:\nAngelica!? You can't call an instrument you\ncrack over people's heads \"Angelica\"!\n",
+          "arabic": "موساشي:\nأنجليكا!؟ لا يمكنك تسمية آلة\nتحطّمها فوق رؤوس الناس \"أنجليكا\"!",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0133",
+          "index": 133,
+          "original": "Musashi:\nYou should name it something\nlike...\"Bertha\" or \"Brunhilda.\"",
+          "arabic": "موساشي:\nعليك تسميتها شيئاً مثل...\n\"بيرثا\" أو \"برونهيلدا\".",
+          "control_codes": [],
+          "speaker": "Musashi",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0134",
+          "index": 134,
+          "original": "Selfie:\nOh, that hurts, man! Dissing a guy's\ntrue love is way below the belt!\n",
+          "arabic": "سيلفي:\nأوه، هذا مؤلم يا صاح! السخرية\nمن حب رجل حقيقي ضربة قاسية!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0135",
+          "index": 135,
+          "original": "Selfie:\nIf you only knew how hard this is, you'd\ndo something to help me find a new love.",
+          "arabic": "سيلفي:\nلو علمت مدى صعوبة الأمر،\nلساعدتني في إيجاد حب جديد.",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0136",
+          "index": 136,
+          "original": "Selfie:\nSee, I've heard there's a mystical lute\nthat could stir men's hearts to a frenzy.",
+          "arabic": "سيلفي:\nسمعت عن عود سحري قادر\nعلى إشعال الحماس في قلوب الناس.",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0137",
+          "index": 137,
+          "original": "Selfie:\nShe's supposed to lie in a vault\nsomewhere inside Mouna Temple.",
+          "arabic": "سيلفي:\nيُقال إنه محفوظ في قبو\nما داخل معبد مونا.",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0138",
+          "index": 138,
+          "original": "Selfie:\nNow, if a sensitive artist like me \nventured into such an inhospitable\nvenue, I'd be instant monster bait.\n",
+          "arabic": "سيلفي:\nلكن فناناً حساساً مثلي إن\nغامر بدخول مكان موحش كهذا،\nفسيصير طُعماً فورياً للوحوش.",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0139",
+          "index": 139,
+          "original": "Selfie:\nSo what you say? Would you bring\nher to me, and help this lonely\ntalent get his groove back?\n",
+          "arabic": "سيلفي:\nما رأيك؟ هل تحضره لي وتساعد\nهذه الموهبة الوحيدة على\nاستعادة ألقها؟",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0140",
+          "index": 140,
+          "original": "Okay, as long as you use it for music, not violence!\nNaw, I think I'll sit this one out.",
+          "arabic": "حسناً، بشرط أن تعزف به لا أن تضرب به!\nلا، سأنسحب من هذه المهمة.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0141",
+          "index": 141,
+          "original": "Selfie:\nThat's the ticket!",
+          "arabic": "سيلفي:\nهذا هو الكلام!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0142",
+          "index": 142,
+          "original": "Selfie:\nBut what about my fans?",
+          "arabic": "سيلفي:\nوماذا عن معجبيّ؟",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0143",
+          "index": 143,
+          "original": "Selfie:\nYou found it! I don't believe it!\nThe fabled \"Soaring V\" electric lute!",
+          "arabic": "سيلفي:\nوجدتَه! لا أصدّق! العود الكهربائي\nالأسطوري \"سورينغ في\"!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0144",
+          "index": 144,
+          "original": "Selfie:\nHey, everybody! Sonic Selfie's in the\nhouse! Glad you all could make it! Now\nput your hands together and let's rock!",
+          "arabic": "سيلفي:\nأهلاً بالجميع! سونيك سيلفي\nعلى المسرح! يسعدني حضوركم!\nصفّقوا معي ولنبدأ الصخب!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0145",
+          "index": 145,
+          "original": "Selfie:\nHey, man, I really owe you. You've\nsaved my career, and Angelica can rest\nin peace now that I'm back on track.",
+          "arabic": "سيلفي:\nيا صاح، أنا مدين لك حقاً.\nأنقذت مسيرتي، والآن سترقد\nأنجليكا بسلام بعد عودتي للقمة.",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0146",
+          "index": 146,
+          "original": "Selfie:\nHere, take this. Go ahead,\ndude, you've earned it!\n",
+          "arabic": "سيلفي:\nتفضّل، خذ هذا. تستحقه عن\nجدارة يا صديقي!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0147",
+          "index": 147,
+          "original": "Selfie:\nNow, time for me and\nthis babe to get busy!",
+          "arabic": "سيلفي:\nوالآن، حان وقت تألقي\nأنا وهذه الحسناء!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0148",
+          "index": 148,
+          "original": "Selfie:\nAll set, Anastasia? We're\ngonna set the world on fire!\n\n",
+          "arabic": "سيلفي:\nمستعدة يا أناستازيا؟\nسنشعل العالم بأسره!",
+          "control_codes": [],
+          "speaker": "Selfie",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0149",
+          "index": 149,
+          "original": "Clochette:\nWell? Even better\nthan you expected?",
+          "arabic": "كلوشيت:\nهاه؟ أليس أفضل\nمما توقعت؟",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0150",
+          "index": 150,
+          "original": "You could say that.\nI'm speechless.",
+          "arabic": "يمكن قول ذلك.\nعجزت عن الكلام.",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0151",
+          "index": 151,
+          "original": "Clochette:\nOh, my! Flattery will\nget you everywhere!",
+          "arabic": "كلوشيت:\nيا إلهي! المجاملة\nتفتح لك كل الأبواب!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0152",
+          "index": 152,
+          "original": "Clochette:\nI'll wait for you in the Chamber of Rites.\nCome by at your earliest convenience.",
+          "arabic": "كلوشيت:\nسأنتظرك في قاعة الطقوس.\nتعال في أقرب وقت يناسبك.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0153",
+          "index": 153,
+          "original": "Clochette:\nOh, good, you're here.\nThen without further ado...",
+          "arabic": "كلوشيت:\nأوه، ممتاز، لقد أتيت.\nمن دون إطالة إذن...",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0154",
+          "index": 154,
+          "original": "Clochette:\nLet us begin the rite of transfer.\n",
+          "arabic": "كلوشيت:\nلنبدأ طقس النقل.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0155",
+          "index": 155,
+          "original": "Clochette:\nO sacred Sword of the Void,\n",
+          "arabic": "كلوشيت:\nيا سيف الفراغ المقدس،",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0156",
+          "index": 156,
+          "original": "Clochette:\nthis brave soul from another world\nvows in the name of the five spirits, \n",
+          "arabic": "كلوشيت:\nهذه الروح الشجاعة من عالم آخر\nتُقسم باسم الأرواح الخمسة،",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0157",
+          "index": 157,
+          "original": "Clochette:\nof mortals, and of the heavens\nto walk with you as long as he lives.",
+          "arabic": "كلوشيت:\nوباسم البشر والسماء،\nأن تسير معك ما دامت حيّة.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0158",
+          "index": 158,
+          "original": "Musashi and Clochette:\nNil, null, nothing, naught!",
+          "arabic": "موساشي وكلوشيت:\nعدم، فراغ، لا شيء، خواء!",
+          "control_codes": [],
+          "speaker": "Musashi and Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0159",
+          "index": 159,
+          "original": "Musashi awakens the Sword of the Void's\nlatent power to learn [0xF959]Shadow Warrior[0xF941].",
+          "arabic": "يوقظ موساشي القوة الكامنة\nلسيف الفراغ ويتعلم [0xF959]محارب الظل[0xF941].",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0160",
+          "index": 160,
+          "original": "Clochette:\nCongratulations, Musashi!\nYou've gathered all five swords!\nI am truly and duly impressed!",
+          "arabic": "كلوشيت:\nمبارك لك يا موساشي!\nلقد جمعت السيوف الخمسة كلها!\nأنا منبهرة بك حقاً!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0161",
+          "index": 161,
+          "original": "       Latent Power: [0xF959]Shadow Warrior[0xF941]\n\nVanish into thin air. Useful for clandestine\noperations. Press [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B6][0xF941] and [0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941] to reappear.\n\n     Gradually consumes MP while active.",
+          "arabic": "القوة الكامنة: [0xF959]محارب الظل[0xF941]\n\nتلاشَ في الهواء. مفيدة للمهام السرية.\nاضغط [0xF953][0xF1D3][0xF940][0xF958][0xF1B4][0xF953][0xF1D4][0xF940][0xF958][0xF1B6][0xF941] و [0xF953][0xF1AD][0xF940][0xF956][0xF1AE][0xF941] للظهور مجدداً.\n\nتستهلك MP تدريجياً أثناء التفعيل.",
+          "control_codes": [
+            "[0xF959]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1D3]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B4]",
+            "[0xF953]",
+            "[0xF1D4]",
+            "[0xF940]",
+            "[0xF958]",
+            "[0xF1B6]",
+            "[0xF941]",
+            "[0xF953]",
+            "[0xF1AD]",
+            "[0xF940]",
+            "[0xF956]",
+            "[0xF1AE]",
+            "[0xF941]"
+          ],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0162",
+          "index": 162,
+          "original": "Clochette:\nAhhh, fresh air at last! \nIt's good to be alive! ",
+          "arabic": "كلوشيت:\nآه، هواء نقي أخيراً!\nما أجمل الحياة!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0163",
+          "index": 163,
+          "original": "Clochette:\nAnd it's all thanks to you, Musashi. \nThanks to you, I'm free!",
+          "arabic": "كلوشيت:\nوكل هذا بفضلك يا موساشي.\nبفضلك أصبحتُ حرّة!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0164",
+          "index": 164,
+          "original": "Clochette:\nA profitable endeavor, but it\nleaves no time for socializing. ",
+          "arabic": "كلوشيت:\nمهنة مربحة، لكنها لا\nتترك وقتاً للحياة الاجتماعية.",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0165",
+          "index": 165,
+          "original": "Clochette:\nSo you're in luck, big boy; there's no\nring on my finger. Call me anytime!",
+          "arabic": "كلوشيت:\nلذا أنت محظوظ يا فتى؛ لا يوجد\nخاتم في إصبعي. اتصل بي في أي وقت!",
+          "control_codes": [],
+          "speaker": "Clochette",
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "approved"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0166",
+          "index": 166,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0167",
+          "index": 167,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0168",
+          "index": 168,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0169",
+          "index": 169,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0170",
+          "index": 170,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0171",
+          "index": 171,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0172",
+          "index": 172,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0173",
+          "index": 173,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0174",
+          "index": 174,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0175",
+          "index": 175,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0176",
+          "index": 176,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0177",
+          "index": 177,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0178",
+          "index": 178,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0179",
+          "index": 179,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0180",
+          "index": 180,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0181",
+          "index": 181,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0182",
+          "index": 182,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0183",
+          "index": 183,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0184",
+          "index": 184,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0185",
+          "index": 185,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0186",
+          "index": 186,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0187",
+          "index": 187,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0188",
+          "index": 188,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0189",
+          "index": 189,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0190",
+          "index": 190,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0191",
+          "index": 191,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0192",
+          "index": 192,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0193",
+          "index": 193,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        },
+        {
+          "id": "SY1500.CTD:ct050000.ctd:0194",
+          "index": 194,
+          "original": "[0x8970][0x96F3]",
+          "arabic": "",
+          "control_codes": [],
+          "speaker": null,
+          "context": "G000/m1500/SY1500.CTD/ct050000.ctd",
+          "validation": "untouched"
+        }
+      ],
+      "category": "dialogue"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Never commit copyrighted ROMs, ISOs, BIOS, saves, or raw game binaries
+*.iso
+*.ISO
+*.bin
+*.BIN
+*.elf
+*.ELF
+*.p2s
+*.ps2
+*.fnt
+*.tm2
+*.vtm
+*.VTM
+*.rtm
+*.RTM
+*.ctd
+*.CTD
+*.rel
+*.snd
+*.pss
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

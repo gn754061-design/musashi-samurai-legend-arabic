@@ -36,22 +36,22 @@
 
 ## تحميل الباتشات / Download Patches
 
-- **التحميل المباشر من الإصدار الرسمي:** [GitHub Release `v3.0-final`](https://github.com/gn754061-design/musashi-samurai-legend-arabic/releases/tag/v3.0-final)
+- **التحميل المباشر من الإصدار الرسمي:** [GitHub Release `v3.1-ps3-compat`](https://github.com/gn754061-design/musashi-samurai-legend-arabic/releases/tag/v3.1-ps3-compat)
 - جميع ملفات `.xdelta` تُطبَّق مباشرة على النسخة الأمريكية الأصلية النظيفة (`MUSASHI_SLUS-20983.iso`) وتم التحقق من مطابقتها **100% Round-Trip**.
 
 ### 1. الباتش الرئيسي الشامل (Master All-in-One — موصى به)
 | الملف | الوصف | الحجم | SHA-1 للنسخة الناتجة |
 |---|---|---|---|
-| [`patches/00_MUSASHI_SLUS-20983_ARABIC_MASTER_ALL_IN_ONE.xdelta`](patches/00_MUSASHI_SLUS-20983_ARABIC_MASTER_ALL_IN_ONE.xdelta) | **الباقة الكاملة:** التعريب العربي الكامل (4,829 نص) + خط عربي متناسب V2 + أكثر من 159 رسومية معرّبة (بما فيها 24 نسخة من `نقطة الحفظ`) + `تعريب GAME-BOZZA` + إصلاحات الواجهة والمتاجر V1/V2/V3 + الكاميرا الحديثة + إلغاء القفز V1 + الركض الحديث L3 V1 + نقاط العودة الذكية V1 + إصلاحات استقرار الذاكرة وحماية كاميرا غرفة موساشي (بحد الذاكرة الأصلي `0x01FC0000`) | `6.52 MiB` | `2b9a7cf4266c8d4d4d8d87d54e70248dfa1250f2` |
+| [`patches/00_MUSASHI_SLUS-20983_ARABIC_MASTER_ALL_IN_ONE.xdelta`](patches/00_MUSASHI_SLUS-20983_ARABIC_MASTER_ALL_IN_ONE.xdelta) | **الباقة الكاملة:** التعريب العربي الكامل (4,829 نص) + خط عربي متناسب V2 + أكثر من 159 رسومية معرّبة (بما فيها 24 نسخة من `نقطة الحفظ`) + `تعريب GAME-BOZZA` + إصلاحات الواجهة والمتاجر V1/V2/V3 + الكاميرا الحديثة + إلغاء القفز V1 + الركض الحديث L3 V1 + نقاط العودة الذكية V1 + إصلاحات استقرار الذاكرة وحماية كاميرا غرفة موساشي (بحد الذاكرة الأصلي `0x01FC0000`) | `6.52 MiB` | `b5a70f2aaca5995d0f91c307350e1f618af21ca9` |
 
 ### 2. الباتشات المفصّلة لكل إضافة (Modular Standalone Patches)
 | # | الملف | الإضافة | الحجم | SHA-1 للنسخة الناتجة |
 |---|---|---|---|---|
-| 01 | [`01_Arabic_Localization_Only_Vanilla_Gameplay.xdelta`](patches/01_Arabic_Localization_Only_Vanilla_Gameplay.xdelta) | **التعريب العربي فقط (لعب أصلي 100%):** الترجمة الكاملة + الخط + الرسوميات + `GAME-BOZZA` + إصلاحات الواجهة V1/V2/V3 + إصلاحات الاستقرار (دون تعديلات أسلوب اللعب) | `6.52 MiB` | `03a47b1c37692b301cb0b7474723f2772d425961` |
+| 01 | [`01_Arabic_Localization_Only_Vanilla_Gameplay.xdelta`](patches/01_Arabic_Localization_Only_Vanilla_Gameplay.xdelta) | **التعريب العربي فقط (لعب أصلي 100%):** الترجمة الكاملة + الخط + الرسوميات + `GAME-BOZZA` + إصلاحات الواجهة V1/V2/V3 + إصلاحات الاستقرار (دون تعديلات أسلوب اللعب) | `6.52 MiB` | `c151737182102822013980b8e88c4081dfaf59cc` |
 | 02 | [`02_Modern_Camera_Standalone.xdelta`](patches/02_Modern_Camera_Standalone.xdelta) | **الكاميرا الحديثة (Modern Camera):** تعديل محوري العصا اليمنى (`CPlayer::exeCamRStick`) | `6.4 KB` | `255bc5c1e6c21e339430c605e89ab06f96bd4c9c` |
 | 03 | [`03_Jump_Cancel_V1_Standalone.xdelta`](patches/03_Jump_Cancel_V1_Standalone.xdelta) | **إلغاء القفز (Jump Cancel V1):** إمكانية إلغاء أنيميشن الهجوم بالقفز لاستجابة قتالية أسرع | `6.6 KB` | `5ebd1e64afe1dde00c819fc72d46f0298bc3b8f4` |
-| 04 | [`04_Modern_Sprint_V1_Standalone.xdelta`](patches/04_Modern_Sprint_V1_Standalone.xdelta) | **الركض الحديث (Modern Sprint V1):** تفعيل/إلغاء الركض السريع (`1.5x`) بضغطة `L3` | `6.8 KB` | `d5953871cc71f93777431de847bc3797f27c3d6e` |
-| 05 | [`05_Modern_Respawn_V1_Standalone.xdelta`](patches/05_Modern_Respawn_V1_Standalone.xdelta) | **نقاط العودة الذكية (Modern Respawn V1):** حفظ نقطة عودة تلقائية عند دخول كل منطقة فرعية مع الحفاظ على بلورات الحفظ الأصلية | `6.6 KB` | `5080f81bb0cb3cfd994608666be9fb8fde521d57` |
+| 04 | [`04_Modern_Sprint_V1_Standalone.xdelta`](patches/04_Modern_Sprint_V1_Standalone.xdelta) | **الركض الحديث (Modern Sprint V1):** تفعيل/إلغاء الركض السريع (`1.5x`) بضغطة `L3` | `6.8 KB` | `6ac88c042003afb987bc56907b38b9af86168856` |
+| 05 | [`05_Modern_Respawn_V1_Standalone.xdelta`](patches/05_Modern_Respawn_V1_Standalone.xdelta) | **نقاط العودة الذكية (Modern Respawn V1):** حفظ نقطة عودة تلقائية عند دخول كل منطقة فرعية مع الحفاظ على بلورات الحفظ الأصلية | `6.6 KB` | `6c10e6b3bce921b34e3b890811ad11ecbcfd5b63` |
 | 06 | [`06_Stability_Fixes_Heap_And_Room_Camera_Standalone.xdelta`](patches/06_Stability_Fixes_Heap_And_Room_Camera_Standalone.xdelta) | **إصلاحات الاستقرار (Stability Fixes):** إصلاح `CMemMan::reconstituteHeap()` + حماية `CCamera::lookAt()` لغرفة موساشي (مع الحفاظ على حد الذاكرة الأصلي `0x01FC0000`) | `6.6 KB` | `5fbb80ab268edef2d4f013c035f5bae974ab29d9` |
 
 ### 3. ملفات `.pnach` المعيارية لمحاكي PCSX2 (`pnach/`)

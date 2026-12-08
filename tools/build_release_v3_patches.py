@@ -19,14 +19,14 @@ import time
 from pathlib import Path
 
 ORIG_ISO   = Path("/roms/base/MUSASHI_SLUS-20983.iso")
-MASTER_ISO = Path("/work/MUSASHI_GAME_BOZZA_HEAP_FIX_ORIGINAL_LIMIT_UI_FIX_V3.iso")
+MASTER_ISO = Path("/work/MUSASHI_GAME_BOZZA_HEAP_FIX_ORIGINAL_LIMIT_UI_FIX_V3_1_PS3_COMPAT.iso")
 OUT_DIR    = Path("/work/release_v3_final")
 PATCH_DIR  = OUT_DIR / "patches"
 PNACH_DIR  = OUT_DIR / "pnach"
 TMP_DIR    = Path("/tmp/v3_patch_tmp")
 
 EXPECTED_ORIG_SHA1   = "25a6962c146be6a10a5fe800cef0d4b930b21708"
-EXPECTED_MASTER_SHA1 = "2b9a7cf4266c8d4d4d8d87d54e70248dfa1250f2"
+EXPECTED_MASTER_SHA1 = "b5a70f2aaca5995d0f91c307350e1f618af21ca9"
 
 ELF_ISO_OFFSET = 0x6BA41800
 ELF_SIZE       = 2983364
@@ -46,7 +46,7 @@ FEATURE_RANGES = {
         (0x001DDC88, 0x001DDC8C),  # Hook 1
         (0x001DFB1C, 0x001DFB20),  # Hook 3
         (0x002725EC, 0x002725F0),  # Hook 4
-        (0x003AB380, 0x003AB600),  # Modern Sprint V1 code cave & speed/anim constants
+        (0x003AB380, 0x003AB590),  # Modern Sprint V1 code cave (PS3-safe: g_sprint_active in .bss 0x003D09C0, lui+mtc1 1.5f)
     ],
     "modern_respawn_v1": [
         (0x0024E798, 0x0024E7A0),  # Hook 2 (retake prev_scene preservation + sprint clear)
